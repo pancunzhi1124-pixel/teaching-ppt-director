@@ -8,6 +8,12 @@
 - [下载完整仓库 ZIP](https://github.com/pancunzhi1124-pixel/teaching-ppt-director/archive/refs/heads/main.zip)。解压后双击 skills/teaching-ppt-director/assets/ppt-effects/动画效果库.html，可离线搜索、逐步预览、下载参考件或复制调用语。GitHub 网页直接查看 HTML 文件时显示源码。
 - **部分上游资源限非商业用途。** 工作台的 16–23 组及 1–23 组预览等适用 [PolyForm Noncommercial 1.0.0](skills/teaching-ppt-director/assets/ppt-effects/docs/upstream-1.1.2/LICENSE)。原 1–15 组参考件适用 [MIT](skills/teaching-ppt-director/assets/ppt-effects/docs/upstream-mit/LICENSE)。教学扩展使用公开示意图标，保留原动画时序，正式制作时换用本课素材。
 
+## 让动画跟着这节课走
+
+先通读整节课，找到学生该观察、猜测、验证、朗读或开口表达的地方，再决定画面怎样变、何时停、何时由老师接着点。即使素材一样，教学目的也会改变动作。例如同一只纸船过桥，练复述时可以让船一口气穿过桥洞。练预测时让船暂时消失，等孩子指出出口并说出理由，老师再点一下让船出现。
+
+[课堂节奏与动画编排](skills/teaching-ppt-director/references/motion.md)说明如何从内容决定动作和图层。准备一堂新课只需提供这堂课的材料与目标。
+
 ## 试一试
 
 > 用 $teaching-ppt-director 调用内置的 712 错图纠正、720 答案底签同步、732 时间轴。先各给我一份能放映的演示副本，说明每次点击发生什么。

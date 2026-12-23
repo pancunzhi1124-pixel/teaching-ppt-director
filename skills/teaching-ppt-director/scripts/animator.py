@@ -5,7 +5,7 @@ from tempfile import TemporaryDirectory
 from zipfile import ZipFile
 from lxml import etree as E
 
-from lesson import ENTER, before, bind, normalize, parse, report, require, slide_paths
+from lesson import ENTER, WIPE_SUBTYPES, before, bind, normalize, parse, report, require, slide_paths
 
 P = "{http://schemas.openxmlformats.org/presentationml/2006/main}"
 A = "{http://schemas.openxmlformats.org/drawingml/2006/main}"
@@ -49,6 +49,8 @@ def timing(steps, lookup):
         style = {"fade": ("entr", 10, 0), "wipe": ("entr", 22, 8), "out": ("exit", 10, 0),
                  "move": ("path", 0, 0), "color": ("emph", 3, 0)}
         cat, preset, subtype = style[op]
+        if op == "wipe":
+            subtype = WIPE_SUBTYPES[item["direction"]]
         node = tn(put(container, "par"), presetClass=cat, presetID=preset, presetSubtype=subtype,
                   fill="hold", nodeType="clickEffect" if click else "withEffect")
         delay(node, item["delay"])
@@ -57,7 +59,7 @@ def timing(steps, lookup):
             if op in ENTER:
                 visibility(group, sid, True, 0)
             element = put(group, "animEffect", transition="out" if op == "out" else "in",
-                          filter="wipe(left)" if op == "wipe" else "fade")
+                          filter=f"wipe({item['direction']})" if op == "wipe" else "fade")
             behavior(element, sid, ms)
             if op == "out":
                 visibility(group, sid, False, ms)

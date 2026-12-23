@@ -11,6 +11,7 @@ from zipfile import BadZipFile, ZipFile
 
 OPS = {"fade", "wipe", "out", "move", "color"}
 ENTER = {"fade", "wipe"}
+WIPE_SUBTYPES = {"up": 1, "right": 2, "down": 4, "left": 8}
 
 
 def require(ok, why):
@@ -33,6 +34,11 @@ def normalize(action):
     op = a["fx"]
     require(op in OPS, f"未知动作 {op}")
     allowed = {"name", "fx", "ms", "delay"}
+    if op == "wipe":
+        allowed.add("direction")
+        direction = a.setdefault("direction", "left")
+        require(isinstance(direction, str) and direction in WIPE_SUBTYPES,
+                "擦入方向请选择 up、right、down 或 left")
     if op == "move":
         allowed.update(["dx", "dy"])
         for key in ("dx", "dy"):

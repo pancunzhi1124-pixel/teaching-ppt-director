@@ -46,6 +46,27 @@ class Lesson(unittest.TestCase):
         with self.assertRaises(ValueError):
             lesson.validate(self.plan)
 
+    def test_direction_uses_matching_powerpoint_preset_and_filter(self):
+        for direction, expected in (("left", "8"), ("up", "1"), ("down", "4"), ("right", "2")):
+            with self.subTest(direction=direction):
+                op = {"name": "细节", "fx": "wipe", "direction": direction}
+                tree = animator.timing([[op]], {"细节": "3"})
+                node = tree.find('.//{*}cTn[@presetID="22"]')
+                self.assertEqual(node.get("presetSubtype"), expected)
+                self.assertEqual(node.find(".//{*}animEffect").get("filter"), f"wipe({direction})")
+        self.assertEqual(lesson.normalize({"name": "旧示例", "fx": "wipe"})["direction"], "left")
+        with self.assertRaises(ValueError):
+            lesson.normalize({"name": "细节", "fx": "wipe", "direction": "around"})
+
+    def test_observation_and_expression_wait_for_teacher(self):
+        def click_of(page, name):
+            return next(i for i, group in enumerate(page["steps"])
+                        if any(lesson.normalize(x)["name"] == name for x in group))
+        self.assertLess(click_of(self.first, "裂开种子"), click_of(self.first, "结论"))
+        self.assertLess(click_of(self.third, "任务"), click_of(self.third, "样句"))
+        self.assertEqual(click_of(self.third, "样句"), click_of(self.third, "顺序词"))
+        self.assertGreater(self.third["steps"][-1][-1]["delay"], self.third["steps"][-1][0]["ms"])
+
     def test_missing_goal(self):
         del self.first["evidence"]
         self.bad()
@@ -103,7 +124,7 @@ class Lesson(unittest.TestCase):
         self.assertEqual(len(Presentation(self.dst).slides), 3)
         with ZipFile(self.dst) as z:
             slides = [lesson.parse(z.read(p)) for p in lesson.slide_paths(z)]
-            for doc, clicks in zip(slides, [3, 3, 4]):
+            for doc, clicks in zip(slides, [2, 3, 2]):
                 ids = [e.get("id") for e in doc.findall(".//{*}cTn")]
                 self.assertEqual(len(ids), len(set(ids)))
                 self.assertEqual(len(doc.findall('.//{*}cTn[@nodeType="clickEffect"]')), clicks)

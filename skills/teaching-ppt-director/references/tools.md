@@ -15,7 +15,7 @@ python scripts/lesson.py apply plan.json lesson.pptx lesson-animated.pptx
 
 ## 如何把课堂活动写成计划
 
-打开[三页虚构示例](demo.json)。它表示“观察裂口 → 判断白点 → 完整复述”，对应[动画编排](motion.md)最后的三页。计划只给选中的页面写时序，不负责排版、生成图片、视频剪辑或创建原始 PPT。每个要移动的对象必须先放入 PPT，在选择窗格单独命名。对象名不一定等于显示文字。例如把写着“种子变了吗？”的文本框命名为“标题”。
+打开[三页虚构示例](demo.json)。它表示“观察裂口 → 判断白点 → 完整复述”，对应[动画编排](motion.md)最后的三页。每段先决定要等到学生做出什么反应，才拆分 steps。示例里的点击数和延时仅供这一段材料试播。计划只给选中的页面写时序，不负责排版、生成图片、视频剪辑或创建原始 PPT。每个要移动的对象必须先放入 PPT，在选择窗格单独命名。对象名不一定等于显示文字。例如把写着“种子变了吗？”的文本框命名为“标题”。
 
 - goals 是本次计划负责的目标列表。slides 按实际页序从 1 起算，隐藏页也计入，可跳过已有动画、媒体和不需修改的页。
 - 每页填 page、title、source、task、handoff、questions、steps。title 是自动出现的标题对象名。source 写依据，task 写学生要做的事，handoff 写下一页承接或结尾保留。evidence 是目标名到可观察成果的映射。每个目标至少在一页留下证据。
@@ -27,7 +27,7 @@ python scripts/lesson.py apply plan.json lesson.pptx lesson-animated.pptx
 | 动作 | 例子 | 效果 |
 |---|---|---|
 | fade | {"name":"叶片底签","fx":"fade","ms":350} | 整体淡入 |
-| wipe | {"name":"连线甲","fx":"wipe","delay":100} | 擦入已有对象 |
+| wipe | {"name":"根尖特写","fx":"wipe","direction":"down","ms":740} | 根据图中走向设置擦入，direction 支持 up、right、down、left。省略时沿用原有 left 参数 |
 | out | {"name":"旧画面","fx":"out"} | 淡出后隐藏 |
 | color | {"name":"重点词","fx":"color","color":"A83120"} | 独立文本框的文字变色 |
 | move | {"name":"小花","fx":"move","dx":0.12,"dy":-0.04,"ms":650} | 向右移动页宽的 12%，向上移动页高的 4% |
