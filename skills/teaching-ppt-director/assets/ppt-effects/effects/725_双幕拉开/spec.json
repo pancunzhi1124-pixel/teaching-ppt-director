@@ -1,0 +1,62 @@
+{
+  "id": "效果725",
+  "name": "双幕拉开",
+  "slug": "725_双幕拉开",
+  "method_kind": "template-clone",
+  "summary": "左右两张前景图像门帘一样向外撤开，露出后面的景物。",
+  "category": "画面与叙事",
+  "canvas": {
+    "emu": [
+      12192000,
+      6858000
+    ]
+  },
+  "pages": 1,
+  "layers": [
+    [
+      {
+        "role": "主景",
+        "asset": "peach_blossom",
+        "x": 640,
+        "y": 314,
+        "w": 649,
+        "h": 321
+      },
+      {
+        "role": "左幕",
+        "asset": "peach_fallen",
+        "x": 432,
+        "y": 314,
+        "w": 416,
+        "h": 365
+      },
+      {
+        "role": "右幕",
+        "asset": "peach_seek",
+        "x": 848,
+        "y": 314,
+        "w": 416,
+        "h": 365
+      }
+    ]
+  ],
+  "reference": "reference/效果725_双幕拉开.pptx",
+  "preview": "动画效果库.html#725",
+  "animations": "animations.json",
+  "targets": [
+    "左幕",
+    "右幕"
+  ],
+  "source": [
+    "搜狐",
+    "剧场式开幕",
+    "https://www.sohu.com/a/284413000_120018519"
+  ],
+  "materials": {
+    "min": 0,
+    "max": 3,
+    "aspects": [],
+    "deficit": "none",
+    "requirement": "已配示例，可直接复用。换图时保持原有图层的长宽比。"
+  }
+}

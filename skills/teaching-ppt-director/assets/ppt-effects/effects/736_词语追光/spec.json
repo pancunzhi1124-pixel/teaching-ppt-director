@@ -1,0 +1,80 @@
+{
+  "id": "效果736",
+  "name": "词语追光",
+  "slug": "736_词语追光",
+  "method_kind": "template-clone",
+  "summary": "标记逐项滑动，走到哪里就点亮哪个词，上一个词恢复原色。",
+  "category": "人物与引导",
+  "canvas": {
+    "emu": [
+      12192000,
+      6858000
+    ]
+  },
+  "pages": 1,
+  "layers": [
+    [
+      {
+        "role": "词1",
+        "text": "芳菲尽",
+        "x": 307.0,
+        "y": 260,
+        "w": 330,
+        "h": 96,
+        "pt": 45,
+        "c": "36221C"
+      },
+      {
+        "role": "词2",
+        "text": "春归",
+        "x": 640.0,
+        "y": 260,
+        "w": 330,
+        "h": 96,
+        "pt": 45,
+        "c": "36221C"
+      },
+      {
+        "role": "词3",
+        "text": "始盛开",
+        "x": 973.0,
+        "y": 260,
+        "w": 330,
+        "h": 96,
+        "pt": 45,
+        "c": "36221C"
+      },
+      {
+        "role": "标记",
+        "text": "▲",
+        "x": 307,
+        "y": 365,
+        "w": 85,
+        "h": 51,
+        "pt": 24,
+        "c": "9C301F"
+      }
+    ]
+  ],
+  "reference": "reference/效果736_词语追光.pptx",
+  "preview": "动画效果库.html#736",
+  "animations": "animations.json",
+  "targets": [
+    "词1",
+    "标记",
+    "词2",
+    "词3"
+  ],
+  "source": [
+    "Microsoft",
+    "自定义路径",
+    "https://support.microsoft.com/en-gb/powerpoint/add-a-motion-path-animation-effect"
+  ],
+  "materials": {
+    "min": 0,
+    "max": 0,
+    "aspects": [],
+    "deficit": "none",
+    "requirement": "已配示例，可直接复用。换图时保持原有图层的长宽比。"
+  }
+}

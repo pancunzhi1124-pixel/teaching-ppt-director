@@ -1,0 +1,136 @@
+{
+  "pages": [
+    {
+      "groups": [
+        {
+          "mode": "auto",
+          "target": null,
+          "actions": [
+            {
+              "role": "人物1",
+              "op": "in",
+              "ms": 350,
+              "delay": 0,
+              "arg": null,
+              "bounce": false
+            },
+            {
+              "role": "阶段1",
+              "op": "in",
+              "ms": 350,
+              "delay": 0,
+              "arg": null,
+              "bounce": false
+            },
+            {
+              "role": "指引",
+              "op": "grow",
+              "ms": 420,
+              "delay": 0,
+              "arg": [
+                0.77,
+                0.77
+              ],
+              "bounce": false
+            }
+          ]
+        },
+        {
+          "mode": "click",
+          "target": null,
+          "actions": [
+            {
+              "role": "指引",
+              "op": "path",
+              "ms": 660,
+              "delay": 0,
+              "arg": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  169,
+                  -24
+                ],
+                [
+                  338,
+                  0
+                ]
+              ],
+              "bounce": false
+            },
+            {
+              "role": "阶段2",
+              "op": "in",
+              "ms": 350,
+              "delay": 290,
+              "arg": null,
+              "bounce": false
+            },
+            {
+              "role": "人物2",
+              "op": "grow",
+              "ms": 420,
+              "delay": 290,
+              "arg": [
+                0.77,
+                0.77
+              ],
+              "bounce": false
+            }
+          ]
+        },
+        {
+          "mode": "click",
+          "target": null,
+          "actions": [
+            {
+              "role": "指引",
+              "op": "path",
+              "ms": 660,
+              "delay": 0,
+              "arg": [
+                [
+                  338,
+                  0
+                ],
+                [
+                  507,
+                  -24
+                ],
+                [
+                  676,
+                  0
+                ]
+              ],
+              "bounce": false
+            },
+            {
+              "role": "阶段3",
+              "op": "in",
+              "ms": 350,
+              "delay": 290,
+              "arg": null,
+              "bounce": false
+            },
+            {
+              "role": "人物3",
+              "op": "grow",
+              "ms": 420,
+              "delay": 290,
+              "arg": [
+                0.77,
+                0.77
+              ],
+              "bounce": false
+            }
+          ]
+        }
+      ],
+      "transition": null,
+      "ms": 820
+    }
+  ],
+  "pairs": []
+}

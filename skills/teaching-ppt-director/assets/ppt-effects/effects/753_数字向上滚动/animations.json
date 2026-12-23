@@ -1,0 +1,75 @@
+{
+  "pages": [
+    {
+      "groups": [
+        {
+          "mode": "click",
+          "target": null,
+          "actions": [
+            {
+              "role": "旧数",
+              "op": "path",
+              "ms": 410,
+              "delay": 0,
+              "arg": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  -65
+                ]
+              ],
+              "bounce": false
+            },
+            {
+              "role": "旧数",
+              "op": "out",
+              "ms": 345,
+              "delay": 20,
+              "arg": null,
+              "bounce": false
+            },
+            {
+              "role": "新数",
+              "op": "in",
+              "ms": 255,
+              "delay": 276,
+              "arg": null,
+              "bounce": false
+            },
+            {
+              "role": "新数",
+              "op": "path",
+              "ms": 510,
+              "delay": 276,
+              "arg": [
+                [
+                  0,
+                  67
+                ],
+                [
+                  0,
+                  0
+                ]
+              ],
+              "bounce": false
+            },
+            {
+              "role": "注",
+              "op": "in",
+              "ms": 350,
+              "delay": 780,
+              "arg": null,
+              "bounce": false
+            }
+          ]
+        }
+      ],
+      "transition": null,
+      "ms": 820
+    }
+  ],
+  "pairs": []
+}

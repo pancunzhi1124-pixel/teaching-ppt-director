@@ -1,0 +1,82 @@
+{
+  "pages": [
+    {
+      "groups": [
+        {
+          "mode": "click",
+          "target": null,
+          "actions": [
+            {
+              "role": "数3",
+              "op": "grow",
+              "ms": 180,
+              "delay": 0,
+              "arg": [
+                0.77,
+                0.77
+              ],
+              "bounce": false
+            },
+            {
+              "role": "数3",
+              "op": "out",
+              "ms": 180,
+              "delay": 820,
+              "arg": null,
+              "bounce": false
+            },
+            {
+              "role": "数2",
+              "op": "grow",
+              "ms": 180,
+              "delay": 1000,
+              "arg": [
+                0.77,
+                0.77
+              ],
+              "bounce": false
+            },
+            {
+              "role": "数2",
+              "op": "out",
+              "ms": 180,
+              "delay": 1820,
+              "arg": null,
+              "bounce": false
+            },
+            {
+              "role": "数1",
+              "op": "grow",
+              "ms": 180,
+              "delay": 2000,
+              "arg": [
+                0.77,
+                0.77
+              ],
+              "bounce": false
+            },
+            {
+              "role": "数1",
+              "op": "out",
+              "ms": 180,
+              "delay": 2820,
+              "arg": null,
+              "bounce": false
+            },
+            {
+              "role": "题目",
+              "op": "wipe",
+              "ms": 500,
+              "delay": 3000,
+              "arg": "right",
+              "bounce": false
+            }
+          ]
+        }
+      ],
+      "transition": null,
+      "ms": 820
+    }
+  ],
+  "pairs": []
+}

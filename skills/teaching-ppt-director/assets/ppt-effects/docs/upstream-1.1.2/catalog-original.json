@@ -1,0 +1,647 @@
+{
+ "catalogVersion": 1,
+ "generatedAt": "2026-12-20T10:35:47+08:00",
+ "library": {
+  "version": "1.1.2",
+  "gitHead": "42e2f23"
+ },
+ "previewRoot": "free/previews",
+ "previewRootNote": "相对 default-workspace（DSH_WORKSPACE）；shotDir / versions[].dir 相对于 previewRoot；帧文件为 <dir>/pNN.jpg",
+ "effects": [
+  {
+   "id": "效果1",
+   "name": "湖景斜切滑入",
+   "group": "motion",
+   "kind": "page",
+   "summary": "左侧灰底黑字标题自左滑入，右侧斜切彩色带自右滑入；2 页，平滑 1 秒。",
+   "frames": 2,
+   "shotDir": "effects/001_湖景斜切",
+   "status": {
+    "library": "ready",
+    "skill": "ready",
+    "workbench": "ready"
+   },
+   "skill": {
+    "spec": "effects/001_湖景斜切/spec.json",
+    "recipe": "effects/001_湖景斜切/recipe.md"
+   }
+  },
+  {
+   "id": "效果2",
+   "name": "玻璃碎片散开",
+   "group": "motion",
+   "kind": "page",
+   "summary": "四块「玻璃」从中心叠起、散开、排成一行；短版 3 页 / 长版 19 页，平滑 2 秒。",
+   "frames": 19,
+   "shotDir": "effects/002_玻璃碎片",
+   "status": {
+    "library": "ready",
+    "skill": "ready",
+    "workbench": "ready"
+   },
+   "skill": {
+    "spec": "effects/002_玻璃碎片/spec.json",
+    "recipe": "effects/002_玻璃碎片/recipe.md"
+   },
+   "versions": [
+    {
+     "label": "短版",
+     "dir": "effects/002_玻璃碎片/短版",
+     "frames": 3
+    },
+    {
+     "label": "长版",
+     "dir": "effects/002_玻璃碎片/长版",
+     "frames": 19
+    }
+   ],
+   "notes": "参考件 效果2-骑行.pptx 没有对应 image-groups（文档也没提它），已记入库侧待办"
+  },
+  {
+   "id": "效果3",
+   "name": "哲学字动（12页 typographic morph）",
+   "group": "motion",
+   "kind": "page",
+   "summary": "巨型字母位移 + 照片整页穿插，页数 = 图数×2+2；自动换片。",
+   "frames": 12,
+   "shotDir": "effects/003_哲学字动",
+   "status": {
+    "library": "ready",
+    "skill": "ready",
+    "workbench": "ready"
+   },
+   "skill": {
+    "spec": "effects/003_哲学字动/spec.json",
+    "recipe": "effects/003_哲学字动/recipe.md"
+   }
+  },
+  {
+   "id": "效果4",
+   "name": "扇形展开",
+   "group": "motion",
+   "kind": "page",
+   "summary": "12 片扇形收拢后 2 秒展开成扇面，竖排标题随后滑入。",
+   "frames": 2,
+   "shotDir": "effects/004_扇形展开",
+   "status": {
+    "library": "ready",
+    "skill": "ready",
+    "workbench": "ready"
+   },
+   "skill": {
+    "spec": "effects/004_扇形展开/spec.json",
+    "recipe": "effects/004_扇形展开/recipe.md"
+   }
+  },
+  {
+   "id": "效果5",
+   "name": "三段上滚",
+   "group": "motion",
+   "kind": "page",
+   "summary": "三页共用一张底图，正文随翻页上滚，配大号章节号与弧形线。",
+   "frames": 3,
+   "shotDir": "effects/005_三段上滚",
+   "status": {
+    "library": "ready",
+    "skill": "ready",
+    "workbench": "ready"
+   },
+   "skill": {
+    "spec": "effects/005_三段上滚/spec.json",
+    "recipe": "effects/005_三段上滚/recipe.md"
+   }
+  },
+  {
+   "id": "效果6",
+   "name": "加载指针",
+   "group": "motion",
+   "kind": "page",
+   "summary": "单页：深色底 + 七段变速旋转指针 + 标题淡入 + 百叶窗退场。",
+   "frames": 1,
+   "shotDir": "effects/006_加载指针",
+   "status": {
+    "library": "ready",
+    "skill": "ready",
+    "workbench": "ready"
+   },
+   "skill": {
+    "spec": "effects/006_加载指针/spec.json",
+    "recipe": "effects/006_加载指针/recipe.md"
+   }
+  },
+  {
+   "id": "效果7",
+   "name": "环形开场",
+   "group": "motion",
+   "kind": "page",
+   "summary": "48 片刀片扫光开场 → 圆形取景 → 四字散排；整套 25 页。",
+   "frames": 25,
+   "shotDir": "effects/007_环形开场",
+   "status": {
+    "library": "ready",
+    "skill": "ready",
+    "workbench": "ready"
+   },
+   "skill": {
+    "spec": "effects/007_环形开场/spec.json",
+    "recipe": "effects/007_环形开场/recipe.md"
+   }
+  },
+  {
+   "id": "效果8",
+   "name": "纯矢量动画",
+   "group": "motion",
+   "kind": "page",
+   "summary": "33 页纯矢量版式（封面/转盘目录/四章/大数字/评估/时间轴），只换文字。",
+   "frames": 33,
+   "shotDir": "effects/008_纯矢量动画",
+   "status": {
+    "library": "ready",
+    "skill": "ready",
+    "workbench": "ready"
+   },
+   "skill": {
+    "spec": "effects/008_纯矢量动画/spec.json",
+    "recipe": "effects/008_纯矢量动画/recipe.md"
+   }
+  },
+  {
+   "id": "效果9",
+   "name": "金边弧线",
+   "group": "motion",
+   "kind": "page",
+   "summary": "白底 + 深蓝弧线 + 圆形取景 + 超大数字；19 页，慢速切换 + 自动换片 2 秒。",
+   "frames": 19,
+   "shotDir": "effects/009_金边弧线",
+   "status": {
+    "library": "ready",
+    "skill": "ready",
+    "workbench": "ready"
+   },
+   "skill": {
+    "spec": "effects/009_金边弧线/spec.json",
+    "recipe": "effects/009_金边弧线/recipe.md"
+   }
+  },
+  {
+   "id": "效果10",
+   "name": "暗红塔影",
+   "group": "motion",
+   "kind": "page",
+   "summary": "深红底 + 金色线稿 + 光晕光束；11 页，平滑 1.8 秒。",
+   "frames": 11,
+   "shotDir": "effects/010_暗红塔影",
+   "status": {
+    "library": "ready",
+    "skill": "ready",
+    "workbench": "ready"
+   },
+   "skill": {
+    "spec": "effects/010_暗红塔影/spec.json",
+    "recipe": "effects/010_暗红塔影/recipe.md"
+   }
+  },
+  {
+   "id": "效果11",
+   "name": "中式滑转（多图版）",
+   "group": "motion",
+   "kind": "page",
+   "summary": "每张图一块竖版面板，滑动换页；9 张图 → 10 页，适合多图集。",
+   "frames": 10,
+   "shotDir": "effects/011_中式滑转",
+   "status": {
+    "library": "ready",
+    "skill": "ready",
+    "workbench": "ready"
+   },
+   "skill": {
+    "spec": "effects/011_中式滑转/spec.json",
+    "recipe": "effects/011_中式滑转/recipe.md"
+   },
+   "versions": [
+    {
+     "label": "多图版",
+     "dir": "effects/011_中式滑转/多图版",
+     "frames": 10
+    },
+    {
+     "label": "普通版",
+     "dir": "effects/011_中式滑转/普通版",
+     "frames": 5
+    }
+   ]
+  },
+  {
+   "id": "效果12",
+   "name": "六边形旋转",
+   "group": "motion",
+   "kind": "page",
+   "summary": "6 页：满页底图 + 白线外六边形旋转 + 图片填充内六边形；每页一张图。",
+   "frames": 6,
+   "shotDir": "effects/012_六边形旋转",
+   "status": {
+    "library": "ready",
+    "skill": "ready",
+    "workbench": "ready"
+   },
+   "skill": {
+    "spec": "effects/012_六边形旋转/spec.json",
+    "recipe": "effects/012_六边形旋转/recipe.md"
+   }
+  },
+  {
+   "id": "效果13",
+   "name": "模糊遮罩",
+   "group": "motion",
+   "kind": "page",
+   "summary": "5 页：模糊满页底图 + 大字三段位移（飞入/停留/推出）；可单图共用，也可每页一张。",
+   "frames": 5,
+   "shotDir": "effects/013_模糊遮罩",
+   "status": {
+    "library": "ready",
+    "skill": "ready",
+    "workbench": "ready"
+   },
+   "skill": {
+    "spec": "effects/013_模糊遮罩/spec.json",
+    "recipe": "effects/013_模糊遮罩/recipe.md"
+   },
+   "versions": [
+    {
+     "label": "标准版",
+     "dir": "effects/013_模糊遮罩/标准版",
+     "frames": 5
+    },
+    {
+     "label": "原始版",
+     "dir": "effects/013_模糊遮罩/原始版",
+     "frames": 5
+    }
+   ]
+  },
+  {
+   "id": "效果14",
+   "name": "立体图片轮播",
+   "group": "motion",
+   "kind": "page",
+   "summary": "11 页立体轮播：顶部 01–10 标签、每页一张大图 + 缩略图，左右推拉。",
+   "frames": 11,
+   "shotDir": "effects/014_图片轮播",
+   "status": {
+    "library": "ready",
+    "skill": "ready",
+    "workbench": "ready"
+   },
+   "skill": {
+    "spec": "effects/014_图片轮播/spec.json",
+    "recipe": "effects/014_图片轮播/recipe.md"
+   }
+  },
+  {
+   "id": "效果15",
+   "name": "枫叶飘动",
+   "group": "motion",
+   "kind": "page",
+   "summary": "单页：满页图片背景 + 枫叶路径飘动 + 大标题；只换背景图与文字。",
+   "frames": 1,
+   "shotDir": "effects/015_枫叶飘动",
+   "status": {
+    "library": "ready",
+    "skill": "ready",
+    "workbench": "ready"
+   },
+   "skill": {
+    "spec": "effects/015_枫叶飘动/spec.json",
+    "recipe": "effects/015_枫叶飘动/recipe.md"
+   }
+  },
+  {
+   "id": "效果16",
+   "name": "扫光动画",
+   "group": "motion",
+   "kind": "page",
+   "summary": "单页开场：梯形/组合滑动 + 多段文字按序出现，共 99 个动画节点",
+   "frames": 1,
+   "shotDir": "effects/016_扫光动画",
+   "status": {
+    "library": "ready",
+    "skill": "ready",
+    "workbench": "ready"
+   },
+   "skill": {
+    "spec": "effects/016_扫光动画/spec.json",
+    "recipe": "effects/016_扫光动画/recipe.md"
+   }
+  },
+  {
+   "id": "效果17",
+   "name": "纵横导航栏",
+   "group": "motion",
+   "kind": "page",
+   "summary": "20 页导航骨架：顶部横条与左侧竖条两种，含章节高亮与分页示例；只换文字、配色与校徽。",
+   "frames": 20,
+   "shotDir": "effects/017_纵横导航栏",
+   "status": {
+    "library": "ready",
+    "skill": "ready",
+    "workbench": "ready"
+   },
+   "skill": {
+    "spec": "effects/017_纵横导航栏/spec.json",
+    "recipe": "effects/017_纵横导航栏/recipe.md"
+   },
+   "versions": [
+    {
+     "label": "经典版",
+     "dir": "effects/017_纵横导航栏/经典版",
+     "frames": 20
+    },
+    {
+     "label": "偏学术风版",
+     "dir": "effects/017_纵横导航栏/偏学术风版",
+     "frames": 20
+    }
+   ],
+   "notes": "普通版 image-groups 的 photo 组为 0（无用户图片），属设计"
+  },
+  {
+   "id": "效果18",
+   "name": "摄像机动态转场（NO.190）",
+   "group": "motion",
+   "kind": "page",
+   "summary": "7 页摄像机甩动转场：三层图层固定，靠遮罩旋转 + 平滑切换做出镜头感；只需 1 张横图 + 一行副标题。",
+   "frames": 7,
+   "shotDir": "effects/018_摄像机转场",
+   "status": {
+    "library": "ready",
+    "skill": "ready",
+    "workbench": "ready"
+   },
+   "skill": {
+    "spec": "effects/018_摄像机转场/spec.json",
+    "recipe": "effects/018_摄像机转场/recipe.md"
+   }
+  },
+  {
+   "id": "效果19",
+   "name": "情景演绎（双版本）",
+   "group": "motion",
+   "kind": "page",
+   "summary": "13 页电话对话 → 五张招式卡；抠图版与免抠图版两套参考件，按有无透明主体选版。",
+   "frames": 13,
+   "shotDir": "effects/019_情景演绎双版本",
+   "status": {
+    "library": "ready",
+    "skill": "ready",
+    "workbench": "ready"
+   },
+   "skill": {
+    "spec": "effects/019_情景演绎双版本/spec.json",
+    "recipe": "effects/019_情景演绎双版本/recipe.md"
+   },
+   "versions": [
+    {
+     "label": "免抠图版",
+     "dir": "effects/019_情景演绎双版本/免抠图版",
+     "frames": 13
+    },
+    {
+     "label": "抠图版",
+     "dir": "effects/019_情景演绎双版本/抠图版",
+     "frames": 13
+    }
+   ]
+  },
+  {
+   "id": "效果20",
+   "name": "照片接力转场",
+   "group": "motion",
+   "kind": "page",
+   "summary": "3 张照片接力：小图出现 → 铺满成背景 → 下一张画布外进场，Morph 平移放大循环，THANK YOU 收尾。",
+   "frames": 18,
+   "shotDir": "effects/020_照片接力转场",
+   "status": {
+    "library": "ready",
+    "skill": "ready",
+    "workbench": "ready"
+   },
+   "skill": {
+    "spec": "effects/020_照片接力转场/spec.json",
+    "recipe": "effects/020_照片接力转场/recipe.md"
+   }
+  },
+  {
+   "id": "效果21",
+   "name": "词云开场",
+   "group": "motion",
+   "kind": "page",
+   "summary": "单页词云开场：标题 + 引子 + 3 条短句 + 7 个关键词，13 段文字飞入并旋转。",
+   "frames": 1,
+   "shotDir": "effects/021_词云开场",
+   "status": {
+    "library": "ready",
+    "skill": "ready",
+    "workbench": "ready"
+   },
+   "skill": {
+    "spec": "effects/021_词云开场/spec.json",
+    "recipe": "effects/021_词云开场/recipe.md"
+   }
+  },
+  {
+   "id": "效果22",
+   "name": "园林摄影集（相机取景相册）",
+   "group": "motion",
+   "kind": "page",
+   "summary": "33 页摄影集：整页照片 + 相机参数小字，四章结构，章节页大编号配一句引子。",
+   "frames": 33,
+   "shotDir": "effects/022_园林摄影集",
+   "status": {
+    "library": "ready",
+    "skill": "ready",
+    "workbench": "ready"
+   },
+   "skill": {
+    "spec": "effects/022_园林摄影集/spec.json",
+    "recipe": "effects/022_园林摄影集/recipe.md"
+   }
+  },
+  {
+   "id": "效果23",
+   "name": "形状开窗 · 双图分层平滑",
+   "group": "motion",
+   "kind": "page",
+   "summary": "每张照片两份：清晰版铺在幻灯片背景（或母版背景），模糊版做图片对象；白色描边形状用『幻灯片背景填充』当窗户透出清晰层；照片按两块瓦片摆放，一块模糊、一块直接指向背景那张清晰媒体；靠 -1/-2 成对命名做跨页平滑；窗口按顺时针换角，清晰块永远在窗口对角。",
+   "frames": 19,
+   "shotDir": "effects/023_形状开窗",
+   "status": {
+    "library": "ready",
+    "skill": "ready",
+    "workbench": "ready"
+   },
+   "skill": {
+    "spec": "effects/023_形状开窗/spec.json",
+    "recipe": "effects/023_形状开窗/recipe.md"
+   },
+   "libraryId": "023",
+   "notes": "spec 缺 materials 段；工作台用 photoFamilies 兜底算作 6 张照片；check_materials 显示未声明"
+  },
+  {
+   "id": "配色总览",
+   "name": "11 套配色总览",
+   "group": "academic",
+   "kind": "overview",
+   "summary": "主推四色（蓝/红/绿/紫）+ 7 套学科配色；点图放大看色值",
+   "status": {
+    "library": "ready",
+    "skill": "ready",
+    "workbench": "ready"
+   },
+   "skill": {
+    "palettes": "palette-tools/palettes.json",
+    "preview": "palette-tools/preview/配色预览.png"
+   },
+   "frames": 1,
+   "shotDir": "effects/academic/配色总览"
+  },
+  {
+   "id": "学术导航0",
+   "name": "学术导航0（学术蓝示例）",
+   "group": "academic",
+   "kind": "page",
+   "layout": "学术导航0",
+   "palette": "学术蓝",
+   "summary": "纵横导航栏 · 偏学术风；整页配色示例暂只展示学术蓝，其余配色见总览并在生成时重渲染",
+   "status": {
+    "library": "ready",
+    "skill": "ready",
+    "workbench": "ready"
+   },
+   "skill": {
+    "spec": "effects/academic/学术导航0/spec.json",
+    "readme": "effects/academic/学术导航0/README.md"
+   },
+   "frames": 2,
+   "shotDir": "effects/academic/学术导航0"
+  },
+  {
+   "id": "学术模板1·导航栏1",
+   "name": "学术模板1 · 导航栏1（顶部导航）",
+   "group": "academic",
+   "kind": "page",
+   "layout": "导航栏1",
+   "summary": "顶部导航 · 内容页（含导航栏）；先定配色，再填标题/正文/图片",
+   "status": {
+    "library": "ready",
+    "skill": "ready",
+    "workbench": "ready"
+   },
+   "skill": {
+    "readme": "effects/academic/templates/学术模板1/README.md",
+    "reference": "effects/academic/templates/学术模板1/reference/学术蓝-导航栏1-可编辑模板.pptx"
+   },
+   "frames": 2,
+   "shotDir": "effects/academic/学术模板1/导航栏1"
+  },
+  {
+   "id": "学术模板1·导航栏2",
+   "name": "学术模板1 · 导航栏2（顶部导航）",
+   "group": "academic",
+   "kind": "page",
+   "layout": "导航栏2",
+   "summary": "顶部导航 · 内容页（含导航栏）；先定配色，再填标题/正文/图片",
+   "status": {
+    "library": "ready",
+    "skill": "ready",
+    "workbench": "ready"
+   },
+   "skill": {
+    "readme": "effects/academic/templates/学术模板1/README.md",
+    "reference": "effects/academic/templates/学术模板1/reference/学术蓝-导航栏2-可编辑模板.pptx"
+   },
+   "frames": 2,
+   "shotDir": "effects/academic/学术模板1/导航栏2"
+  },
+  {
+   "id": "学术模板1·导航栏3",
+   "name": "学术模板1 · 导航栏3（顶部导航）",
+   "group": "academic",
+   "kind": "page",
+   "layout": "导航栏3",
+   "summary": "顶部导航 · 内容页（含导航栏）；先定配色，再填标题/正文/图片",
+   "status": {
+    "library": "ready",
+    "skill": "ready",
+    "workbench": "ready"
+   },
+   "skill": {
+    "readme": "effects/academic/templates/学术模板1/README.md",
+    "reference": "effects/academic/templates/学术模板1/reference/学术蓝-导航栏3-可编辑模板.pptx"
+   },
+   "frames": 2,
+   "shotDir": "effects/academic/学术模板1/导航栏3"
+  },
+  {
+   "id": "学术模板1·导航栏4",
+   "name": "学术模板1 · 导航栏4（顶部导航）",
+   "group": "academic",
+   "kind": "page",
+   "layout": "导航栏4",
+   "summary": "顶部导航 · 内容页（含导航栏）；先定配色，再填标题/正文/图片",
+   "status": {
+    "library": "ready",
+    "skill": "ready",
+    "workbench": "ready"
+   },
+   "skill": {
+    "readme": "effects/academic/templates/学术模板1/README.md",
+    "reference": "effects/academic/templates/学术模板1/reference/学术蓝-导航栏4-可编辑模板.pptx"
+   },
+   "frames": 2,
+   "shotDir": "effects/academic/学术模板1/导航栏4"
+  },
+  {
+   "id": "学术模板1·导航栏5",
+   "name": "学术模板1 · 导航栏5（顶部导航）",
+   "group": "academic",
+   "kind": "page",
+   "layout": "导航栏5",
+   "summary": "顶部导航 · 内容页（含导航栏）；先定配色，再填标题/正文/图片",
+   "status": {
+    "library": "ready",
+    "skill": "ready",
+    "workbench": "ready"
+   },
+   "skill": {
+    "readme": "effects/academic/templates/学术模板1/README.md",
+    "reference": "effects/academic/templates/学术模板1/reference/学术蓝-导航栏5-可编辑模板.pptx"
+   },
+   "frames": 2,
+   "shotDir": "effects/academic/学术模板1/导航栏5"
+  },
+  {
+   "id": "学术模板1·导航栏6",
+   "name": "学术模板1 · 导航栏6（左侧导航）",
+   "group": "academic",
+   "kind": "page",
+   "layout": "导航栏6",
+   "summary": "左侧导航 · 内容页（含导航栏）；先定配色，再填标题/正文/图片",
+   "status": {
+    "library": "ready",
+    "skill": "ready",
+    "workbench": "ready"
+   },
+   "skill": {
+    "readme": "effects/academic/templates/学术模板1/README.md",
+    "reference": "effects/academic/templates/学术模板1/reference/学术蓝-导航栏6-可编辑模板.pptx"
+   },
+   "frames": 2,
+   "shotDir": "effects/academic/学术模板1/导航栏6"
+  }
+ ],
+ "notes": [
+  "2026-12-20 补全：学术 8 条已有预览帧（free/previews/effects/academic/...），status.workbench=ready；23 个动效 + 8 个学术全部 ready。",
+  "多版本：002 短版/长版、011 多图版/普通版、013 标准版/原始版、017 经典版/偏学术风版、019 免抠图版/抠图版；versions[].dir 相对 previewRoot（previews 包内为 free/previews/effects/<效果>/<版本>/pNN.jpg）。",
+  "已知遗留：效果2-骑行.pptx 无 image-groups（未列入 versions）；效果23 spec 缺 materials。"
+ ]
+}

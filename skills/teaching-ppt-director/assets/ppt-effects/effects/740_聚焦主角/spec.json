@@ -1,0 +1,74 @@
+{
+  "id": "效果740",
+  "name": "聚焦主角",
+  "slug": "740_聚焦主角",
+  "method_kind": "template-clone",
+  "summary": "次要人物退场，主角移到中央并放大，最后出现名字。",
+  "category": "人物与引导",
+  "canvas": {
+    "emu": [
+      12192000,
+      6858000
+    ]
+  },
+  "pages": 1,
+  "layers": [
+    [
+      {
+        "role": "左配角",
+        "asset": "fg_boy",
+        "x": 289,
+        "y": 285,
+        "w": 216,
+        "h": 288
+      },
+      {
+        "role": "主角",
+        "asset": "fg_mid",
+        "x": 597,
+        "y": 285,
+        "w": 216,
+        "h": 288
+      },
+      {
+        "role": "右配角",
+        "asset": "fg_old",
+        "x": 962,
+        "y": 285,
+        "w": 216,
+        "h": 288
+      },
+      {
+        "role": "姓名",
+        "text": "白居易",
+        "x": 640,
+        "y": 511,
+        "w": 1080,
+        "h": 70,
+        "pt": 33,
+        "c": "9C301F"
+      }
+    ]
+  ],
+  "reference": "reference/效果740_聚焦主角.pptx",
+  "preview": "动画效果库.html#740",
+  "animations": "animations.json",
+  "targets": [
+    "左配角",
+    "右配角",
+    "主角",
+    "姓名"
+  ],
+  "source": [
+    "YouTube",
+    "镜头缩放",
+    "https://www.youtube.com/watch?v=RN3SQIMPmu4"
+  ],
+  "materials": {
+    "min": 0,
+    "max": 3,
+    "aspects": [],
+    "deficit": "none",
+    "requirement": "已配示例，可直接复用。换图时保持原有图层的长宽比。"
+  }
+}

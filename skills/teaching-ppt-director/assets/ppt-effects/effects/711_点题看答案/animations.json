@@ -1,0 +1,36 @@
+{
+  "pages": [
+    {
+      "groups": [
+        {
+          "mode": "trigger",
+          "target": "问题",
+          "actions": [
+            {
+              "role": "答案",
+              "op": "grow",
+              "ms": 420,
+              "delay": 0,
+              "arg": [
+                0.77,
+                0.77
+              ],
+              "bounce": false
+            },
+            {
+              "role": "依据",
+              "op": "wipe",
+              "ms": 500,
+              "delay": 360,
+              "arg": "right",
+              "bounce": false
+            }
+          ]
+        }
+      ],
+      "transition": null,
+      "ms": 820
+    }
+  ],
+  "pairs": []
+}

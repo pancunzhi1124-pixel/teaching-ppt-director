@@ -1,0 +1,79 @@
+{
+  "pages": [
+    {
+      "groups": [
+        {
+          "mode": "trigger",
+          "target": "选项甲",
+          "actions": [
+            {
+              "role": "选项甲",
+              "op": "path",
+              "ms": 340,
+              "delay": 0,
+              "arg": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  -9,
+                  0
+                ],
+                [
+                  8,
+                  0
+                ],
+                [
+                  -5,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ]
+              ],
+              "bounce": false
+            },
+            {
+              "role": "提示",
+              "op": "in",
+              "ms": 350,
+              "delay": 195,
+              "arg": null,
+              "bounce": false
+            }
+          ]
+        },
+        {
+          "mode": "trigger",
+          "target": "选项乙",
+          "actions": [
+            {
+              "role": "选项乙",
+              "op": "color",
+              "ms": 260,
+              "delay": 0,
+              "arg": "0F5646",
+              "bounce": false
+            },
+            {
+              "role": "表扬",
+              "op": "grow",
+              "ms": 420,
+              "delay": 180,
+              "arg": [
+                0.77,
+                0.77
+              ],
+              "bounce": false
+            }
+          ]
+        }
+      ],
+      "transition": null,
+      "ms": 820
+    }
+  ],
+  "pairs": []
+}

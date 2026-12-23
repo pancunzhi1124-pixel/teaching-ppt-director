@@ -1,0 +1,62 @@
+{
+  "pages": [
+    {
+      "groups": [
+        {
+          "mode": "auto",
+          "target": null,
+          "actions": [
+            {
+              "role": "落花",
+              "op": "path",
+              "ms": 3050,
+              "delay": 0,
+              "arg": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  -83,
+                  50
+                ],
+                [
+                  -65,
+                  128
+                ],
+                [
+                  -228,
+                  224
+                ],
+                [
+                  -294,
+                  315
+                ]
+              ],
+              "bounce": false
+            },
+            {
+              "role": "落花",
+              "op": "spin",
+              "ms": 3050,
+              "delay": 0,
+              "arg": 292,
+              "bounce": false
+            },
+            {
+              "role": "落花",
+              "op": "out",
+              "ms": 520,
+              "delay": 2530,
+              "arg": null,
+              "bounce": false
+            }
+          ]
+        }
+      ],
+      "transition": null,
+      "ms": 820
+    }
+  ],
+  "pairs": []
+}

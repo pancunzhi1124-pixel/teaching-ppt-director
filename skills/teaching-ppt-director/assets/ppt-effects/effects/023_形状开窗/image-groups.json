@@ -1,0 +1,286 @@
+{
+ "status": "build-generated",
+ "groups": [
+  {
+   "id": "img-1",
+   "media": "media/image2.png",
+   "replaceable": "photo",
+   "slots": [
+    {
+     "page": 6,
+     "carrier": "pic",
+     "shape": "图片 1",
+     "blipOrder": 0,
+     "blip_order": 0
+    },
+    {
+     "page": 7,
+     "carrier": "pic",
+     "shape": "图片 1",
+     "blipOrder": 0,
+     "blip_order": 0
+    },
+    {
+     "page": 8,
+     "carrier": "pic",
+     "shape": "图片 1",
+     "blipOrder": 0,
+     "blip_order": 0
+    },
+    {
+     "page": 9,
+     "carrier": "pic",
+     "shape": "图片 1",
+     "blipOrder": 0,
+     "blip_order": 0
+    },
+    {
+     "page": 10,
+     "carrier": "pic",
+     "shape": "图片 1",
+     "blipOrder": 0,
+     "blip_order": 0
+    }
+   ]
+  },
+  {
+   "id": "img-2",
+   "media": "media/image3.png",
+   "replaceable": "photo",
+   "slots": [
+    {
+     "page": 11,
+     "carrier": "bg",
+     "shape": "",
+     "blipOrder": 0,
+     "blip_order": 0
+    },
+    {
+     "page": 12,
+     "carrier": "bg",
+     "shape": "",
+     "blipOrder": 0,
+     "blip_order": 0
+    },
+    {
+     "page": 13,
+     "carrier": "bg",
+     "shape": "",
+     "blipOrder": 0,
+     "blip_order": 0
+    },
+    {
+     "page": 14,
+     "carrier": "bg",
+     "shape": "",
+     "blipOrder": 0,
+     "blip_order": 0
+    },
+    {
+     "page": 15,
+     "carrier": "bg",
+     "shape": "",
+     "blipOrder": 0,
+     "blip_order": 0
+    }
+   ]
+  },
+  {
+   "id": "img-3",
+   "media": "media/image4.png",
+   "replaceable": "photo",
+   "slots": [
+    {
+     "page": 11,
+     "carrier": "pic",
+     "shape": "图片2",
+     "blipOrder": 1,
+     "blip_order": 1
+    },
+    {
+     "page": 12,
+     "carrier": "pic",
+     "shape": "图片2",
+     "blipOrder": 1,
+     "blip_order": 1
+    },
+    {
+     "page": 13,
+     "carrier": "pic",
+     "shape": "图片2",
+     "blipOrder": 1,
+     "blip_order": 1
+    },
+    {
+     "page": 14,
+     "carrier": "pic",
+     "shape": "图片2",
+     "blipOrder": 1,
+     "blip_order": 1
+    },
+    {
+     "page": 15,
+     "carrier": "pic",
+     "shape": "图片2",
+     "blipOrder": 1,
+     "blip_order": 1
+    }
+   ]
+  },
+  {
+   "id": "img-4",
+   "media": "media/image5.png",
+   "replaceable": "photo",
+   "slots": [
+    {
+     "page": 15,
+     "carrier": "pic",
+     "shape": "!!图片 3-1",
+     "blipOrder": 2,
+     "blip_order": 2
+    },
+    {
+     "page": 15,
+     "carrier": "pic",
+     "shape": "!!图片 3-2",
+     "blipOrder": 3,
+     "blip_order": 3
+    },
+    {
+     "page": 16,
+     "carrier": "pic",
+     "shape": "!!图片 3-1",
+     "blipOrder": 1,
+     "blip_order": 1
+    }
+   ]
+  },
+  {
+   "id": "img-5",
+   "media": "media/image6.jpg",
+   "replaceable": "photo",
+   "slots": [
+    {
+     "page": 16,
+     "carrier": "bg",
+     "shape": "",
+     "blipOrder": 0,
+     "blip_order": 0
+    },
+    {
+     "page": 16,
+     "carrier": "pic",
+     "shape": "!!图片 3-2",
+     "blipOrder": 2,
+     "blip_order": 2
+    }
+   ]
+  },
+  {
+   "id": "img-6",
+   "media": "media/image7.png",
+   "replaceable": "photo",
+   "slots": [
+    {
+     "page": 17,
+     "carrier": "bg",
+     "shape": "",
+     "blipOrder": 0,
+     "blip_order": 0
+    },
+    {
+     "page": 17,
+     "carrier": "pic",
+     "shape": "!!图片 3-2",
+     "blipOrder": 2,
+     "blip_order": 2
+    }
+   ]
+  },
+  {
+   "id": "img-7",
+   "media": "media/image8.png",
+   "replaceable": "photo",
+   "slots": [
+    {
+     "page": 17,
+     "carrier": "pic",
+     "shape": "!!图片 3-1",
+     "blipOrder": 1,
+     "blip_order": 1
+    }
+   ]
+  },
+  {
+   "id": "img-8",
+   "media": "media/image9.png",
+   "replaceable": "photo",
+   "slots": [
+    {
+     "page": 18,
+     "carrier": "bg",
+     "shape": "",
+     "blipOrder": 0,
+     "blip_order": 0
+    },
+    {
+     "page": 18,
+     "carrier": "pic",
+     "shape": "!!图片 3-2",
+     "blipOrder": 2,
+     "blip_order": 2
+    }
+   ]
+  },
+  {
+   "id": "img-9",
+   "media": "media/image10.png",
+   "replaceable": "photo",
+   "slots": [
+    {
+     "page": 18,
+     "carrier": "pic",
+     "shape": "!!图片 3-1",
+     "blipOrder": 1,
+     "blip_order": 1
+    }
+   ]
+  },
+  {
+   "id": "img-10",
+   "media": "media/image11.png",
+   "replaceable": "photo",
+   "slots": [
+    {
+     "page": 19,
+     "carrier": "bg",
+     "shape": "",
+     "blipOrder": 0,
+     "blip_order": 0
+    },
+    {
+     "page": 19,
+     "carrier": "pic",
+     "shape": "!!图片 3-2",
+     "blipOrder": 2,
+     "blip_order": 2
+    }
+   ]
+  },
+  {
+   "id": "img-11",
+   "media": "media/image12.png",
+   "replaceable": "photo",
+   "slots": [
+    {
+     "page": 19,
+     "carrier": "pic",
+     "shape": "!!图片 3-1",
+     "blipOrder": 1,
+     "blip_order": 1
+    }
+   ]
+  }
+ ],
+ "reference": "参考件-效果23.pptx"
+}

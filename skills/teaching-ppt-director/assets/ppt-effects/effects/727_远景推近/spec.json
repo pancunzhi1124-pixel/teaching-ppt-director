@@ -1,0 +1,56 @@
+{
+  "id": "效果727",
+  "name": "远景推近",
+  "slug": "727_远景推近",
+  "method_kind": "template-clone",
+  "summary": "先看到整幅画，再放大，最后落到需要观察的地方。",
+  "category": "画面与叙事",
+  "canvas": {
+    "emu": [
+      12192000,
+      6858000
+    ]
+  },
+  "pages": 1,
+  "layers": [
+    [
+      {
+        "role": "远景",
+        "asset": "peach_seek",
+        "x": 640,
+        "y": 292,
+        "w": 483,
+        "h": 273
+      },
+      {
+        "role": "地点",
+        "text": "山寺旁",
+        "x": 640,
+        "y": 525,
+        "w": 1080,
+        "h": 59,
+        "pt": 28,
+        "c": "9C301F"
+      }
+    ]
+  ],
+  "reference": "reference/效果727_远景推近.pptx",
+  "preview": "动画效果库.html#727",
+  "animations": "animations.json",
+  "targets": [
+    "远景",
+    "地点"
+  ],
+  "source": [
+    "YouTube",
+    "镜头缩放",
+    "https://www.youtube.com/watch?v=RN3SQIMPmu4"
+  ],
+  "materials": {
+    "min": 0,
+    "max": 1,
+    "aspects": [],
+    "deficit": "none",
+    "requirement": "已配示例，可直接复用。换图时保持原有图层的长宽比。"
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "id": "效果744",
+  "name": "圆形开窗",
+  "slug": "744_圆形开窗",
+  "method_kind": "template-clone",
+  "summary": "第二页从中心圆形展开，逐渐填满画面。",
+  "category": "跨页切换",
+  "canvas": {
+    "emu": [
+      12192000,
+      6858000
+    ]
+  },
+  "pages": 2,
+  "layers": [
+    [
+      {
+        "role": "起景",
+        "asset": "bio_writing",
+        "x": 640,
+        "y": 306,
+        "w": 624,
+        "h": 339
+      }
+    ],
+    [
+      {
+        "role": "落景",
+        "asset": "video_river",
+        "x": 640,
+        "y": 306,
+        "w": 624,
+        "h": 339
+      }
+    ]
+  ],
+  "reference": "reference/效果744_圆形开窗.pptx",
+  "preview": "动画效果库.html#744",
+  "animations": "animations.json",
+  "targets": [],
+  "source": [
+    "哔哩哔哩",
+    "放大镜与局部聚焦",
+    "https://www.bilibili.com/video/BV1zi4y187nB/"
+  ],
+  "materials": {
+    "min": 0,
+    "max": 1,
+    "aspects": [],
+    "deficit": "none",
+    "requirement": "已配示例，可直接复用。换图时保持原有图层的长宽比。"
+  }
+}

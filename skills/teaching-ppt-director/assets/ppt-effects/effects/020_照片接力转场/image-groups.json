@@ -1,0 +1,267 @@
+{
+ "groups": [
+  {
+   "id": "img-1",
+   "media": "media/image1.jpeg",
+   "variants": [
+    "image1.jpeg"
+   ],
+   "replaceable": "photo",
+   "slots": [
+    {
+     "page": 5,
+     "carrier": "pic",
+     "shape": "图片 1"
+    }
+   ]
+  },
+  {
+   "id": "img-2",
+   "media": "media/image10.jpg",
+   "variants": [
+    "image10.jpg"
+   ],
+   "replaceable": "photo",
+   "slots": [
+    {
+     "page": 16,
+     "carrier": "bg",
+     "shape": ""
+    },
+    {
+     "page": 16,
+     "carrier": "bgFill",
+     "shape": "矩形: 圆角 1"
+    },
+    {
+     "page": 16,
+     "carrier": "bgFill",
+     "shape": "矩形: 圆角 22"
+    },
+    {
+     "page": 16,
+     "carrier": "bgFill",
+     "shape": "矩形: 圆角 24"
+    }
+   ]
+  },
+  {
+   "id": "img-3",
+   "media": "media/image2.jpg",
+   "variants": [
+    "image2.jpg"
+   ],
+   "replaceable": "photo",
+   "slots": [
+    {
+     "page": 6,
+     "carrier": "bg",
+     "shape": ""
+    }
+   ]
+  },
+  {
+   "id": "img-4",
+   "media": "media/image3.jpeg",
+   "variants": [
+    "image3.jpeg"
+   ],
+   "replaceable": "photo",
+   "slots": [
+    {
+     "page": 6,
+     "carrier": "pic",
+     "shape": "图片 2"
+    },
+    {
+     "page": 7,
+     "carrier": "pic",
+     "shape": "图片 2"
+    },
+    {
+     "page": 8,
+     "carrier": "pic",
+     "shape": "图片 2"
+    },
+    {
+     "page": 9,
+     "carrier": "pic",
+     "shape": "图片 2"
+    }
+   ]
+  },
+  {
+   "id": "img-5",
+   "media": "media/image4.jpeg",
+   "variants": [
+    "image4.jpeg"
+   ],
+   "replaceable": "photo",
+   "slots": [
+    {
+     "page": 6,
+     "carrier": "pic",
+     "shape": "图片 3"
+    },
+    {
+     "page": 7,
+     "carrier": "pic",
+     "shape": "图片 3"
+    },
+    {
+     "page": 10,
+     "carrier": "pic",
+     "shape": "图片 3"
+    },
+    {
+     "page": 11,
+     "carrier": "pic",
+     "shape": "图片 3"
+    },
+    {
+     "page": 12,
+     "carrier": "pic",
+     "shape": "图片 3"
+    },
+    {
+     "page": 13,
+     "carrier": "pic",
+     "shape": "图片 3"
+    },
+    {
+     "page": 14,
+     "carrier": "pic",
+     "shape": "图片 3"
+    }
+   ]
+  },
+  {
+   "id": "img-6",
+   "media": "media/image5.jpg",
+   "variants": [
+    "image5.jpg"
+   ],
+   "replaceable": "photo",
+   "slots": [
+    {
+     "page": 7,
+     "carrier": "bg",
+     "shape": ""
+    }
+   ]
+  },
+  {
+   "id": "img-7",
+   "media": "media/image6.jpg",
+   "variants": [
+    "image6.jpg"
+   ],
+   "replaceable": "photo",
+   "slots": [
+    {
+     "page": 10,
+     "carrier": "bg",
+     "shape": ""
+    },
+    {
+     "page": 10,
+     "carrier": "bgFill",
+     "shape": "任意多边形: 形状 22"
+    }
+   ]
+  },
+  {
+   "id": "img-8",
+   "media": "media/image7.jpg",
+   "variants": [
+    "image7.jpg"
+   ],
+   "replaceable": "photo",
+   "slots": [
+    {
+     "page": 11,
+     "carrier": "bg",
+     "shape": ""
+    },
+    {
+     "page": 11,
+     "carrier": "bgFill",
+     "shape": "任意多边形: 形状 22"
+    }
+   ]
+  },
+  {
+   "id": "img-9",
+   "media": "media/image8.jpg",
+   "variants": [
+    "image8.jpg"
+   ],
+   "replaceable": "photo",
+   "slots": [
+    {
+     "page": 12,
+     "carrier": "bg",
+     "shape": ""
+    },
+    {
+     "page": 12,
+     "carrier": "bgFill",
+     "shape": "任意多边形: 形状 22"
+    }
+   ]
+  },
+  {
+   "id": "img-10",
+   "media": "media/image9.jpg",
+   "variants": [
+    "image9.jpg"
+   ],
+   "replaceable": "photo",
+   "slots": [
+    {
+     "page": 15,
+     "carrier": "bg",
+     "shape": ""
+    },
+    {
+     "page": 15,
+     "carrier": "bgFill",
+     "shape": "矩形: 圆角 1"
+    },
+    {
+     "page": 15,
+     "carrier": "bgFill",
+     "shape": "矩形: 圆角 22"
+    },
+    {
+     "page": 15,
+     "carrier": "bgFill",
+     "shape": "矩形: 圆角 24"
+    }
+   ]
+  }
+ ],
+ "mergedPairs": [],
+ "suspiciousPairs": [
+  [
+   "image1.jpeg",
+   "image2.jpg",
+   0.05
+  ],
+  [
+   "image3.jpeg",
+   "image6.jpg",
+   0.03
+  ],
+  [
+   "image4.jpeg",
+   "image9.jpg",
+   0.08
+  ]
+ ],
+ "warnings": [],
+ "effect": "020_照片接力转场",
+ "reference": "参考件-园林版.pptx",
+ "overrideNote": "同媒体=同图，不同媒体=不同图",
+ "status": "confirmed-2026-11-29"
+}

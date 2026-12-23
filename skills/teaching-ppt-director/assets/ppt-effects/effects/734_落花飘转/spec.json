@@ -1,0 +1,53 @@
+{
+  "id": "效果734",
+  "name": "落花飘转",
+  "slug": "734_落花飘转",
+  "method_kind": "template-clone",
+  "summary": "花瓣沿弧线缓慢飘落，同时翻转，接近地面时淡出。",
+  "category": "人物与引导",
+  "canvas": {
+    "emu": [
+      12192000,
+      6858000
+    ]
+  },
+  "pages": 1,
+  "layers": [
+    [
+      {
+        "role": "花枝",
+        "asset": "fg_branch",
+        "x": 914,
+        "y": 220,
+        "w": 369,
+        "h": 235
+      },
+      {
+        "role": "落花",
+        "asset": "petal",
+        "x": 785,
+        "y": 274,
+        "w": 76,
+        "h": 78
+      }
+    ]
+  ],
+  "reference": "reference/效果734_落花飘转.pptx",
+  "preview": "动画效果库.html#734",
+  "animations": "animations.json",
+  "targets": [
+    "落花"
+  ],
+  "source": [
+    "Microsoft",
+    "自定义路径",
+    "https://support.microsoft.com/en-gb/powerpoint/add-a-motion-path-animation-effect"
+  ],
+  "materials": {
+    "min": 0,
+    "max": 2,
+    "aspects": [],
+    "deficit": "none",
+    "requirement": "已配示例，可直接复用。换图时保持原有图层的长宽比。"
+  }
+}

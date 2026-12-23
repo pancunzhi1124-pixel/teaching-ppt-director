@@ -1,0 +1,56 @@
+{
+  "id": "效果731",
+  "name": "人物走入画面",
+  "slug": "731_人物走入画面",
+  "method_kind": "template-clone",
+  "summary": "人物向前移动并轻微起伏，站稳后出现诗句。",
+  "category": "人物与引导",
+  "canvas": {
+    "emu": [
+      12192000,
+      6858000
+    ]
+  },
+  "pages": 1,
+  "layers": [
+    [
+      {
+        "role": "人物",
+        "asset": "fg_mid",
+        "x": 333,
+        "y": 345,
+        "w": 279,
+        "h": 431
+      },
+      {
+        "role": "诗句",
+        "text": "山寺桃花始盛开。",
+        "x": 797,
+        "y": 292,
+        "w": 702,
+        "h": 89,
+        "pt": 42,
+        "c": "9C301F"
+      }
+    ]
+  ],
+  "reference": "reference/效果731_人物走入画面.pptx",
+  "preview": "动画效果库.html#731",
+  "animations": "animations.json",
+  "targets": [
+    "人物",
+    "诗句"
+  ],
+  "source": [
+    "Microsoft",
+    "自定义路径",
+    "https://support.microsoft.com/en-gb/powerpoint/add-a-motion-path-animation-effect"
+  ],
+  "materials": {
+    "min": 0,
+    "max": 1,
+    "aspects": [],
+    "deficit": "none",
+    "requirement": "已配示例，可直接复用。换图时保持原有图层的长宽比。"
+  }
+}

@@ -1,0 +1,1971 @@
+{
+  "catalogVersion": 1,
+  "generatedAt": "2026-12-20T10:35:47+08:00",
+  "library": {
+    "version": "1.1.2-local-teaching.1",
+    "original": "dd00562",
+    "extends": "HY-hue113/ppt-effects-workbench v1.1.2"
+  },
+  "previewRoot": "free/previews",
+  "previewRootNote": "编号 1 至 23 的帧图在 free/previews 下。全部编号可用 previewPage 打开离线预览。",
+  "effects": [
+    {
+      "id": "效果1",
+      "name": "湖景斜切滑入",
+      "group": "motion",
+      "kind": "page",
+      "summary": "左侧灰底黑字标题自左滑入，右侧斜切彩色带自右滑入；2 页，平滑 1 秒。",
+      "frames": 2,
+      "shotDir": "effects/001_湖景斜切",
+      "status": {
+        "library": "ready",
+        "skill": "ready",
+        "workbench": "ready"
+      },
+      "skill": {
+        "spec": "effects/001_湖景斜切/spec.json",
+        "recipe": "effects/001_湖景斜切/recipe.md"
+      },
+      "samples": [
+        "effects/001_湖景斜切/reference/效果1.pptx"
+      ],
+      "previewPage": "动画效果库.html#1"
+    },
+    {
+      "id": "效果2",
+      "name": "玻璃碎片散开",
+      "group": "motion",
+      "kind": "page",
+      "summary": "四块「玻璃」从中心叠起、散开、排成一行；短版 3 页 / 长版 19 页，平滑 2 秒。",
+      "frames": 19,
+      "shotDir": "effects/002_玻璃碎片",
+      "status": {
+        "library": "ready",
+        "skill": "ready",
+        "workbench": "ready"
+      },
+      "skill": {
+        "spec": "effects/002_玻璃碎片/spec.json",
+        "recipe": "effects/002_玻璃碎片/recipe.md"
+      },
+      "versions": [
+        {
+          "label": "短版",
+          "dir": "effects/002_玻璃碎片/短版",
+          "frames": 3
+        },
+        {
+          "label": "长版",
+          "dir": "effects/002_玻璃碎片/长版",
+          "frames": 19
+        }
+      ],
+      "notes": "参考件 效果2-骑行.pptx 没有对应 image-groups（文档也没提它），已记入库侧待办",
+      "samples": [
+        "effects/002_玻璃碎片/reference/效果2-长版.pptx",
+        "effects/002_玻璃碎片/reference/效果2-骑行.pptx",
+        "effects/002_玻璃碎片/reference/效果2.pptx"
+      ],
+      "previewPage": "动画效果库.html#2"
+    },
+    {
+      "id": "效果3",
+      "name": "哲学字动（12页 typographic morph）",
+      "group": "motion",
+      "kind": "page",
+      "summary": "巨型字母位移 + 照片整页穿插，页数 = 图数×2+2；自动换片。",
+      "frames": 12,
+      "shotDir": "effects/003_哲学字动",
+      "status": {
+        "library": "ready",
+        "skill": "ready",
+        "workbench": "ready"
+      },
+      "skill": {
+        "spec": "effects/003_哲学字动/spec.json",
+        "recipe": "effects/003_哲学字动/recipe.md"
+      },
+      "samples": [
+        "effects/003_哲学字动/reference/效果3.pptx"
+      ],
+      "previewPage": "动画效果库.html#3"
+    },
+    {
+      "id": "效果4",
+      "name": "扇形展开",
+      "group": "motion",
+      "kind": "page",
+      "summary": "12 片扇形收拢后 2 秒展开成扇面，竖排标题随后滑入。",
+      "frames": 2,
+      "shotDir": "effects/004_扇形展开",
+      "status": {
+        "library": "ready",
+        "skill": "ready",
+        "workbench": "ready"
+      },
+      "skill": {
+        "spec": "effects/004_扇形展开/spec.json",
+        "recipe": "effects/004_扇形展开/recipe.md"
+      },
+      "samples": [
+        "effects/004_扇形展开/reference/效果4.pptx"
+      ],
+      "previewPage": "动画效果库.html#4"
+    },
+    {
+      "id": "效果5",
+      "name": "三段上滚",
+      "group": "motion",
+      "kind": "page",
+      "summary": "三页共用一张底图，正文随翻页上滚，配大号章节号与弧形线。",
+      "frames": 3,
+      "shotDir": "effects/005_三段上滚",
+      "status": {
+        "library": "ready",
+        "skill": "ready",
+        "workbench": "ready"
+      },
+      "skill": {
+        "spec": "effects/005_三段上滚/spec.json",
+        "recipe": "effects/005_三段上滚/recipe.md"
+      },
+      "samples": [
+        "effects/005_三段上滚/reference/效果5.pptx"
+      ],
+      "previewPage": "动画效果库.html#5"
+    },
+    {
+      "id": "效果6",
+      "name": "加载指针",
+      "group": "motion",
+      "kind": "page",
+      "summary": "单页：深色底 + 七段变速旋转指针 + 标题淡入 + 百叶窗退场。",
+      "frames": 1,
+      "shotDir": "effects/006_加载指针",
+      "status": {
+        "library": "ready",
+        "skill": "ready",
+        "workbench": "ready"
+      },
+      "skill": {
+        "spec": "effects/006_加载指针/spec.json",
+        "recipe": "effects/006_加载指针/recipe.md"
+      },
+      "samples": [
+        "effects/006_加载指针/reference/效果6.pptx"
+      ],
+      "previewPage": "动画效果库.html#6"
+    },
+    {
+      "id": "效果7",
+      "name": "环形开场",
+      "group": "motion",
+      "kind": "page",
+      "summary": "48 片刀片扫光开场 → 圆形取景 → 四字散排；整套 25 页。",
+      "frames": 25,
+      "shotDir": "effects/007_环形开场",
+      "status": {
+        "library": "ready",
+        "skill": "ready",
+        "workbench": "ready"
+      },
+      "skill": {
+        "spec": "effects/007_环形开场/spec.json",
+        "recipe": "effects/007_环形开场/recipe.md"
+      },
+      "samples": [
+        "effects/007_环形开场/reference/效果7.pptx"
+      ],
+      "previewPage": "动画效果库.html#7"
+    },
+    {
+      "id": "效果8",
+      "name": "纯矢量动画",
+      "group": "motion",
+      "kind": "page",
+      "summary": "33 页纯矢量版式（封面/转盘目录/四章/大数字/评估/时间轴），只换文字。",
+      "frames": 33,
+      "shotDir": "effects/008_纯矢量动画",
+      "status": {
+        "library": "ready",
+        "skill": "ready",
+        "workbench": "ready"
+      },
+      "skill": {
+        "spec": "effects/008_纯矢量动画/spec.json",
+        "recipe": "effects/008_纯矢量动画/recipe.md"
+      },
+      "samples": [
+        "effects/008_纯矢量动画/reference/职业规划-纯版式.pptx"
+      ],
+      "previewPage": "动画效果库.html#8"
+    },
+    {
+      "id": "效果9",
+      "name": "金边弧线",
+      "group": "motion",
+      "kind": "page",
+      "summary": "白底 + 深蓝弧线 + 圆形取景 + 超大数字；19 页，慢速切换 + 自动换片 2 秒。",
+      "frames": 19,
+      "shotDir": "effects/009_金边弧线",
+      "status": {
+        "library": "ready",
+        "skill": "ready",
+        "workbench": "ready"
+      },
+      "skill": {
+        "spec": "effects/009_金边弧线/spec.json",
+        "recipe": "effects/009_金边弧线/recipe.md"
+      },
+      "samples": [
+        "effects/009_金边弧线/reference/效果9.pptx"
+      ],
+      "previewPage": "动画效果库.html#9"
+    },
+    {
+      "id": "效果10",
+      "name": "暗红塔影",
+      "group": "motion",
+      "kind": "page",
+      "summary": "深红底 + 金色线稿 + 光晕光束；11 页，平滑 1.8 秒。",
+      "frames": 11,
+      "shotDir": "effects/010_暗红塔影",
+      "status": {
+        "library": "ready",
+        "skill": "ready",
+        "workbench": "ready"
+      },
+      "skill": {
+        "spec": "effects/010_暗红塔影/spec.json",
+        "recipe": "effects/010_暗红塔影/recipe.md"
+      },
+      "samples": [
+        "effects/010_暗红塔影/reference/效果10.pptx"
+      ],
+      "previewPage": "动画效果库.html#10"
+    },
+    {
+      "id": "效果11",
+      "name": "中式滑转（多图版）",
+      "group": "motion",
+      "kind": "page",
+      "summary": "每张图一块竖版面板，滑动换页；9 张图 → 10 页，适合多图集。",
+      "frames": 10,
+      "shotDir": "effects/011_中式滑转",
+      "status": {
+        "library": "ready",
+        "skill": "ready",
+        "workbench": "ready"
+      },
+      "skill": {
+        "spec": "effects/011_中式滑转/spec.json",
+        "recipe": "effects/011_中式滑转/recipe.md"
+      },
+      "versions": [
+        {
+          "label": "多图版",
+          "dir": "effects/011_中式滑转/多图版",
+          "frames": 10
+        },
+        {
+          "label": "普通版",
+          "dir": "effects/011_中式滑转/普通版",
+          "frames": 5
+        }
+      ],
+      "samples": [
+        "effects/011_中式滑转/reference/效果11-多图版.pptx",
+        "effects/011_中式滑转/reference/效果11.pptx"
+      ],
+      "previewPage": "动画效果库.html#11"
+    },
+    {
+      "id": "效果12",
+      "name": "六边形旋转",
+      "group": "motion",
+      "kind": "page",
+      "summary": "6 页：满页底图 + 白线外六边形旋转 + 图片填充内六边形；每页一张图。",
+      "frames": 6,
+      "shotDir": "effects/012_六边形旋转",
+      "status": {
+        "library": "ready",
+        "skill": "ready",
+        "workbench": "ready"
+      },
+      "skill": {
+        "spec": "effects/012_六边形旋转/spec.json",
+        "recipe": "effects/012_六边形旋转/recipe.md"
+      },
+      "samples": [
+        "effects/012_六边形旋转/reference/效果12.pptx"
+      ],
+      "previewPage": "动画效果库.html#12"
+    },
+    {
+      "id": "效果13",
+      "name": "模糊遮罩",
+      "group": "motion",
+      "kind": "page",
+      "summary": "5 页：模糊满页底图 + 大字三段位移（飞入/停留/推出）；可单图共用，也可每页一张。",
+      "frames": 5,
+      "shotDir": "effects/013_模糊遮罩",
+      "status": {
+        "library": "ready",
+        "skill": "ready",
+        "workbench": "ready"
+      },
+      "skill": {
+        "spec": "effects/013_模糊遮罩/spec.json",
+        "recipe": "effects/013_模糊遮罩/recipe.md"
+      },
+      "versions": [
+        {
+          "label": "标准版",
+          "dir": "effects/013_模糊遮罩/标准版",
+          "frames": 5
+        },
+        {
+          "label": "原始版",
+          "dir": "effects/013_模糊遮罩/原始版",
+          "frames": 5
+        }
+      ],
+      "samples": [
+        "effects/013_模糊遮罩/reference/效果13.pptx"
+      ],
+      "previewPage": "动画效果库.html#13"
+    },
+    {
+      "id": "效果14",
+      "name": "立体图片轮播",
+      "group": "motion",
+      "kind": "page",
+      "summary": "11 页立体轮播：顶部 01–10 标签、每页一张大图 + 缩略图，左右推拉。",
+      "frames": 11,
+      "shotDir": "effects/014_图片轮播",
+      "status": {
+        "library": "ready",
+        "skill": "ready",
+        "workbench": "ready"
+      },
+      "skill": {
+        "spec": "effects/014_图片轮播/spec.json",
+        "recipe": "effects/014_图片轮播/recipe.md"
+      },
+      "samples": [
+        "effects/014_图片轮播/reference/效果14.pptx"
+      ],
+      "previewPage": "动画效果库.html#14"
+    },
+    {
+      "id": "效果15",
+      "name": "枫叶飘动",
+      "group": "motion",
+      "kind": "page",
+      "summary": "单页：满页图片背景 + 枫叶路径飘动 + 大标题；只换背景图与文字。",
+      "frames": 1,
+      "shotDir": "effects/015_枫叶飘动",
+      "status": {
+        "library": "ready",
+        "skill": "ready",
+        "workbench": "ready"
+      },
+      "skill": {
+        "spec": "effects/015_枫叶飘动/spec.json",
+        "recipe": "effects/015_枫叶飘动/recipe.md"
+      },
+      "samples": [
+        "effects/015_枫叶飘动/reference/效果15.pptx"
+      ],
+      "previewPage": "动画效果库.html#15"
+    },
+    {
+      "id": "效果16",
+      "name": "扫光动画",
+      "group": "motion",
+      "kind": "page",
+      "summary": "单页开场：梯形/组合滑动 + 多段文字按序出现，共 99 个动画节点",
+      "frames": 1,
+      "shotDir": "effects/016_扫光动画",
+      "status": {
+        "library": "ready",
+        "skill": "ready",
+        "workbench": "ready"
+      },
+      "skill": {
+        "spec": "effects/016_扫光动画/spec.json",
+        "recipe": "effects/016_扫光动画/recipe.md"
+      },
+      "samples": [
+        "effects/016_扫光动画/reference/效果16.pptx"
+      ],
+      "previewPage": "动画效果库.html#16"
+    },
+    {
+      "id": "效果17",
+      "name": "纵横导航栏",
+      "group": "motion",
+      "kind": "page",
+      "summary": "20 页导航骨架：顶部横条与左侧竖条两种，含章节高亮与分页示例；只换文字、配色与校徽。",
+      "frames": 20,
+      "shotDir": "effects/017_纵横导航栏",
+      "status": {
+        "library": "ready",
+        "skill": "ready",
+        "workbench": "ready"
+      },
+      "skill": {
+        "spec": "effects/017_纵横导航栏/spec.json",
+        "recipe": "effects/017_纵横导航栏/recipe.md"
+      },
+      "versions": [
+        {
+          "label": "经典版",
+          "dir": "effects/017_纵横导航栏/经典版",
+          "frames": 20
+        },
+        {
+          "label": "偏学术风版",
+          "dir": "effects/017_纵横导航栏/偏学术风版",
+          "frames": 20
+        }
+      ],
+      "notes": "普通版 image-groups 的 photo 组为 0（无用户图片），属设计",
+      "samples": [
+        "effects/017_纵横导航栏/reference/效果17-偏学术风版.pptx",
+        "effects/017_纵横导航栏/reference/效果17.pptx"
+      ],
+      "previewPage": "动画效果库.html#17"
+    },
+    {
+      "id": "效果18",
+      "name": "摄像机动态转场（NO.190）",
+      "group": "motion",
+      "kind": "page",
+      "summary": "7 页摄像机甩动转场：三层图层固定，靠遮罩旋转 + 平滑切换做出镜头感；只需 1 张横图 + 一行副标题。",
+      "frames": 7,
+      "shotDir": "effects/018_摄像机转场",
+      "status": {
+        "library": "ready",
+        "skill": "ready",
+        "workbench": "ready"
+      },
+      "skill": {
+        "spec": "effects/018_摄像机转场/spec.json",
+        "recipe": "effects/018_摄像机转场/recipe.md"
+      },
+      "samples": [
+        "effects/018_摄像机转场/reference/摄像机转场-参考件.pptx"
+      ],
+      "previewPage": "动画效果库.html#18"
+    },
+    {
+      "id": "效果19",
+      "name": "情景演绎（双版本）",
+      "group": "motion",
+      "kind": "page",
+      "summary": "13 页电话对话 → 五张招式卡；抠图版与免抠图版两套参考件，按有无透明主体选版。",
+      "frames": 13,
+      "shotDir": "effects/019_情景演绎双版本",
+      "status": {
+        "library": "ready",
+        "skill": "ready",
+        "workbench": "ready"
+      },
+      "skill": {
+        "spec": "effects/019_情景演绎双版本/spec.json",
+        "recipe": "effects/019_情景演绎双版本/recipe.md"
+      },
+      "versions": [
+        {
+          "label": "免抠图版",
+          "dir": "effects/019_情景演绎双版本/免抠图版",
+          "frames": 13
+        },
+        {
+          "label": "抠图版",
+          "dir": "effects/019_情景演绎双版本/抠图版",
+          "frames": 13
+        }
+      ],
+      "samples": [
+        "effects/019_情景演绎双版本/reference/参考件-免抠图版.pptx",
+        "effects/019_情景演绎双版本/reference/参考件-抠图版.pptx"
+      ],
+      "previewPage": "动画效果库.html#19"
+    },
+    {
+      "id": "效果20",
+      "name": "照片接力转场",
+      "group": "motion",
+      "kind": "page",
+      "summary": "3 张照片接力：小图出现 → 铺满成背景 → 下一张画布外进场，Morph 平移放大循环，THANK YOU 收尾。",
+      "frames": 18,
+      "shotDir": "effects/020_照片接力转场",
+      "status": {
+        "library": "ready",
+        "skill": "ready",
+        "workbench": "ready"
+      },
+      "skill": {
+        "spec": "effects/020_照片接力转场/spec.json",
+        "recipe": "effects/020_照片接力转场/recipe.md"
+      },
+      "samples": [
+        "effects/020_照片接力转场/reference/参考件-园林版.pptx"
+      ],
+      "previewPage": "动画效果库.html#20"
+    },
+    {
+      "id": "效果21",
+      "name": "词云开场",
+      "group": "motion",
+      "kind": "page",
+      "summary": "单页词云开场：标题 + 引子 + 3 条短句 + 7 个关键词，13 段文字飞入并旋转。",
+      "frames": 1,
+      "shotDir": "effects/021_词云开场",
+      "status": {
+        "library": "ready",
+        "skill": "ready",
+        "workbench": "ready"
+      },
+      "skill": {
+        "spec": "effects/021_词云开场/spec.json",
+        "recipe": "effects/021_词云开场/recipe.md"
+      },
+      "samples": [
+        "effects/021_词云开场/reference/参考件-词云开场.pptx"
+      ],
+      "previewPage": "动画效果库.html#21"
+    },
+    {
+      "id": "效果22",
+      "name": "园林摄影集（相机取景相册）",
+      "group": "motion",
+      "kind": "page",
+      "summary": "33 页摄影集：整页照片 + 相机参数小字，四章结构，章节页大编号配一句引子。",
+      "frames": 33,
+      "shotDir": "effects/022_园林摄影集",
+      "status": {
+        "library": "ready",
+        "skill": "ready",
+        "workbench": "ready"
+      },
+      "skill": {
+        "spec": "effects/022_园林摄影集/spec.json",
+        "recipe": "effects/022_园林摄影集/recipe.md"
+      },
+      "samples": [
+        "effects/022_园林摄影集/reference/参考件-园林摄影集.pptx"
+      ],
+      "previewPage": "动画效果库.html#22"
+    },
+    {
+      "id": "效果23",
+      "name": "形状开窗 · 双图分层平滑",
+      "group": "motion",
+      "kind": "page",
+      "summary": "每张照片两份：清晰版铺在幻灯片背景（或母版背景），模糊版做图片对象；白色描边形状用『幻灯片背景填充』当窗户透出清晰层；照片按两块瓦片摆放，一块模糊、一块直接指向背景那张清晰媒体；靠 -1/-2 成对命名做跨页平滑；窗口按顺时针换角，清晰块永远在窗口对角。",
+      "frames": 19,
+      "shotDir": "effects/023_形状开窗",
+      "status": {
+        "library": "ready",
+        "skill": "ready",
+        "workbench": "ready"
+      },
+      "skill": {
+        "spec": "effects/023_形状开窗/spec.json",
+        "recipe": "effects/023_形状开窗/recipe.md"
+      },
+      "libraryId": "023",
+      "notes": "spec 缺 materials 段；工作台用 photoFamilies 兜底算作 6 张照片；check_materials 显示未声明",
+      "samples": [
+        "effects/023_形状开窗/reference/参考件-效果23.pptx"
+      ],
+      "previewPage": "动画效果库.html#23"
+    },
+    {
+      "id": "效果701",
+      "name": "逐字落墨",
+      "group": "motion",
+      "kind": "page",
+      "summary": "进页后五个字从左到右依次落下，末字收稳。",
+      "frames": 1,
+      "skill": {
+        "spec": "effects/701_逐字落墨/spec.json",
+        "recipe": "effects/701_逐字落墨/recipe.md",
+        "bindings": "effects/701_逐字落墨/绑定示例.json",
+        "animations": "effects/701_逐字落墨/animations.json"
+      },
+      "status": {
+        "library": "ready",
+        "skill": "ready",
+        "workbench": "local-only"
+      },
+      "samples": [
+        "effects/701_逐字落墨/reference/效果701_逐字落墨.pptx"
+      ],
+      "previewPage": "动画效果库.html#701"
+    },
+    {
+      "id": "效果702",
+      "name": "按音步跟读",
+      "group": "motion",
+      "kind": "page",
+      "summary": "按二一二的节奏单击三次，每次只突出当前音步。",
+      "frames": 1,
+      "skill": {
+        "spec": "effects/702_按音步跟读/spec.json",
+        "recipe": "effects/702_按音步跟读/recipe.md",
+        "bindings": "effects/702_按音步跟读/绑定示例.json",
+        "animations": "effects/702_按音步跟读/animations.json"
+      },
+      "status": {
+        "library": "ready",
+        "skill": "ready",
+        "workbench": "local-only"
+      },
+      "samples": [
+        "effects/702_按音步跟读/reference/效果702_按音步跟读.pptx"
+      ],
+      "previewPage": "动画效果库.html#702"
+    },
+    {
+      "id": "效果703",
+      "name": "逐词着色",
+      "group": "motion",
+      "kind": "page",
+      "summary": "单击后，诗中的四个颜色词按朗读顺序变色。",
+      "frames": 1,
+      "skill": {
+        "spec": "effects/703_逐词着色/spec.json",
+        "recipe": "effects/703_逐词着色/recipe.md",
+        "bindings": "effects/703_逐词着色/绑定示例.json",
+        "animations": "effects/703_逐词着色/animations.json"
+      },
+      "status": {
+        "library": "ready",
+        "skill": "ready",
+        "workbench": "local-only"
+      },
+      "samples": [
+        "effects/703_逐词着色/reference/效果703_逐词着色.pptx"
+      ],
+      "previewPage": "动画效果库.html#703"
+    },
+    {
+      "id": "效果704",
+      "name": "先字后音",
+      "group": "motion",
+      "kind": "page",
+      "summary": "先认字，单击出现读音，再单击读词义。",
+      "frames": 1,
+      "skill": {
+        "spec": "effects/704_先字后音/spec.json",
+        "recipe": "effects/704_先字后音/recipe.md",
+        "bindings": "effects/704_先字后音/绑定示例.json",
+        "animations": "effects/704_先字后音/animations.json"
+      },
+      "status": {
+        "library": "ready",
+        "skill": "ready",
+        "workbench": "local-only"
+      },
+      "samples": [
+        "effects/704_先字后音/reference/效果704_先字后音.pptx"
+      ],
+      "previewPage": "动画效果库.html#704"
+    },
+    {
+      "id": "效果705",
+      "name": "部件合字",
+      "group": "motion",
+      "kind": "page",
+      "summary": "两个部件从两侧合拢，随后换成完整的汉字。",
+      "frames": 1,
+      "skill": {
+        "spec": "effects/705_部件合字/spec.json",
+        "recipe": "effects/705_部件合字/recipe.md",
+        "bindings": "effects/705_部件合字/绑定示例.json",
+        "animations": "effects/705_部件合字/animations.json"
+      },
+      "status": {
+        "library": "ready",
+        "skill": "ready",
+        "workbench": "local-only"
+      },
+      "samples": [
+        "effects/705_部件合字/reference/效果705_部件合字.pptx"
+      ],
+      "previewPage": "动画效果库.html#705"
+    },
+    {
+      "id": "效果706",
+      "name": "笔顺分步演示",
+      "group": "motion",
+      "kind": "page",
+      "summary": "按笔顺逐次擦入三个独立笔画。换字时需提供拆好的各笔。",
+      "frames": 1,
+      "skill": {
+        "spec": "effects/706_笔顺分步演示/spec.json",
+        "recipe": "effects/706_笔顺分步演示/recipe.md",
+        "bindings": "effects/706_笔顺分步演示/绑定示例.json",
+        "animations": "effects/706_笔顺分步演示/animations.json"
+      },
+      "status": {
+        "library": "ready",
+        "skill": "ready",
+        "workbench": "local-only"
+      },
+      "samples": [
+        "effects/706_笔顺分步演示/reference/效果706_笔顺分步演示.pptx"
+      ],
+      "previewPage": "动画效果库.html#706"
+    },
+    {
+      "id": "效果707",
+      "name": "词义对照",
+      "group": "motion",
+      "kind": "page",
+      "summary": "先看“枯”，再看“荣”，点击后文字和相应草木同时出场。",
+      "frames": 1,
+      "skill": {
+        "spec": "effects/707_词义对照/spec.json",
+        "recipe": "effects/707_词义对照/recipe.md",
+        "bindings": "effects/707_词义对照/绑定示例.json",
+        "animations": "effects/707_词义对照/animations.json"
+      },
+      "status": {
+        "library": "ready",
+        "skill": "ready",
+        "workbench": "local-only"
+      },
+      "samples": [
+        "effects/707_词义对照/reference/效果707_词义对照.pptx"
+      ],
+      "previewPage": "动画效果库.html#707"
+    },
+    {
+      "id": "效果708",
+      "name": "留白填词",
+      "group": "motion",
+      "kind": "page",
+      "summary": "答案进入预留的空位，第二次单击再解释关键词。",
+      "frames": 1,
+      "skill": {
+        "spec": "effects/708_留白填词/spec.json",
+        "recipe": "effects/708_留白填词/recipe.md",
+        "bindings": "effects/708_留白填词/绑定示例.json",
+        "animations": "effects/708_留白填词/animations.json"
+      },
+      "status": {
+        "library": "ready",
+        "skill": "ready",
+        "workbench": "local-only"
+      },
+      "samples": [
+        "effects/708_留白填词/reference/效果708_留白填词.pptx"
+      ],
+      "previewPage": "动画效果库.html#708"
+    },
+    {
+      "id": "效果709",
+      "name": "遮词背诵",
+      "group": "motion",
+      "kind": "page",
+      "summary": "逐次藏起两组词，最后一击恢复全句，便于学生核对。",
+      "frames": 1,
+      "skill": {
+        "spec": "effects/709_遮词背诵/spec.json",
+        "recipe": "effects/709_遮词背诵/recipe.md",
+        "bindings": "effects/709_遮词背诵/绑定示例.json",
+        "animations": "effects/709_遮词背诵/animations.json"
+      },
+      "status": {
+        "library": "ready",
+        "skill": "ready",
+        "workbench": "local-only"
+      },
+      "samples": [
+        "effects/709_遮词背诵/reference/效果709_遮词背诵.pptx"
+      ],
+      "previewPage": "动画效果库.html#709"
+    },
+    {
+      "id": "效果710",
+      "name": "句子层层扩展",
+      "group": "motion",
+      "kind": "page",
+      "summary": "保留句子骨架，分两次加上时间和地点。",
+      "frames": 1,
+      "skill": {
+        "spec": "effects/710_句子层层扩展/spec.json",
+        "recipe": "effects/710_句子层层扩展/recipe.md",
+        "bindings": "effects/710_句子层层扩展/绑定示例.json",
+        "animations": "effects/710_句子层层扩展/animations.json"
+      },
+      "status": {
+        "library": "ready",
+        "skill": "ready",
+        "workbench": "local-only"
+      },
+      "samples": [
+        "effects/710_句子层层扩展/reference/效果710_句子层层扩展.pptx"
+      ],
+      "previewPage": "动画效果库.html#710"
+    },
+    {
+      "id": "效果711",
+      "name": "点题看答案",
+      "group": "motion",
+      "kind": "page",
+      "summary": "只点题干才揭晓答案及诗句依据，点空白不揭晓。",
+      "frames": 1,
+      "skill": {
+        "spec": "effects/711_点题看答案/spec.json",
+        "recipe": "effects/711_点题看答案/recipe.md",
+        "bindings": "effects/711_点题看答案/绑定示例.json",
+        "animations": "effects/711_点题看答案/animations.json"
+      },
+      "status": {
+        "library": "ready",
+        "skill": "ready",
+        "workbench": "local-only"
+      },
+      "samples": [
+        "effects/711_点题看答案/reference/效果711_点题看答案.pptx"
+      ],
+      "previewPage": "动画效果库.html#711"
+    },
+    {
+      "id": "效果712",
+      "name": "错图纠正",
+      "group": "motion",
+      "kind": "page",
+      "summary": "第一击让错误说法与旧图退出，正确图文同步出现。第二击给出依据。",
+      "frames": 1,
+      "skill": {
+        "spec": "effects/712_错图纠正/spec.json",
+        "recipe": "effects/712_错图纠正/recipe.md",
+        "bindings": "effects/712_错图纠正/绑定示例.json",
+        "animations": "effects/712_错图纠正/animations.json"
+      },
+      "status": {
+        "library": "ready",
+        "skill": "ready",
+        "workbench": "local-only"
+      },
+      "samples": [
+        "effects/712_错图纠正/reference/效果712_错图纠正.pptx"
+      ],
+      "previewPage": "动画效果库.html#712"
+    },
+    {
+      "id": "效果713",
+      "name": "翻面识字",
+      "group": "motion",
+      "kind": "page",
+      "summary": "点字卡正面，正面横向收起，背面展开并给出释义。",
+      "frames": 1,
+      "skill": {
+        "spec": "effects/713_翻面识字/spec.json",
+        "recipe": "effects/713_翻面识字/recipe.md",
+        "bindings": "effects/713_翻面识字/绑定示例.json",
+        "animations": "effects/713_翻面识字/animations.json"
+      },
+      "status": {
+        "library": "ready",
+        "skill": "ready",
+        "workbench": "local-only"
+      },
+      "samples": [
+        "effects/713_翻面识字/reference/效果713_翻面识字.pptx"
+      ],
+      "previewPage": "动画效果库.html#713"
+    },
+    {
+      "id": "效果714",
+      "name": "任选词卡",
+      "group": "motion",
+      "kind": "page",
+      "summary": "点任意一个词，只在对应位置出现它的解释，顺序不限。",
+      "frames": 1,
+      "skill": {
+        "spec": "effects/714_任选词卡/spec.json",
+        "recipe": "effects/714_任选词卡/recipe.md",
+        "bindings": "effects/714_任选词卡/绑定示例.json",
+        "animations": "effects/714_任选词卡/animations.json"
+      },
+      "status": {
+        "library": "ready",
+        "skill": "ready",
+        "workbench": "local-only"
+      },
+      "samples": [
+        "effects/714_任选词卡/reference/效果714_任选词卡.pptx"
+      ],
+      "previewPage": "动画效果库.html#714"
+    },
+    {
+      "id": "效果715",
+      "name": "选择题分别反馈",
+      "group": "motion",
+      "kind": "page",
+      "summary": "点两个选项会得到不同反馈，答错后仍能继续选择。",
+      "frames": 1,
+      "skill": {
+        "spec": "effects/715_选择题分别反馈/spec.json",
+        "recipe": "effects/715_选择题分别反馈/recipe.md",
+        "bindings": "effects/715_选择题分别反馈/绑定示例.json",
+        "animations": "effects/715_选择题分别反馈/animations.json"
+      },
+      "status": {
+        "library": "ready",
+        "skill": "ready",
+        "workbench": "local-only"
+      },
+      "samples": [
+        "effects/715_选择题分别反馈/reference/效果715_选择题分别反馈.pptx"
+      ],
+      "previewPage": "动画效果库.html#715"
+    },
+    {
+      "id": "效果716",
+      "name": "点击消去干扰项",
+      "group": "motion",
+      "kind": "page",
+      "summary": "只移除被点击的干扰项，保留其他选择。点正确项可核对。",
+      "frames": 1,
+      "skill": {
+        "spec": "effects/716_点击消去干扰项/spec.json",
+        "recipe": "effects/716_点击消去干扰项/recipe.md",
+        "bindings": "effects/716_点击消去干扰项/绑定示例.json",
+        "animations": "effects/716_点击消去干扰项/animations.json"
+      },
+      "status": {
+        "library": "ready",
+        "skill": "ready",
+        "workbench": "local-only"
+      },
+      "samples": [
+        "effects/716_点击消去干扰项/reference/效果716_点击消去干扰项.pptx"
+      ],
+      "previewPage": "动画效果库.html#716"
+    },
+    {
+      "id": "效果717",
+      "name": "线索递进",
+      "group": "motion",
+      "kind": "page",
+      "summary": "每一击多给一条线索，学生猜出后再揭晓答案。",
+      "frames": 1,
+      "skill": {
+        "spec": "effects/717_线索递进/spec.json",
+        "recipe": "effects/717_线索递进/recipe.md",
+        "bindings": "effects/717_线索递进/绑定示例.json",
+        "animations": "effects/717_线索递进/animations.json"
+      },
+      "status": {
+        "library": "ready",
+        "skill": "ready",
+        "workbench": "local-only"
+      },
+      "samples": [
+        "effects/717_线索递进/reference/效果717_线索递进.pptx"
+      ],
+      "previewPage": "动画效果库.html#717"
+    },
+    {
+      "id": "效果718",
+      "name": "图词配对",
+      "group": "motion",
+      "kind": "page",
+      "summary": "点击画面中的物象，相应的词语才会出现。",
+      "frames": 1,
+      "skill": {
+        "spec": "effects/718_图词配对/spec.json",
+        "recipe": "effects/718_图词配对/recipe.md",
+        "bindings": "effects/718_图词配对/绑定示例.json",
+        "animations": "effects/718_图词配对/animations.json"
+      },
+      "status": {
+        "library": "ready",
+        "skill": "ready",
+        "workbench": "local-only"
+      },
+      "samples": [
+        "effects/718_图词配对/reference/效果718_图词配对.pptx"
+      ],
+      "previewPage": "动画效果库.html#718"
+    },
+    {
+      "id": "效果719",
+      "name": "揭信读句",
+      "group": "motion",
+      "kind": "page",
+      "summary": "信封轻摇，点信封后移向一旁，信里的文字分行显现。",
+      "frames": 1,
+      "skill": {
+        "spec": "effects/719_揭信读句/spec.json",
+        "recipe": "effects/719_揭信读句/recipe.md",
+        "bindings": "effects/719_揭信读句/绑定示例.json",
+        "animations": "effects/719_揭信读句/animations.json"
+      },
+      "status": {
+        "library": "ready",
+        "skill": "ready",
+        "workbench": "local-only"
+      },
+      "samples": [
+        "effects/719_揭信读句/reference/效果719_揭信读句.pptx"
+      ],
+      "previewPage": "动画效果库.html#719"
+    },
+    {
+      "id": "效果720",
+      "name": "答案与底图同步",
+      "group": "motion",
+      "kind": "page",
+      "summary": "答案出现的同时显示配图，避免先出现空框。可将配图换成已画好的承托框。",
+      "frames": 1,
+      "skill": {
+        "spec": "effects/720_答案与底图同步/spec.json",
+        "recipe": "effects/720_答案与底图同步/recipe.md",
+        "bindings": "effects/720_答案与底图同步/绑定示例.json",
+        "animations": "effects/720_答案与底图同步/animations.json"
+      },
+      "status": {
+        "library": "ready",
+        "skill": "ready",
+        "workbench": "local-only"
+      },
+      "samples": [
+        "effects/720_答案与底图同步/reference/效果720_答案与底图同步.pptx"
+      ],
+      "previewPage": "动画效果库.html#720"
+    },
+    {
+      "id": "效果721",
+      "name": "枯荣换季",
+      "group": "motion",
+      "kind": "page",
+      "summary": "草叶先枯黄，再由根部长出绿芽，最后回到茂盛的草地。",
+      "frames": 1,
+      "skill": {
+        "spec": "effects/721_枯荣换季/spec.json",
+        "recipe": "effects/721_枯荣换季/recipe.md",
+        "bindings": "effects/721_枯荣换季/绑定示例.json",
+        "animations": "effects/721_枯荣换季/animations.json"
+      },
+      "status": {
+        "library": "ready",
+        "skill": "ready",
+        "workbench": "local-only"
+      },
+      "samples": [
+        "effects/721_枯荣换季/reference/效果721_枯荣换季.pptx"
+      ],
+      "previewPage": "动画效果库.html#721"
+    },
+    {
+      "id": "效果722",
+      "name": "同景昼色替换",
+      "group": "motion",
+      "kind": "page",
+      "summary": "同一位置由旧景渐变到新景，下一击再浮现关键诗句。",
+      "frames": 1,
+      "skill": {
+        "spec": "effects/722_同景昼色替换/spec.json",
+        "recipe": "effects/722_同景昼色替换/recipe.md",
+        "bindings": "effects/722_同景昼色替换/绑定示例.json",
+        "animations": "effects/722_同景昼色替换/animations.json"
+      },
+      "status": {
+        "library": "ready",
+        "skill": "ready",
+        "workbench": "local-only"
+      },
+      "samples": [
+        "effects/722_同景昼色替换/reference/效果722_同景昼色替换.pptx"
+      ],
+      "previewPage": "动画效果库.html#722"
+    },
+    {
+      "id": "效果723",
+      "name": "前后景视差",
+      "group": "motion",
+      "kind": "page",
+      "summary": "远岸平移很短，近舟移动更远，前景花枝反向掠过。",
+      "frames": 1,
+      "skill": {
+        "spec": "effects/723_前后景视差/spec.json",
+        "recipe": "effects/723_前后景视差/recipe.md",
+        "bindings": "effects/723_前后景视差/绑定示例.json",
+        "animations": "effects/723_前后景视差/animations.json"
+      },
+      "status": {
+        "library": "ready",
+        "skill": "ready",
+        "workbench": "local-only"
+      },
+      "samples": [
+        "effects/723_前后景视差/reference/效果723_前后景视差.pptx"
+      ],
+      "previewPage": "动画效果库.html#723"
+    },
+    {
+      "id": "效果724",
+      "name": "局部放大再归位",
+      "group": "motion",
+      "kind": "page",
+      "summary": "点细节看放大图，再点大图缩回原位。原图始终保留。",
+      "frames": 1,
+      "skill": {
+        "spec": "effects/724_局部放大再归位/spec.json",
+        "recipe": "effects/724_局部放大再归位/recipe.md",
+        "bindings": "effects/724_局部放大再归位/绑定示例.json",
+        "animations": "effects/724_局部放大再归位/animations.json"
+      },
+      "status": {
+        "library": "ready",
+        "skill": "ready",
+        "workbench": "local-only"
+      },
+      "samples": [
+        "effects/724_局部放大再归位/reference/效果724_局部放大再归位.pptx"
+      ],
+      "previewPage": "动画效果库.html#724"
+    },
+    {
+      "id": "效果725",
+      "name": "双幕拉开",
+      "group": "motion",
+      "kind": "page",
+      "summary": "左右两张前景图像门帘一样向外撤开，露出后面的景物。",
+      "frames": 1,
+      "skill": {
+        "spec": "effects/725_双幕拉开/spec.json",
+        "recipe": "effects/725_双幕拉开/recipe.md",
+        "bindings": "effects/725_双幕拉开/绑定示例.json",
+        "animations": "effects/725_双幕拉开/animations.json"
+      },
+      "status": {
+        "library": "ready",
+        "skill": "ready",
+        "workbench": "local-only"
+      },
+      "samples": [
+        "effects/725_双幕拉开/reference/效果725_双幕拉开.pptx"
+      ],
+      "previewPage": "动画效果库.html#725"
+    },
+    {
+      "id": "效果726",
+      "name": "画卷展开",
+      "group": "motion",
+      "kind": "page",
+      "summary": "山水画从中心横向展开，诗句跟着笔触由左向右显现。",
+      "frames": 1,
+      "skill": {
+        "spec": "effects/726_画卷展开/spec.json",
+        "recipe": "effects/726_画卷展开/recipe.md",
+        "bindings": "effects/726_画卷展开/绑定示例.json",
+        "animations": "effects/726_画卷展开/animations.json"
+      },
+      "status": {
+        "library": "ready",
+        "skill": "ready",
+        "workbench": "local-only"
+      },
+      "samples": [
+        "effects/726_画卷展开/reference/效果726_画卷展开.pptx"
+      ],
+      "previewPage": "动画效果库.html#726"
+    },
+    {
+      "id": "效果727",
+      "name": "远景推近",
+      "group": "motion",
+      "kind": "page",
+      "summary": "先看到整幅画，再放大，最后落到需要观察的地方。",
+      "frames": 1,
+      "skill": {
+        "spec": "effects/727_远景推近/spec.json",
+        "recipe": "effects/727_远景推近/recipe.md",
+        "bindings": "effects/727_远景推近/绑定示例.json",
+        "animations": "effects/727_远景推近/animations.json"
+      },
+      "status": {
+        "library": "ready",
+        "skill": "ready",
+        "workbench": "local-only"
+      },
+      "samples": [
+        "effects/727_远景推近/reference/效果727_远景推近.pptx"
+      ],
+      "previewPage": "动画效果库.html#727"
+    },
+    {
+      "id": "效果728",
+      "name": "翻页看新景",
+      "group": "motion",
+      "kind": "page",
+      "summary": "旧画从右向左收拢，新画从左到右展开。",
+      "frames": 1,
+      "skill": {
+        "spec": "effects/728_翻页看新景/spec.json",
+        "recipe": "effects/728_翻页看新景/recipe.md",
+        "bindings": "effects/728_翻页看新景/绑定示例.json",
+        "animations": "effects/728_翻页看新景/animations.json"
+      },
+      "status": {
+        "library": "ready",
+        "skill": "ready",
+        "workbench": "local-only"
+      },
+      "samples": [
+        "effects/728_翻页看新景/reference/效果728_翻页看新景.pptx"
+      ],
+      "previewPage": "动画效果库.html#728"
+    },
+    {
+      "id": "效果729",
+      "name": "同屏双景比较",
+      "group": "motion",
+      "kind": "page",
+      "summary": "先呈现左图，后呈现右图，再同时点亮两边的结论。",
+      "frames": 1,
+      "skill": {
+        "spec": "effects/729_同屏双景比较/spec.json",
+        "recipe": "effects/729_同屏双景比较/recipe.md",
+        "bindings": "effects/729_同屏双景比较/绑定示例.json",
+        "animations": "effects/729_同屏双景比较/animations.json"
+      },
+      "status": {
+        "library": "ready",
+        "skill": "ready",
+        "workbench": "local-only"
+      },
+      "samples": [
+        "effects/729_同屏双景比较/reference/效果729_同屏双景比较.pptx"
+      ],
+      "previewPage": "动画效果库.html#729"
+    },
+    {
+      "id": "效果730",
+      "name": "渐进揭图猜景",
+      "group": "motion",
+      "kind": "page",
+      "summary": "先从一小幅画里猜景物，逐次扩大视野，最后核对答案。",
+      "frames": 1,
+      "skill": {
+        "spec": "effects/730_渐进揭图猜景/spec.json",
+        "recipe": "effects/730_渐进揭图猜景/recipe.md",
+        "bindings": "effects/730_渐进揭图猜景/绑定示例.json",
+        "animations": "effects/730_渐进揭图猜景/animations.json"
+      },
+      "status": {
+        "library": "ready",
+        "skill": "ready",
+        "workbench": "local-only"
+      },
+      "samples": [
+        "effects/730_渐进揭图猜景/reference/效果730_渐进揭图猜景.pptx"
+      ],
+      "previewPage": "动画效果库.html#730"
+    },
+    {
+      "id": "效果731",
+      "name": "人物走入画面",
+      "group": "motion",
+      "kind": "page",
+      "summary": "人物向前移动并轻微起伏，站稳后出现诗句。",
+      "frames": 1,
+      "skill": {
+        "spec": "effects/731_人物走入画面/spec.json",
+        "recipe": "effects/731_人物走入画面/recipe.md",
+        "bindings": "effects/731_人物走入画面/绑定示例.json",
+        "animations": "effects/731_人物走入画面/animations.json"
+      },
+      "status": {
+        "library": "ready",
+        "skill": "ready",
+        "workbench": "local-only"
+      },
+      "samples": [
+        "effects/731_人物走入画面/reference/效果731_人物走入画面.pptx"
+      ],
+      "previewPage": "动画效果库.html#731"
+    },
+    {
+      "id": "效果732",
+      "name": "成长时间轴",
+      "group": "motion",
+      "kind": "page",
+      "summary": "每次单击，标记向下一站移动，人物和阶段文字同步出现。",
+      "frames": 1,
+      "skill": {
+        "spec": "effects/732_成长时间轴/spec.json",
+        "recipe": "effects/732_成长时间轴/recipe.md",
+        "bindings": "effects/732_成长时间轴/绑定示例.json",
+        "animations": "effects/732_成长时间轴/animations.json"
+      },
+      "status": {
+        "library": "ready",
+        "skill": "ready",
+        "workbench": "local-only"
+      },
+      "samples": [
+        "effects/732_成长时间轴/reference/效果732_成长时间轴.pptx"
+      ],
+      "previewPage": "动画效果库.html#732"
+    },
+    {
+      "id": "效果733",
+      "name": "小船沿江行",
+      "group": "motion",
+      "kind": "page",
+      "summary": "小船沿缓弯路径前行，到岸前减速停住。",
+      "frames": 1,
+      "skill": {
+        "spec": "effects/733_小船沿江行/spec.json",
+        "recipe": "effects/733_小船沿江行/recipe.md",
+        "bindings": "effects/733_小船沿江行/绑定示例.json",
+        "animations": "effects/733_小船沿江行/animations.json"
+      },
+      "status": {
+        "library": "ready",
+        "skill": "ready",
+        "workbench": "local-only"
+      },
+      "samples": [
+        "effects/733_小船沿江行/reference/效果733_小船沿江行.pptx"
+      ],
+      "previewPage": "动画效果库.html#733"
+    },
+    {
+      "id": "效果734",
+      "name": "落花飘转",
+      "group": "motion",
+      "kind": "page",
+      "summary": "花瓣沿弧线缓慢飘落，同时翻转，接近地面时淡出。",
+      "frames": 1,
+      "skill": {
+        "spec": "effects/734_落花飘转/spec.json",
+        "recipe": "effects/734_落花飘转/recipe.md",
+        "bindings": "effects/734_落花飘转/绑定示例.json",
+        "animations": "effects/734_落花飘转/animations.json"
+      },
+      "status": {
+        "library": "ready",
+        "skill": "ready",
+        "workbench": "local-only"
+      },
+      "samples": [
+        "effects/734_落花飘转/reference/效果734_落花飘转.pptx"
+      ],
+      "previewPage": "动画效果库.html#734"
+    },
+    {
+      "id": "效果735",
+      "name": "错落发芽",
+      "group": "motion",
+      "kind": "page",
+      "summary": "三株草从不同位置先后长出，最后同时轻轻摆动。",
+      "frames": 1,
+      "skill": {
+        "spec": "effects/735_错落发芽/spec.json",
+        "recipe": "effects/735_错落发芽/recipe.md",
+        "bindings": "effects/735_错落发芽/绑定示例.json",
+        "animations": "effects/735_错落发芽/animations.json"
+      },
+      "status": {
+        "library": "ready",
+        "skill": "ready",
+        "workbench": "local-only"
+      },
+      "samples": [
+        "effects/735_错落发芽/reference/效果735_错落发芽.pptx"
+      ],
+      "previewPage": "动画效果库.html#735"
+    },
+    {
+      "id": "效果736",
+      "name": "词语追光",
+      "group": "motion",
+      "kind": "page",
+      "summary": "标记逐项滑动，走到哪里就点亮哪个词，上一个词恢复原色。",
+      "frames": 1,
+      "skill": {
+        "spec": "effects/736_词语追光/spec.json",
+        "recipe": "effects/736_词语追光/recipe.md",
+        "bindings": "effects/736_词语追光/绑定示例.json",
+        "animations": "effects/736_词语追光/animations.json"
+      },
+      "status": {
+        "library": "ready",
+        "skill": "ready",
+        "workbench": "local-only"
+      },
+      "samples": [
+        "effects/736_词语追光/reference/效果736_词语追光.pptx"
+      ],
+      "previewPage": "动画效果库.html#736"
+    },
+    {
+      "id": "效果737",
+      "name": "人物对话接力",
+      "group": "motion",
+      "kind": "page",
+      "summary": "先让提问者和问题出现，再让另一人接话，人物与发言一起动。",
+      "frames": 1,
+      "skill": {
+        "spec": "effects/737_人物对话接力/spec.json",
+        "recipe": "effects/737_人物对话接力/recipe.md",
+        "bindings": "effects/737_人物对话接力/绑定示例.json",
+        "animations": "effects/737_人物对话接力/animations.json"
+      },
+      "status": {
+        "library": "ready",
+        "skill": "ready",
+        "workbench": "local-only"
+      },
+      "samples": [
+        "effects/737_人物对话接力/reference/效果737_人物对话接力.pptx"
+      ],
+      "previewPage": "动画效果库.html#737"
+    },
+    {
+      "id": "效果738",
+      "name": "连线找搭档",
+      "group": "motion",
+      "kind": "page",
+      "summary": "逐次出现连接箭头，点亮同一组里对应的两端。",
+      "frames": 1,
+      "skill": {
+        "spec": "effects/738_连线找搭档/spec.json",
+        "recipe": "effects/738_连线找搭档/recipe.md",
+        "bindings": "effects/738_连线找搭档/绑定示例.json",
+        "animations": "effects/738_连线找搭档/animations.json"
+      },
+      "status": {
+        "library": "ready",
+        "skill": "ready",
+        "workbench": "local-only"
+      },
+      "samples": [
+        "effects/738_连线找搭档/reference/效果738_连线找搭档.pptx"
+      ],
+      "previewPage": "动画效果库.html#738"
+    },
+    {
+      "id": "效果739",
+      "name": "调色盘点读",
+      "group": "motion",
+      "kind": "page",
+      "summary": "点哪个色块，哪个色块就轻轻放大，并显示诗里的对应色词。",
+      "frames": 1,
+      "skill": {
+        "spec": "effects/739_调色盘点读/spec.json",
+        "recipe": "effects/739_调色盘点读/recipe.md",
+        "bindings": "effects/739_调色盘点读/绑定示例.json",
+        "animations": "effects/739_调色盘点读/animations.json"
+      },
+      "status": {
+        "library": "ready",
+        "skill": "ready",
+        "workbench": "local-only"
+      },
+      "samples": [
+        "effects/739_调色盘点读/reference/效果739_调色盘点读.pptx"
+      ],
+      "previewPage": "动画效果库.html#739"
+    },
+    {
+      "id": "效果740",
+      "name": "聚焦主角",
+      "group": "motion",
+      "kind": "page",
+      "summary": "次要人物退场，主角移到中央并放大，最后出现名字。",
+      "frames": 1,
+      "skill": {
+        "spec": "effects/740_聚焦主角/spec.json",
+        "recipe": "effects/740_聚焦主角/recipe.md",
+        "bindings": "effects/740_聚焦主角/绑定示例.json",
+        "animations": "effects/740_聚焦主角/animations.json"
+      },
+      "status": {
+        "library": "ready",
+        "skill": "ready",
+        "workbench": "local-only"
+      },
+      "samples": [
+        "effects/740_聚焦主角/reference/效果740_聚焦主角.pptx"
+      ],
+      "previewPage": "动画效果库.html#740"
+    },
+    {
+      "id": "效果741",
+      "name": "推入下一幕",
+      "group": "motion",
+      "kind": "page",
+      "summary": "下一页从右边进入，上一页同步移出。",
+      "frames": 2,
+      "skill": {
+        "spec": "effects/741_推入下一幕/spec.json",
+        "recipe": "effects/741_推入下一幕/recipe.md",
+        "bindings": "effects/741_推入下一幕/绑定示例.json",
+        "animations": "effects/741_推入下一幕/animations.json"
+      },
+      "status": {
+        "library": "ready",
+        "skill": "ready",
+        "workbench": "local-only"
+      },
+      "samples": [
+        "effects/741_推入下一幕/reference/效果741_推入下一幕.pptx"
+      ],
+      "previewPage": "动画效果库.html#741"
+    },
+    {
+      "id": "效果742",
+      "name": "横向揭幕",
+      "group": "motion",
+      "kind": "page",
+      "summary": "新景从左向右盖过上一页，适合对照两个地点。",
+      "frames": 2,
+      "skill": {
+        "spec": "effects/742_横向揭幕/spec.json",
+        "recipe": "effects/742_横向揭幕/recipe.md",
+        "bindings": "effects/742_横向揭幕/绑定示例.json",
+        "animations": "effects/742_横向揭幕/animations.json"
+      },
+      "status": {
+        "library": "ready",
+        "skill": "ready",
+        "workbench": "local-only"
+      },
+      "samples": [
+        "effects/742_横向揭幕/reference/效果742_横向揭幕.pptx"
+      ],
+      "previewPage": "动画效果库.html#742"
+    },
+    {
+      "id": "效果743",
+      "name": "从中心开门",
+      "group": "motion",
+      "kind": "page",
+      "summary": "从中央拉开左右两扇，换入新的画面。",
+      "frames": 2,
+      "skill": {
+        "spec": "effects/743_从中心开门/spec.json",
+        "recipe": "effects/743_从中心开门/recipe.md",
+        "bindings": "effects/743_从中心开门/绑定示例.json",
+        "animations": "effects/743_从中心开门/animations.json"
+      },
+      "status": {
+        "library": "ready",
+        "skill": "ready",
+        "workbench": "local-only"
+      },
+      "samples": [
+        "effects/743_从中心开门/reference/效果743_从中心开门.pptx"
+      ],
+      "previewPage": "动画效果库.html#743"
+    },
+    {
+      "id": "效果744",
+      "name": "圆形开窗",
+      "group": "motion",
+      "kind": "page",
+      "summary": "第二页从中心圆形展开，逐渐填满画面。",
+      "frames": 2,
+      "skill": {
+        "spec": "effects/744_圆形开窗/spec.json",
+        "recipe": "effects/744_圆形开窗/recipe.md",
+        "bindings": "effects/744_圆形开窗/绑定示例.json",
+        "animations": "effects/744_圆形开窗/animations.json"
+      },
+      "status": {
+        "library": "ready",
+        "skill": "ready",
+        "workbench": "local-only"
+      },
+      "samples": [
+        "effects/744_圆形开窗/reference/效果744_圆形开窗.pptx"
+      ],
+      "previewPage": "动画效果库.html#744"
+    },
+    {
+      "id": "效果745",
+      "name": "淡入另一个季节",
+      "group": "motion",
+      "kind": "page",
+      "summary": "以淡化连接两处景物，手动翻页，保留讲述时间。",
+      "frames": 2,
+      "skill": {
+        "spec": "effects/745_淡入另一个季节/spec.json",
+        "recipe": "effects/745_淡入另一个季节/recipe.md",
+        "bindings": "effects/745_淡入另一个季节/绑定示例.json",
+        "animations": "effects/745_淡入另一个季节/animations.json"
+      },
+      "status": {
+        "library": "ready",
+        "skill": "ready",
+        "workbench": "local-only"
+      },
+      "samples": [
+        "effects/745_淡入另一个季节/reference/效果745_淡入另一个季节.pptx"
+      ],
+      "previewPage": "动画效果库.html#745"
+    },
+    {
+      "id": "效果746",
+      "name": "水平百叶窗",
+      "group": "motion",
+      "kind": "page",
+      "summary": "以水平条带轮换两页图片，用于段落之间。",
+      "frames": 2,
+      "skill": {
+        "spec": "effects/746_水平百叶窗/spec.json",
+        "recipe": "effects/746_水平百叶窗/recipe.md",
+        "bindings": "effects/746_水平百叶窗/绑定示例.json",
+        "animations": "effects/746_水平百叶窗/animations.json"
+      },
+      "status": {
+        "library": "ready",
+        "skill": "ready",
+        "workbench": "local-only"
+      },
+      "samples": [
+        "effects/746_水平百叶窗/reference/效果746_水平百叶窗.pptx"
+      ],
+      "previewPage": "动画效果库.html#746"
+    },
+    {
+      "id": "效果747",
+      "name": "扇形轮转",
+      "group": "motion",
+      "kind": "page",
+      "summary": "四个扇面同时扫出下一幅画。",
+      "frames": 2,
+      "skill": {
+        "spec": "effects/747_扇形轮转/spec.json",
+        "recipe": "effects/747_扇形轮转/recipe.md",
+        "bindings": "effects/747_扇形轮转/绑定示例.json",
+        "animations": "effects/747_扇形轮转/animations.json"
+      },
+      "status": {
+        "library": "ready",
+        "skill": "ready",
+        "workbench": "local-only"
+      },
+      "samples": [
+        "effects/747_扇形轮转/reference/效果747_扇形轮转.pptx"
+      ],
+      "previewPage": "动画效果库.html#747"
+    },
+    {
+      "id": "效果748",
+      "name": "同物推近",
+      "group": "motion",
+      "kind": "page",
+      "summary": "同名花枝由全景移向近处。旧版回退到淡化。",
+      "frames": 2,
+      "skill": {
+        "spec": "effects/748_同物推近/spec.json",
+        "recipe": "effects/748_同物推近/recipe.md",
+        "bindings": "effects/748_同物推近/绑定示例.json",
+        "animations": "effects/748_同物推近/animations.json"
+      },
+      "status": {
+        "library": "ready",
+        "skill": "ready",
+        "workbench": "local-only"
+      },
+      "samples": [
+        "effects/748_同物推近/reference/效果748_同物推近.pptx"
+      ],
+      "previewPage": "动画效果库.html#748"
+    },
+    {
+      "id": "效果749",
+      "name": "跨页接船",
+      "group": "motion",
+      "kind": "page",
+      "summary": "前页的小舟在下一页继续向前，大小保持一致。",
+      "frames": 2,
+      "skill": {
+        "spec": "effects/749_跨页接船/spec.json",
+        "recipe": "effects/749_跨页接船/recipe.md",
+        "bindings": "effects/749_跨页接船/绑定示例.json",
+        "animations": "effects/749_跨页接船/animations.json"
+      },
+      "status": {
+        "library": "ready",
+        "skill": "ready",
+        "workbench": "local-only"
+      },
+      "samples": [
+        "effects/749_跨页接船/reference/效果749_跨页接船.pptx"
+      ],
+      "previewPage": "动画效果库.html#749"
+    },
+    {
+      "id": "效果750",
+      "name": "镜头拉远",
+      "group": "motion",
+      "kind": "page",
+      "summary": "先看人物近景，再缩小人物并带出周围风景。",
+      "frames": 2,
+      "skill": {
+        "spec": "effects/750_镜头拉远/spec.json",
+        "recipe": "effects/750_镜头拉远/recipe.md",
+        "bindings": "effects/750_镜头拉远/绑定示例.json",
+        "animations": "effects/750_镜头拉远/animations.json"
+      },
+      "status": {
+        "library": "ready",
+        "skill": "ready",
+        "workbench": "local-only"
+      },
+      "samples": [
+        "effects/750_镜头拉远/reference/效果750_镜头拉远.pptx"
+      ],
+      "previewPage": "动画效果库.html#750"
+    },
+    {
+      "id": "效果751",
+      "name": "三秒倒计时",
+      "group": "motion",
+      "kind": "page",
+      "summary": "单击后每秒更换数字，结束时显示问题并停留。",
+      "frames": 1,
+      "skill": {
+        "spec": "effects/751_三秒倒计时/spec.json",
+        "recipe": "effects/751_三秒倒计时/recipe.md",
+        "bindings": "effects/751_三秒倒计时/绑定示例.json",
+        "animations": "effects/751_三秒倒计时/animations.json"
+      },
+      "status": {
+        "library": "ready",
+        "skill": "ready",
+        "workbench": "local-only"
+      },
+      "samples": [
+        "effects/751_三秒倒计时/reference/效果751_三秒倒计时.pptx"
+      ],
+      "previewPage": "动画效果库.html#751"
+    },
+    {
+      "id": "效果752",
+      "name": "思考时间条",
+      "group": "motion",
+      "kind": "page",
+      "summary": "一击启动，五个圆点每秒淡去一个，最后给出提示。",
+      "frames": 1,
+      "skill": {
+        "spec": "effects/752_思考时间条/spec.json",
+        "recipe": "effects/752_思考时间条/recipe.md",
+        "bindings": "effects/752_思考时间条/绑定示例.json",
+        "animations": "effects/752_思考时间条/animations.json"
+      },
+      "status": {
+        "library": "ready",
+        "skill": "ready",
+        "workbench": "local-only"
+      },
+      "samples": [
+        "effects/752_思考时间条/reference/效果752_思考时间条.pptx"
+      ],
+      "previewPage": "动画效果库.html#752"
+    },
+    {
+      "id": "效果753",
+      "name": "数字向上滚动",
+      "group": "motion",
+      "kind": "page",
+      "summary": "旧数字向上淡出，新数字从下方滚入。",
+      "frames": 1,
+      "skill": {
+        "spec": "effects/753_数字向上滚动/spec.json",
+        "recipe": "effects/753_数字向上滚动/recipe.md",
+        "bindings": "effects/753_数字向上滚动/绑定示例.json",
+        "animations": "effects/753_数字向上滚动/animations.json"
+      },
+      "status": {
+        "library": "ready",
+        "skill": "ready",
+        "workbench": "local-only"
+      },
+      "samples": [
+        "effects/753_数字向上滚动/reference/效果753_数字向上滚动.pptx"
+      ],
+      "previewPage": "动画效果库.html#753"
+    },
+    {
+      "id": "效果754",
+      "name": "指针选任务",
+      "group": "motion",
+      "kind": "page",
+      "summary": "单击后指针旋转两周多，停在“背”字一侧。落点固定。",
+      "frames": 1,
+      "skill": {
+        "spec": "effects/754_指针选任务/spec.json",
+        "recipe": "effects/754_指针选任务/recipe.md",
+        "bindings": "effects/754_指针选任务/绑定示例.json",
+        "animations": "effects/754_指针选任务/animations.json"
+      },
+      "status": {
+        "library": "ready",
+        "skill": "ready",
+        "workbench": "local-only"
+      },
+      "samples": [
+        "effects/754_指针选任务/reference/效果754_指针选任务.pptx"
+      ],
+      "previewPage": "动画效果库.html#754"
+    },
+    {
+      "id": "效果755",
+      "name": "分段进度",
+      "group": "motion",
+      "kind": "page",
+      "summary": "完成一段点一次，相应的栏目名和进度点一起改变颜色。",
+      "frames": 1,
+      "skill": {
+        "spec": "effects/755_分段进度/spec.json",
+        "recipe": "effects/755_分段进度/recipe.md",
+        "bindings": "effects/755_分段进度/绑定示例.json",
+        "animations": "effects/755_分段进度/animations.json"
+      },
+      "status": {
+        "library": "ready",
+        "skill": "ready",
+        "workbench": "local-only"
+      },
+      "samples": [
+        "effects/755_分段进度/reference/效果755_分段进度.pptx"
+      ],
+      "previewPage": "动画效果库.html#755"
+    },
+    {
+      "id": "效果756",
+      "name": "分组依次出场",
+      "group": "motion",
+      "kind": "page",
+      "summary": "一次点击出现一组，组内图片和名称同时淡入。",
+      "frames": 1,
+      "skill": {
+        "spec": "effects/756_分组依次出场/spec.json",
+        "recipe": "effects/756_分组依次出场/recipe.md",
+        "bindings": "effects/756_分组依次出场/绑定示例.json",
+        "animations": "effects/756_分组依次出场/animations.json"
+      },
+      "status": {
+        "library": "ready",
+        "skill": "ready",
+        "workbench": "local-only"
+      },
+      "samples": [
+        "effects/756_分组依次出场/reference/效果756_分组依次出场.pptx"
+      ],
+      "previewPage": "动画效果库.html#756"
+    },
+    {
+      "id": "效果757",
+      "name": "节拍接龙",
+      "group": "motion",
+      "kind": "page",
+      "summary": "依次点亮四个短句，每次先点亮句首，再揭晓后半句。",
+      "frames": 1,
+      "skill": {
+        "spec": "effects/757_节拍接龙/spec.json",
+        "recipe": "effects/757_节拍接龙/recipe.md",
+        "bindings": "effects/757_节拍接龙/绑定示例.json",
+        "animations": "effects/757_节拍接龙/animations.json"
+      },
+      "status": {
+        "library": "ready",
+        "skill": "ready",
+        "workbench": "local-only"
+      },
+      "samples": [
+        "effects/757_节拍接龙/reference/效果757_节拍接龙.pptx"
+      ],
+      "previewPage": "动画效果库.html#757"
+    },
+    {
+      "id": "效果758",
+      "name": "重点轻晃提示",
+      "group": "motion",
+      "kind": "page",
+      "summary": "在容易读错的字上做一次轻晃，再出现正确读音。",
+      "frames": 1,
+      "skill": {
+        "spec": "effects/758_重点轻晃提示/spec.json",
+        "recipe": "effects/758_重点轻晃提示/recipe.md",
+        "bindings": "effects/758_重点轻晃提示/绑定示例.json",
+        "animations": "effects/758_重点轻晃提示/animations.json"
+      },
+      "status": {
+        "library": "ready",
+        "skill": "ready",
+        "workbench": "local-only"
+      },
+      "samples": [
+        "effects/758_重点轻晃提示/reference/效果758_重点轻晃提示.pptx"
+      ],
+      "previewPage": "动画效果库.html#758"
+    },
+    {
+      "id": "效果759",
+      "name": "交替对读",
+      "group": "motion",
+      "kind": "page",
+      "summary": "同桌分读上下句，当前句放大并变色，再让下一句接上。",
+      "frames": 1,
+      "skill": {
+        "spec": "effects/759_交替对读/spec.json",
+        "recipe": "effects/759_交替对读/recipe.md",
+        "bindings": "effects/759_交替对读/绑定示例.json",
+        "animations": "effects/759_交替对读/animations.json"
+      },
+      "status": {
+        "library": "ready",
+        "skill": "ready",
+        "workbench": "local-only"
+      },
+      "samples": [
+        "effects/759_交替对读/reference/效果759_交替对读.pptx"
+      ],
+      "previewPage": "动画效果库.html#759"
+    },
+    {
+      "id": "效果760",
+      "name": "收束留景",
+      "group": "motion",
+      "kind": "page",
+      "summary": "一击后正文先淡去，再收起局部画面，保留背景与题句。",
+      "frames": 1,
+      "skill": {
+        "spec": "effects/760_收束留景/spec.json",
+        "recipe": "effects/760_收束留景/recipe.md",
+        "bindings": "effects/760_收束留景/绑定示例.json",
+        "animations": "effects/760_收束留景/animations.json"
+      },
+      "status": {
+        "library": "ready",
+        "skill": "ready",
+        "workbench": "local-only"
+      },
+      "samples": [
+        "effects/760_收束留景/reference/效果760_收束留景.pptx"
+      ],
+      "previewPage": "动画效果库.html#760"
+    }
+  ],
+  "notes": [
+    "本地合并索引。保留原本地 1 到 15，增加发行包中 16 到 23 和本地教学扩展。"
+  ]
+}

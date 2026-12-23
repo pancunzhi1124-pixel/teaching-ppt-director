@@ -1,0 +1,67 @@
+{
+  "id": "效果719",
+  "name": "揭信读句",
+  "slug": "719_揭信读句",
+  "method_kind": "template-clone",
+  "summary": "信封轻摇，点信封后移向一旁，信里的文字分行显现。",
+  "category": "提问与反馈",
+  "canvas": {
+    "emu": [
+      12192000,
+      6858000
+    ]
+  },
+  "pages": 1,
+  "layers": [
+    [
+      {
+        "role": "信封",
+        "asset": "fg_letter",
+        "x": 640,
+        "y": 306,
+        "w": 386,
+        "h": 248
+      },
+      {
+        "role": "称呼",
+        "text": "远方的朋友，",
+        "x": 755,
+        "y": 216,
+        "w": 650,
+        "h": 74,
+        "pt": 35,
+        "c": "0F5646"
+      },
+      {
+        "role": "正文",
+        "text": "春天来了，一起去看花吧！",
+        "x": 797,
+        "y": 334,
+        "w": 763,
+        "h": 72,
+        "pt": 34,
+        "c": "36221C"
+      }
+    ]
+  ],
+  "reference": "reference/效果719_揭信读句.pptx",
+  "preview": "动画效果库.html#719",
+  "animations": "animations.json",
+  "targets": [
+    "信封",
+    "称呼",
+    "正文"
+  ],
+  "source": [
+    "哔哩哔哩",
+    "触发器与连续点击",
+    "https://www.bilibili.com/video/BV1WG411b7Da/"
+  ],
+  "materials": {
+    "min": 0,
+    "max": 1,
+    "aspects": [],
+    "deficit": "none",
+    "requirement": "已配示例，可直接复用。换图时保持原有图层的长宽比。"
+  }
+}

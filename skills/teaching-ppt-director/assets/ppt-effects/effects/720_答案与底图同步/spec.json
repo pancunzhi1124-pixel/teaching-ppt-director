@@ -1,0 +1,56 @@
+{
+  "id": "效果720",
+  "name": "答案与底图同步",
+  "slug": "720_答案与底图同步",
+  "method_kind": "template-clone",
+  "summary": "答案出现的同时显示配图，避免先出现空框。可将配图换成已画好的承托框。",
+  "category": "提问与反馈",
+  "canvas": {
+    "emu": [
+      12192000,
+      6858000
+    ]
+  },
+  "pages": 1,
+  "layers": [
+    [
+      {
+        "role": "承托图",
+        "asset": "fg_sprout",
+        "x": 385,
+        "y": 302,
+        "w": 275,
+        "h": 275
+      },
+      {
+        "role": "答案",
+        "text": "嫩芽钻出了泥土。",
+        "x": 838,
+        "y": 292,
+        "w": 665,
+        "h": 83,
+        "pt": 39,
+        "c": "0F5646"
+      }
+    ]
+  ],
+  "reference": "reference/效果720_答案与底图同步.pptx",
+  "preview": "动画效果库.html#720",
+  "animations": "animations.json",
+  "targets": [
+    "承托图",
+    "答案"
+  ],
+  "source": [
+    "抖音",
+    "点题显示答案",
+    "https://www.douyin.com/video/7148421276456013091"
+  ],
+  "materials": {
+    "min": 0,
+    "max": 1,
+    "aspects": [],
+    "deficit": "none",
+    "requirement": "已配示例，可直接复用。换图时保持原有图层的长宽比。"
+  }
+}

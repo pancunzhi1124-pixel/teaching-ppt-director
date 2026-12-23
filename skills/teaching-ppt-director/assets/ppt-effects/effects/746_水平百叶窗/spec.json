@@ -1,0 +1,53 @@
+{
+  "id": "效果746",
+  "name": "水平百叶窗",
+  "slug": "746_水平百叶窗",
+  "method_kind": "template-clone",
+  "summary": "以水平条带轮换两页图片，用于段落之间。",
+  "category": "跨页切换",
+  "canvas": {
+    "emu": [
+      12192000,
+      6858000
+    ]
+  },
+  "pages": 2,
+  "layers": [
+    [
+      {
+        "role": "起景",
+        "asset": "peach_seek",
+        "x": 640,
+        "y": 306,
+        "w": 624,
+        "h": 339
+      }
+    ],
+    [
+      {
+        "role": "落景",
+        "asset": "peach_blossom",
+        "x": 640,
+        "y": 306,
+        "w": 624,
+        "h": 339
+      }
+    ]
+  ],
+  "reference": "reference/效果746_水平百叶窗.pptx",
+  "preview": "动画效果库.html#746",
+  "animations": "animations.json",
+  "targets": [],
+  "source": [
+    "搜狐",
+    "剧场式开幕",
+    "https://www.sohu.com/a/284413000_120018519"
+  ],
+  "materials": {
+    "min": 0,
+    "max": 1,
+    "aspects": [],
+    "deficit": "none",
+    "requirement": "已配示例，可直接复用。换图时保持原有图层的长宽比。"
+  }
+}

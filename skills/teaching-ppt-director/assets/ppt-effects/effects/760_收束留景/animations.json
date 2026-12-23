@@ -1,0 +1,50 @@
+{
+  "pages": [
+    {
+      "groups": [
+        {
+          "mode": "click",
+          "target": null,
+          "actions": [
+            {
+              "role": "正文",
+              "op": "out",
+              "ms": 610,
+              "delay": 0,
+              "arg": null,
+              "bounce": false
+            },
+            {
+              "role": "人物",
+              "op": "out",
+              "ms": 910,
+              "delay": 480,
+              "arg": null,
+              "bounce": false
+            },
+            {
+              "role": "人物",
+              "op": "path",
+              "ms": 1320,
+              "delay": 0,
+              "arg": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  -45,
+                  0
+                ]
+              ],
+              "bounce": false
+            }
+          ]
+        }
+      ],
+      "transition": null,
+      "ms": 820
+    }
+  ],
+  "pairs": []
+}

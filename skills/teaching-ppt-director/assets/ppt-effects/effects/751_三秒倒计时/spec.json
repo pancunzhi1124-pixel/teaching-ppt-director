@@ -1,0 +1,80 @@
+{
+  "id": "效果751",
+  "name": "三秒倒计时",
+  "slug": "751_三秒倒计时",
+  "method_kind": "template-clone",
+  "summary": "单击后每秒更换数字，结束时显示问题并停留。",
+  "category": "节奏与数据",
+  "canvas": {
+    "emu": [
+      12192000,
+      6858000
+    ]
+  },
+  "pages": 1,
+  "layers": [
+    [
+      {
+        "role": "数3",
+        "text": "3",
+        "x": 640,
+        "y": 283,
+        "w": 280,
+        "h": 214,
+        "pt": 100,
+        "c": "9C301F"
+      },
+      {
+        "role": "数2",
+        "text": "2",
+        "x": 640,
+        "y": 283,
+        "w": 280,
+        "h": 214,
+        "pt": 100,
+        "c": "9C301F"
+      },
+      {
+        "role": "数1",
+        "text": "1",
+        "x": 640,
+        "y": 283,
+        "w": 280,
+        "h": 214,
+        "pt": 100,
+        "c": "9C301F"
+      },
+      {
+        "role": "题目",
+        "text": "谁能背出《大林寺桃花》？",
+        "x": 640,
+        "y": 291,
+        "w": 1080,
+        "h": 94,
+        "pt": 44,
+        "c": "0F5646"
+      }
+    ]
+  ],
+  "reference": "reference/效果751_三秒倒计时.pptx",
+  "preview": "动画效果库.html#751",
+  "animations": "animations.json",
+  "targets": [
+    "数3",
+    "数2",
+    "数1",
+    "题目"
+  ],
+  "source": [
+    "YouTube",
+    "计时进度",
+    "https://www.youtube.com/watch?v=HbPhkZEEBUY"
+  ],
+  "materials": {
+    "min": 0,
+    "max": 0,
+    "aspects": [],
+    "deficit": "none",
+    "requirement": "已配示例，可直接复用。换图时保持原有图层的长宽比。"
+  }
+}

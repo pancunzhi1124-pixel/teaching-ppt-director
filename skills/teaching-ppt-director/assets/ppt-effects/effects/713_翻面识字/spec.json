@@ -1,0 +1,69 @@
+{
+  "id": "效果713",
+  "name": "翻面识字",
+  "slug": "713_翻面识字",
+  "method_kind": "template-clone",
+  "summary": "点字卡正面，正面横向收起，背面展开并给出释义。",
+  "category": "提问与反馈",
+  "canvas": {
+    "emu": [
+      12192000,
+      6858000
+    ]
+  },
+  "pages": 1,
+  "layers": [
+    [
+      {
+        "role": "正面",
+        "text": "岁",
+        "x": 640,
+        "y": 278,
+        "w": 300,
+        "h": 194,
+        "pt": 91,
+        "c": "0F5646"
+      },
+      {
+        "role": "背面",
+        "text": "一年",
+        "x": 640,
+        "y": 280,
+        "w": 480,
+        "h": 134,
+        "pt": 63,
+        "c": "9C301F"
+      },
+      {
+        "role": "用法",
+        "text": "一岁一枯荣。",
+        "x": 640,
+        "y": 424,
+        "w": 1080,
+        "h": 66,
+        "pt": 31,
+        "c": "36221C"
+      }
+    ]
+  ],
+  "reference": "reference/效果713_翻面识字.pptx",
+  "preview": "动画效果库.html#713",
+  "animations": "animations.json",
+  "targets": [
+    "正面",
+    "背面",
+    "用法"
+  ],
+  "source": [
+    "哔哩哔哩",
+    "触发器与连续点击",
+    "https://www.bilibili.com/video/BV1WG411b7Da/"
+  ],
+  "materials": {
+    "min": 0,
+    "max": 0,
+    "aspects": [],
+    "deficit": "none",
+    "requirement": "已配示例，可直接复用。换图时保持原有图层的长宽比。"
+  }
+}

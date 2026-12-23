@@ -1,0 +1,76 @@
+{
+  "id": "效果718",
+  "name": "图词配对",
+  "slug": "718_图词配对",
+  "method_kind": "template-clone",
+  "summary": "点击画面中的物象，相应的词语才会出现。",
+  "category": "提问与反馈",
+  "canvas": {
+    "emu": [
+      12192000,
+      6858000
+    ]
+  },
+  "pages": 1,
+  "layers": [
+    [
+      {
+        "role": "花枝",
+        "asset": "fg_branch",
+        "x": 350,
+        "y": 245,
+        "w": 360,
+        "h": 231
+      },
+      {
+        "role": "小舟",
+        "asset": "fg_boat",
+        "x": 914,
+        "y": 250,
+        "w": 380,
+        "h": 215
+      },
+      {
+        "role": "花名",
+        "text": "桃花",
+        "x": 350,
+        "y": 428,
+        "w": 340,
+        "h": 77,
+        "pt": 36,
+        "c": "9C301F"
+      },
+      {
+        "role": "船名",
+        "text": "小舟",
+        "x": 914,
+        "y": 428,
+        "w": 340,
+        "h": 77,
+        "pt": 36,
+        "c": "0F5646"
+      }
+    ]
+  ],
+  "reference": "reference/效果718_图词配对.pptx",
+  "preview": "动画效果库.html#718",
+  "animations": "animations.json",
+  "targets": [
+    "花枝",
+    "花名",
+    "小舟",
+    "船名"
+  ],
+  "source": [
+    "哔哩哔哩",
+    "触发器与连续点击",
+    "https://www.bilibili.com/video/BV1WG411b7Da/"
+  ],
+  "materials": {
+    "min": 0,
+    "max": 2,
+    "aspects": [],
+    "deficit": "none",
+    "requirement": "已配示例，可直接复用。换图时保持原有图层的长宽比。"
+  }
+}

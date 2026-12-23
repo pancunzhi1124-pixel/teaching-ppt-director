@@ -1,0 +1,42 @@
+{
+  "pages": [
+    {
+      "groups": [
+        {
+          "mode": "click",
+          "target": null,
+          "actions": [
+            {
+              "role": "远景",
+              "op": "scale",
+              "ms": 1000,
+              "delay": 0,
+              "arg": [
+                1.49,
+                1.49
+              ],
+              "bounce": false
+            }
+          ]
+        },
+        {
+          "mode": "click",
+          "target": null,
+          "actions": [
+            {
+              "role": "地点",
+              "op": "in",
+              "ms": 350,
+              "delay": 0,
+              "arg": null,
+              "bounce": false
+            }
+          ]
+        }
+      ],
+      "transition": null,
+      "ms": 820
+    }
+  ],
+  "pairs": []
+}

@@ -1,0 +1,382 @@
+{
+ "groups": [
+  {
+   "id": "img-1",
+   "media": "media/image1.png",
+   "variants": [
+    "image1.png"
+   ],
+   "replaceable": "photo",
+   "slots": [
+    {
+     "page": 4,
+     "carrier": "pic",
+     "shape": "关联2"
+    },
+    {
+     "page": 5,
+     "carrier": "pic",
+     "shape": "关联2"
+    },
+    {
+     "page": 6,
+     "carrier": "pic",
+     "shape": "关联2"
+    },
+    {
+     "page": 7,
+     "carrier": "pic",
+     "shape": "关联2"
+    },
+    {
+     "page": 8,
+     "carrier": "pic",
+     "shape": "关联2"
+    }
+   ]
+  },
+  {
+   "id": "img-2",
+   "media": "media/image10.png",
+   "variants": [
+    "image10.png"
+   ],
+   "replaceable": "photo",
+   "slots": [
+    {
+     "page": 10,
+     "carrier": "pic",
+     "shape": "关联3"
+    },
+    {
+     "page": 11,
+     "carrier": "pic",
+     "shape": "关联3"
+    },
+    {
+     "page": 11,
+     "carrier": "pic",
+     "shape": "关联3白边"
+    }
+   ]
+  },
+  {
+   "id": "img-3",
+   "media": "media/image11.png",
+   "variants": [
+    "image11.png"
+   ],
+   "replaceable": "photo",
+   "slots": [
+    {
+     "page": 12,
+     "carrier": "pic",
+     "shape": "关联5"
+    },
+    {
+     "page": 13,
+     "carrier": "pic",
+     "shape": "关联5"
+    },
+    {
+     "page": 13,
+     "carrier": "pic",
+     "shape": "关联5白边"
+    }
+   ]
+  },
+  {
+   "id": "img-4",
+   "media": "media/image2.png",
+   "variants": [
+    "image2.png"
+   ],
+   "replaceable": "photo",
+   "slots": [
+    {
+     "page": 4,
+     "carrier": "pic",
+     "shape": "关联3"
+    },
+    {
+     "page": 5,
+     "carrier": "pic",
+     "shape": "关联3"
+    },
+    {
+     "page": 6,
+     "carrier": "pic",
+     "shape": "关联3"
+    },
+    {
+     "page": 7,
+     "carrier": "pic",
+     "shape": "关联3"
+    },
+    {
+     "page": 8,
+     "carrier": "pic",
+     "shape": "关联3"
+    }
+   ]
+  },
+  {
+   "id": "img-5",
+   "media": "media/image3.png",
+   "variants": [
+    "image3.png"
+   ],
+   "replaceable": "photo",
+   "slots": [
+    {
+     "page": 4,
+     "carrier": "pic",
+     "shape": "关联5"
+    },
+    {
+     "page": 5,
+     "carrier": "pic",
+     "shape": "关联5"
+    },
+    {
+     "page": 6,
+     "carrier": "pic",
+     "shape": "关联5"
+    },
+    {
+     "page": 7,
+     "carrier": "pic",
+     "shape": "关联5"
+    },
+    {
+     "page": 8,
+     "carrier": "pic",
+     "shape": "关联5"
+    }
+   ]
+  },
+  {
+   "id": "img-6",
+   "media": "media/image4.png",
+   "variants": [
+    "image4.png"
+   ],
+   "replaceable": "photo",
+   "slots": [
+    {
+     "page": 4,
+     "carrier": "pic",
+     "shape": "关联4"
+    },
+    {
+     "page": 5,
+     "carrier": "pic",
+     "shape": "关联4"
+    },
+    {
+     "page": 6,
+     "carrier": "pic",
+     "shape": "关联4"
+    },
+    {
+     "page": 7,
+     "carrier": "pic",
+     "shape": "关联4"
+    },
+    {
+     "page": 8,
+     "carrier": "pic",
+     "shape": "关联4"
+    },
+    {
+     "page": 11,
+     "carrier": "pic",
+     "shape": "关联4"
+    },
+    {
+     "page": 12,
+     "carrier": "pic",
+     "shape": "关联4"
+    },
+    {
+     "page": 12,
+     "carrier": "pic",
+     "shape": "关联4白边"
+    }
+   ]
+  },
+  {
+   "id": "img-7",
+   "media": "media/image5.png",
+   "variants": [
+    "image5.png"
+   ],
+   "replaceable": "photo",
+   "slots": [
+    {
+     "page": 4,
+     "carrier": "pic",
+     "shape": "关联1"
+    },
+    {
+     "page": 5,
+     "carrier": "pic",
+     "shape": "关联1"
+    },
+    {
+     "page": 6,
+     "carrier": "pic",
+     "shape": "关联1"
+    },
+    {
+     "page": 7,
+     "carrier": "pic",
+     "shape": "关联1"
+    },
+    {
+     "page": 8,
+     "carrier": "pic",
+     "shape": "关联1"
+    },
+    {
+     "page": 9,
+     "carrier": "pic",
+     "shape": "关联1"
+    },
+    {
+     "page": 9,
+     "carrier": "pic",
+     "shape": "关联1白边"
+    }
+   ]
+  },
+  {
+   "id": "img-8",
+   "media": "media/image6.png",
+   "variants": [
+    "image6.png"
+   ],
+   "replaceable": "photo",
+   "slots": [
+    {
+     "page": 4,
+     "carrier": "pic",
+     "shape": "图片 3"
+    },
+    {
+     "page": 5,
+     "carrier": "pic",
+     "shape": "图片 3"
+    },
+    {
+     "page": 6,
+     "carrier": "pic",
+     "shape": "图片 3"
+    },
+    {
+     "page": 7,
+     "carrier": "pic",
+     "shape": "图片 3"
+    }
+   ]
+  },
+  {
+   "id": "img-9",
+   "media": "media/image7.png",
+   "variants": [
+    "image7.png"
+   ],
+   "replaceable": "photo",
+   "slots": [
+    {
+     "page": 8,
+     "carrier": "pic",
+     "shape": "图片 3"
+    }
+   ]
+  },
+  {
+   "id": "img-10",
+   "media": "media/image8.png",
+   "variants": [
+    "image8.png"
+   ],
+   "replaceable": "photo",
+   "slots": [
+    {
+     "page": 9,
+     "carrier": "pic",
+     "shape": "关联2"
+    },
+    {
+     "page": 10,
+     "carrier": "pic",
+     "shape": "关联2"
+    },
+    {
+     "page": 10,
+     "carrier": "pic",
+     "shape": "关联2白边"
+    }
+   ]
+  },
+  {
+   "id": "img-11",
+   "media": "media/image9.png",
+   "variants": [
+    "image9.png"
+   ],
+   "replaceable": "photo",
+   "slots": [
+    {
+     "page": 9,
+     "carrier": "pic",
+     "shape": "图片 3"
+    },
+    {
+     "page": 10,
+     "carrier": "pic",
+     "shape": "图片 3"
+    },
+    {
+     "page": 11,
+     "carrier": "pic",
+     "shape": "图片 3"
+    },
+    {
+     "page": 12,
+     "carrier": "pic",
+     "shape": "图片 3"
+    },
+    {
+     "page": 13,
+     "carrier": "pic",
+     "shape": "图片 3"
+    }
+   ]
+  }
+ ],
+ "mergedPairs": [],
+ "suspiciousPairs": [
+  [
+   "image1.png",
+   "image8.png",
+   0.05
+  ],
+  [
+   "image2.png",
+   "image10.png",
+   0.07
+  ],
+  [
+   "image3.png",
+   "image11.png",
+   0.08
+  ]
+ ],
+ "warnings": [],
+ "effect": "019_情景演绎双版本",
+ "reference": "参考件-免抠图版.pptx",
+ "overrideNote": "主体/角色图，按参考件媒体关系",
+ "status": "confirmed-2026-11-29"
+}

@@ -1,0 +1,55 @@
+{
+  "pages": [
+    {
+      "groups": [
+        {
+          "mode": "trigger",
+          "target": "正面",
+          "actions": [
+            {
+              "role": "正面",
+              "op": "scale",
+              "ms": 240,
+              "delay": 0,
+              "arg": [
+                0.02,
+                1
+              ],
+              "bounce": false
+            },
+            {
+              "role": "正面",
+              "op": "out",
+              "ms": 42,
+              "delay": 210,
+              "arg": null,
+              "bounce": false
+            },
+            {
+              "role": "背面",
+              "op": "grow",
+              "ms": 294,
+              "delay": 254,
+              "arg": [
+                0.02,
+                1
+              ],
+              "bounce": false
+            },
+            {
+              "role": "用法",
+              "op": "in",
+              "ms": 350,
+              "delay": 490,
+              "arg": null,
+              "bounce": false
+            }
+          ]
+        }
+      ],
+      "transition": null,
+      "ms": 820
+    }
+  ],
+  "pairs": []
+}

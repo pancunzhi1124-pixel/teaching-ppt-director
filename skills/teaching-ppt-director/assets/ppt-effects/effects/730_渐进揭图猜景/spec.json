@@ -1,0 +1,65 @@
+{
+  "id": "效果730",
+  "name": "渐进揭图猜景",
+  "slug": "730_渐进揭图猜景",
+  "method_kind": "template-clone",
+  "summary": "先从一小幅画里猜景物，逐次扩大视野，最后核对答案。",
+  "category": "画面与叙事",
+  "canvas": {
+    "emu": [
+      12192000,
+      6858000
+    ]
+  },
+  "pages": 1,
+  "layers": [
+    [
+      {
+        "role": "近处",
+        "asset": "fg_flowers",
+        "x": 640,
+        "y": 288,
+        "w": 279,
+        "h": 185
+      },
+      {
+        "role": "全景",
+        "asset": "river_flowers",
+        "x": 640,
+        "y": 291,
+        "w": 543,
+        "h": 292
+      },
+      {
+        "role": "地名",
+        "text": "江南",
+        "x": 640,
+        "y": 480,
+        "w": 1080,
+        "h": 68,
+        "pt": 32,
+        "c": "0F5646"
+      }
+    ]
+  ],
+  "reference": "reference/效果730_渐进揭图猜景.pptx",
+  "preview": "动画效果库.html#730",
+  "animations": "animations.json",
+  "targets": [
+    "近处",
+    "全景",
+    "地名"
+  ],
+  "source": [
+    "哔哩哔哩",
+    "放大镜与局部聚焦",
+    "https://www.bilibili.com/video/BV1zi4y187nB/"
+  ],
+  "materials": {
+    "min": 0,
+    "max": 2,
+    "aspects": [],
+    "deficit": "none",
+    "requirement": "已配示例，可直接复用。换图时保持原有图层的长宽比。"
+  }
+}

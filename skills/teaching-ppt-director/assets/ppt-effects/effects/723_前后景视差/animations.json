@@ -1,0 +1,68 @@
+{
+  "pages": [
+    {
+      "groups": [
+        {
+          "mode": "auto",
+          "target": null,
+          "actions": [
+            {
+              "role": "远岸",
+              "op": "path",
+              "ms": 2450,
+              "delay": 0,
+              "arg": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  -54,
+                  0
+                ]
+              ],
+              "bounce": false
+            },
+            {
+              "role": "近舟",
+              "op": "path",
+              "ms": 2450,
+              "delay": 0,
+              "arg": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  308,
+                  -28
+                ]
+              ],
+              "bounce": false
+            },
+            {
+              "role": "前景",
+              "op": "path",
+              "ms": 2450,
+              "delay": 0,
+              "arg": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  -85,
+                  25
+                ]
+              ],
+              "bounce": false
+            }
+          ]
+        }
+      ],
+      "transition": null,
+      "ms": 820
+    }
+  ],
+  "pairs": []
+}

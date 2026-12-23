@@ -1,0 +1,62 @@
+{
+  "pages": [
+    {
+      "groups": [
+        {
+          "mode": "auto",
+          "target": null,
+          "actions": [
+            {
+              "role": "人物",
+              "op": "in",
+              "ms": 350,
+              "delay": 0,
+              "arg": null,
+              "bounce": false
+            },
+            {
+              "role": "人物",
+              "op": "path",
+              "ms": 1210,
+              "delay": 0,
+              "arg": [
+                [
+                  -152,
+                  0
+                ],
+                [
+                  -110,
+                  -6
+                ],
+                [
+                  -75,
+                  1
+                ],
+                [
+                  -39,
+                  -5
+                ],
+                [
+                  0,
+                  0
+                ]
+              ],
+              "bounce": false
+            },
+            {
+              "role": "诗句",
+              "op": "wipe",
+              "ms": 670,
+              "delay": 1100,
+              "arg": "right",
+              "bounce": false
+            }
+          ]
+        }
+      ],
+      "transition": null,
+      "ms": 820
+    }
+  ],
+  "pairs": []
+}

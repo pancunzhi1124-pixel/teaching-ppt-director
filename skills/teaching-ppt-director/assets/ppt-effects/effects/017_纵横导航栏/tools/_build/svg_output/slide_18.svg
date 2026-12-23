@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" lang="zh-CN">
+<image href="../images/bg.png" x="0" y="0" width="1280" height="720"/>
+<image href="../images/bar.png" x="0" y="0" width="1280" height="82"/>
+<image href="../images/rail.png" x="32" y="94" width="104" height="614"/>
+<image href="../images/hole_h_big.png" x="716" y="13" width="221" height="56"/>
+<image href="../images/slider_h_big.png" x="721" y="18" width="211" height="46"/>
+<image href="../images/button.png" x="32" y="100" width="104" height="71"/>
+<image href="../images/button.png" x="32" y="218" width="104" height="71"/>
+<image href="../images/button.png" x="32" y="336" width="104" height="71"/>
+<image href="../images/button.png" x="32" y="454" width="104" height="71"/>
+<image href="../images/hole_v.png" x="27" y="567" width="114" height="150"/>
+<image href="../images/slider_v.png" x="32" y="572" width="104" height="140"/>
+<text x="64" y="56" font-size="28" font-weight="bold" fill="#FFFFFF" font-family="Microsoft YaHei">探寻杭州古城门</text>
+<text x="636" y="49" font-size="18" fill="#CFE0F3" font-family="Microsoft YaHei" text-anchor="middle">交通费</text>
+<text x="826" y="49" font-size="18" fill="#FFFFFF" font-family="Microsoft YaHei" text-anchor="middle">印刷物料</text>
+<text x="1017" y="49" font-size="18" fill="#CFE0F3" font-family="Microsoft YaHei" text-anchor="middle">宣传访谈</text>
+<text x="1175" y="49" font-size="18" fill="#CFE0F3" font-family="Microsoft YaHei" text-anchor="middle">预算合计</text>
+<text x="84" y="118" font-size="12" fill="#17335F" font-family="Microsoft YaHei" text-anchor="middle">项</text>
+<text x="84" y="132" font-size="12" fill="#17335F" font-family="Microsoft YaHei" text-anchor="middle">目</text>
+<text x="84" y="146" font-size="12" fill="#17335F" font-family="Microsoft YaHei" text-anchor="middle">概</text>
+<text x="84" y="160" font-size="12" fill="#17335F" font-family="Microsoft YaHei" text-anchor="middle">况</text>
+<text x="84" y="236" font-size="12" fill="#17335F" font-family="Microsoft YaHei" text-anchor="middle">项</text>
+<text x="84" y="250" font-size="12" fill="#17335F" font-family="Microsoft YaHei" text-anchor="middle">目</text>
+<text x="84" y="264" font-size="12" fill="#17335F" font-family="Microsoft YaHei" text-anchor="middle">设</text>
+<text x="84" y="278" font-size="12" fill="#17335F" font-family="Microsoft YaHei" text-anchor="middle">计</text>
+<text x="84" y="354" font-size="12" fill="#17335F" font-family="Microsoft YaHei" text-anchor="middle">预</text>
+<text x="84" y="368" font-size="12" fill="#17335F" font-family="Microsoft YaHei" text-anchor="middle">期</text>
+<text x="84" y="382" font-size="12" fill="#17335F" font-family="Microsoft YaHei" text-anchor="middle">成</text>
+<text x="84" y="396" font-size="12" fill="#17335F" font-family="Microsoft YaHei" text-anchor="middle">效</text>
+<text x="84" y="472" font-size="12" fill="#17335F" font-family="Microsoft YaHei" text-anchor="middle">安</text>
+<text x="84" y="486" font-size="12" fill="#17335F" font-family="Microsoft YaHei" text-anchor="middle">全</text>
+<text x="84" y="500" font-size="12" fill="#17335F" font-family="Microsoft YaHei" text-anchor="middle">预</text>
+<text x="84" y="514" font-size="12" fill="#17335F" font-family="Microsoft YaHei" text-anchor="middle">案</text>
+<text x="84" y="622" font-size="14" fill="#FFFFFF" font-family="Microsoft YaHei" text-anchor="middle">经</text>
+<text x="84" y="638" font-size="14" fill="#FFFFFF" font-family="Microsoft YaHei" text-anchor="middle">费</text>
+<text x="84" y="654" font-size="14" fill="#FFFFFF" font-family="Microsoft YaHei" text-anchor="middle">预</text>
+<text x="84" y="670" font-size="14" fill="#FFFFFF" font-family="Microsoft YaHei" text-anchor="middle">算</text>
+<rect x="208" y="154" width="274" height="18" rx="4" fill="#C9D8EA" opacity="0.55"/>
+<rect x="208" y="194" width="499" height="11" rx="4" fill="#C9D8EA" opacity="0.55"/>
+<rect x="208" y="216" width="429" height="11" rx="4" fill="#C9D8EA" opacity="0.55"/>
+<rect x="208" y="238" width="359" height="11" rx="4" fill="#C9D8EA" opacity="0.55"/>
+<rect x="208" y="288" width="469" height="11" rx="4" fill="#C9D8EA" opacity="0.55"/>
+<rect x="208" y="310" width="329" height="11" rx="4" fill="#C9D8EA" opacity="0.55"/>
+<rect x="747" y="154" width="461" height="482" rx="10" fill="#DCE8F6" stroke="#B9CFE6" stroke-width="2"/>
+<polygon points="138,632 154,642 138,652" fill="#E8B84B"/>
+</svg>

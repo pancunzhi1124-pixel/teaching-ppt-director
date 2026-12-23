@@ -1,0 +1,15 @@
+{
+  "pages": [
+    {
+      "groups": [],
+      "transition": null,
+      "ms": 820
+    },
+    {
+      "groups": [],
+      "transition": "split:vert-out",
+      "ms": 1020
+    }
+  ],
+  "pairs": []
+}

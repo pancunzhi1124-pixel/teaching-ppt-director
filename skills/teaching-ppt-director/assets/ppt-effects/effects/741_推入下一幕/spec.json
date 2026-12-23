@@ -1,0 +1,53 @@
+{
+  "id": "效果741",
+  "name": "推入下一幕",
+  "slug": "741_推入下一幕",
+  "method_kind": "template-clone",
+  "summary": "下一页从右边进入，上一页同步移出。",
+  "category": "跨页切换",
+  "canvas": {
+    "emu": [
+      12192000,
+      6858000
+    ]
+  },
+  "pages": 2,
+  "layers": [
+    [
+      {
+        "role": "起景",
+        "asset": "grass_field",
+        "x": 640,
+        "y": 306,
+        "w": 624,
+        "h": 339
+      }
+    ],
+    [
+      {
+        "role": "落景",
+        "asset": "peach_group",
+        "x": 640,
+        "y": 306,
+        "w": 624,
+        "h": 339
+      }
+    ]
+  ],
+  "reference": "reference/效果741_推入下一幕.pptx",
+  "preview": "动画效果库.html#741",
+  "animations": "animations.json",
+  "targets": [],
+  "source": [
+    "YouTube",
+    "分层视差",
+    "https://www.youtube.com/watch?v=S1O_DJ9O25c"
+  ],
+  "materials": {
+    "min": 0,
+    "max": 1,
+    "aspects": [],
+    "deficit": "none",
+    "requirement": "已配示例，可直接复用。换图时保持原有图层的长宽比。"
+  }
+}

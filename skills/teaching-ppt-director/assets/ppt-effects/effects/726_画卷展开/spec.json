@@ -1,0 +1,56 @@
+{
+  "id": "效果726",
+  "name": "画卷展开",
+  "slug": "726_画卷展开",
+  "method_kind": "template-clone",
+  "summary": "山水画从中心横向展开，诗句跟着笔触由左向右显现。",
+  "category": "画面与叙事",
+  "canvas": {
+    "emu": [
+      12192000,
+      6858000
+    ]
+  },
+  "pages": 1,
+  "layers": [
+    [
+      {
+        "role": "画卷",
+        "asset": "river_town",
+        "x": 640,
+        "y": 288,
+        "w": 708,
+        "h": 332
+      },
+      {
+        "role": "题句",
+        "text": "能不忆江南？",
+        "x": 640,
+        "y": 505,
+        "w": 1080,
+        "h": 66,
+        "pt": 31,
+        "c": "0F5646"
+      }
+    ]
+  ],
+  "reference": "reference/效果726_画卷展开.pptx",
+  "preview": "动画效果库.html#726",
+  "animations": "animations.json",
+  "targets": [
+    "画卷",
+    "题句"
+  ],
+  "source": [
+    "搜狐",
+    "剧场式开幕",
+    "https://www.sohu.com/a/284413000_120018519"
+  ],
+  "materials": {
+    "min": 0,
+    "max": 1,
+    "aspects": [],
+    "deficit": "none",
+    "requirement": "已配示例，可直接复用。换图时保持原有图层的长宽比。"
+  }
+}

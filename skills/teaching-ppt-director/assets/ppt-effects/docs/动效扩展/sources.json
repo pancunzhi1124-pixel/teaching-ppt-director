@@ -1,0 +1,122 @@
+{
+  "trigger": [
+    "哔哩哔哩",
+    "触发器与连续点击",
+    "https://www.bilibili.com/video/BV1WG411b7Da/"
+  ],
+  "stroke": [
+    "哔哩哔哩",
+    "笔画与笔顺教学",
+    "https://www.bilibili.com/video/BV1s7411m7Dz/"
+  ],
+  "lens": [
+    "哔哩哔哩",
+    "放大镜与局部聚焦",
+    "https://www.bilibili.com/video/BV1zi4y187nB/"
+  ],
+  "flip": [
+    "哔哩哔哩",
+    "翻页动效",
+    "https://www.bilibili.com/opus/733485048879120485"
+  ],
+  "answer": [
+    "抖音",
+    "点题显示答案",
+    "https://www.douyin.com/video/7148421276456013091"
+  ],
+  "wheel": [
+    "抖音",
+    "指针和转盘",
+    "https://www.douyin.com/shipin/7453618881131808794"
+  ],
+  "curtain": [
+    "搜狐",
+    "剧场式开幕",
+    "https://www.sohu.com/a/284413000_120018519"
+  ],
+  "text": [
+    "YouTube",
+    "打字机文字节奏",
+    "https://www.youtube.com/watch?v=YMpQ8ka554E"
+  ],
+  "zoom": [
+    "YouTube",
+    "镜头缩放",
+    "https://www.youtube.com/watch?v=RN3SQIMPmu4"
+  ],
+  "counter": [
+    "YouTube",
+    "滚动数字",
+    "https://www.youtube.com/watch?v=On_4FrqxibQ"
+  ],
+  "parallax": [
+    "YouTube",
+    "分层视差",
+    "https://www.youtube.com/watch?v=S1O_DJ9O25c"
+  ],
+  "timer": [
+    "YouTube",
+    "计时进度",
+    "https://www.youtube.com/watch?v=HbPhkZEEBUY"
+  ],
+  "hide": [
+    "Reddit",
+    "点选消去对象",
+    "https://www.reddit.com/r/powerpoint/comments/xjoh6i/"
+  ],
+  "path": [
+    "Microsoft",
+    "自定义路径",
+    "https://support.microsoft.com/en-gb/powerpoint/add-a-motion-path-animation-effect"
+  ],
+  "compare": [
+    "LinkedIn",
+    "前后状态对照",
+    "https://www.linkedin.com/posts/presentationsupport_chatgpt-powerpoint-morph-tutorial-create-activity-7444650950876692480-dFXE"
+  ],
+  "morph": [
+    "Microsoft",
+    "同名对象配对与平滑切换",
+    "https://support.microsoft.com/en-us/powerpoint/morph-transition-tips-and-tricks"
+  ],
+  "lesson": [
+    "本地教学设计",
+    "结合你之前提出的课堂需求，采用原生时序组合",
+    ""
+  ],
+  "mso": [
+    "Microsoft Learn",
+    "MsoAnimEffect",
+    "https://learn.microsoft.com/en-us/office/vba/api/powerpoint.msoanimeffect"
+  ],
+  "pp": [
+    "Microsoft Learn",
+    "PpEntryEffect",
+    "https://learn.microsoft.com/en-us/office/vba/api/powerpoint.ppentryeffect"
+  ],
+  "official": [
+    "GitHub",
+    "HY-hue113 的工作台套件 v1.1.2",
+    "https://github.com/HY-hue113/ppt-effects-workbench/releases/tag/v1.1.2"
+  ],
+  "tr": [
+    "Microsoft",
+    "对象触发与媒体书签",
+    "https://support.microsoft.com/en-us/powerpoint/trigger-an-animation-effect"
+  ],
+  "price": [
+    "知乎",
+    "滚动数字与分步揭示",
+    "https://www.zhihu.com/tardis/bd/art/697424352"
+  ],
+  "bar": [
+    "YouTube",
+    "折线按顺序展示",
+    "https://www.youtube.com/watch?v=wtXYFR7YApU"
+  ],
+  "dim": [
+    "Microsoft",
+    "三维模型动画的适用范围",
+    "https://support.microsoft.com/en-us/powerpoint/3d-animation-effects-in-powerpoint"
+  ]
+}

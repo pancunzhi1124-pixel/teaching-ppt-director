@@ -1,0 +1,100 @@
+{
+  "id": "效果738",
+  "name": "连线找搭档",
+  "slug": "738_连线找搭档",
+  "method_kind": "template-clone",
+  "summary": "逐次出现连接箭头，点亮同一组里对应的两端。",
+  "category": "人物与引导",
+  "canvas": {
+    "emu": [
+      12192000,
+      6858000
+    ]
+  },
+  "pages": 1,
+  "layers": [
+    [
+      {
+        "role": "句甲",
+        "text": "春风吹又生",
+        "x": 333,
+        "y": 217,
+        "w": 436,
+        "h": 77,
+        "pt": 36,
+        "c": "36221C"
+      },
+      {
+        "role": "句乙",
+        "text": "山寺桃花始盛开",
+        "x": 331,
+        "y": 382,
+        "w": 459,
+        "h": 77,
+        "pt": 36,
+        "c": "36221C"
+      },
+      {
+        "role": "连甲",
+        "text": "→",
+        "x": 670,
+        "y": 217,
+        "w": 165,
+        "h": 107,
+        "pt": 50,
+        "c": "0F5646"
+      },
+      {
+        "role": "连乙",
+        "text": "→",
+        "x": 670,
+        "y": 382,
+        "w": 165,
+        "h": 107,
+        "pt": 50,
+        "c": "0F5646"
+      },
+      {
+        "role": "物甲",
+        "text": "青草",
+        "x": 942,
+        "y": 217,
+        "w": 231,
+        "h": 89,
+        "pt": 42,
+        "c": "36221C"
+      },
+      {
+        "role": "物乙",
+        "text": "桃花",
+        "x": 942,
+        "y": 382,
+        "w": 231,
+        "h": 89,
+        "pt": 42,
+        "c": "36221C"
+      }
+    ]
+  ],
+  "reference": "reference/效果738_连线找搭档.pptx",
+  "preview": "动画效果库.html#738",
+  "animations": "animations.json",
+  "targets": [
+    "连甲",
+    "物甲",
+    "连乙",
+    "物乙"
+  ],
+  "source": [
+    "Microsoft",
+    "自定义路径",
+    "https://support.microsoft.com/en-gb/powerpoint/add-a-motion-path-animation-effect"
+  ],
+  "materials": {
+    "min": 0,
+    "max": 0,
+    "aspects": [],
+    "deficit": "none",
+    "requirement": "已配示例，可直接复用。换图时保持原有图层的长宽比。"
+  }
+}

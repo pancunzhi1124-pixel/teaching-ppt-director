@@ -1,0 +1,85 @@
+{
+  "id": "效果721",
+  "name": "枯荣换季",
+  "slug": "721_枯荣换季",
+  "method_kind": "template-clone",
+  "summary": "草叶先枯黄，再由根部长出绿芽，最后回到茂盛的草地。",
+  "category": "画面与叙事",
+  "canvas": {
+    "emu": [
+      12192000,
+      6858000
+    ]
+  },
+  "pages": 1,
+  "layers": [
+    [
+      {
+        "role": "盛夏",
+        "asset": "fg_grass",
+        "x": 640,
+        "y": 283,
+        "w": 407,
+        "h": 251
+      },
+      {
+        "role": "枯秋",
+        "asset": "fg_dry",
+        "x": 640,
+        "y": 278,
+        "w": 325,
+        "h": 265
+      },
+      {
+        "role": "新芽",
+        "asset": "fg_sprout",
+        "x": 640,
+        "y": 279,
+        "w": 297,
+        "h": 262
+      },
+      {
+        "role": "枯",
+        "text": "枯",
+        "x": 640,
+        "y": 457,
+        "w": 1080,
+        "h": 66,
+        "pt": 31,
+        "c": "9C301F"
+      },
+      {
+        "role": "荣",
+        "text": "荣",
+        "x": 640,
+        "y": 457,
+        "w": 1080,
+        "h": 66,
+        "pt": 31,
+        "c": "0F5646"
+      }
+    ]
+  ],
+  "reference": "reference/效果721_枯荣换季.pptx",
+  "preview": "动画效果库.html#721",
+  "animations": "animations.json",
+  "targets": [
+    "盛夏",
+    "枯秋",
+    "枯",
+    "新芽",
+    "荣"
+  ],
+  "source": [
+    "LinkedIn",
+    "前后状态对照",
+    "https://www.linkedin.com/posts/presentationsupport_chatgpt-powerpoint-morph-tutorial-create-activity-7444650950876692480-dFXE"
+  ],
+  "materials": {
+    "min": 0,
+    "max": 3,
+    "aspects": [],
+    "deficit": "none",
+    "requirement": "已配示例，可直接复用。换图时保持原有图层的长宽比。"
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "id": "效果759",
+  "name": "交替对读",
+  "slug": "759_交替对读",
+  "method_kind": "template-clone",
+  "summary": "同桌分读上下句，当前句放大并变色，再让下一句接上。",
+  "category": "节奏与数据",
+  "canvas": {
+    "emu": [
+      12192000,
+      6858000
+    ]
+  },
+  "pages": 1,
+  "layers": [
+    [
+      {
+        "role": "上句",
+        "text": "日出江花红胜火，",
+        "x": 640,
+        "y": 218,
+        "w": 1080,
+        "h": 94,
+        "pt": 44,
+        "c": "36221C"
+      },
+      {
+        "role": "下句",
+        "text": "春来江水绿如蓝。",
+        "x": 640,
+        "y": 385,
+        "w": 1080,
+        "h": 94,
+        "pt": 44,
+        "c": "36221C"
+      }
+    ]
+  ],
+  "reference": "reference/效果759_交替对读.pptx",
+  "preview": "动画效果库.html#759",
+  "animations": "animations.json",
+  "targets": [
+    "上句",
+    "下句"
+  ],
+  "source": [
+    "YouTube",
+    "打字机文字节奏",
+    "https://www.youtube.com/watch?v=YMpQ8ka554E"
+  ],
+  "materials": {
+    "min": 0,
+    "max": 0,
+    "aspects": [],
+    "deficit": "none",
+    "requirement": "已配示例，可直接复用。换图时保持原有图层的长宽比。"
+  }
+}

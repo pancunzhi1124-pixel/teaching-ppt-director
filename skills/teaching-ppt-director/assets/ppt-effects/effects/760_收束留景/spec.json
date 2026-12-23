@@ -1,0 +1,56 @@
+{
+  "id": "效果760",
+  "name": "收束留景",
+  "slug": "760_收束留景",
+  "method_kind": "template-clone",
+  "summary": "一击后正文先淡去，再收起局部画面，保留背景与题句。",
+  "category": "节奏与数据",
+  "canvas": {
+    "emu": [
+      12192000,
+      6858000
+    ]
+  },
+  "pages": 1,
+  "layers": [
+    [
+      {
+        "role": "人物",
+        "asset": "fg_old",
+        "x": 356,
+        "y": 301,
+        "w": 230,
+        "h": 325
+      },
+      {
+        "role": "正文",
+        "text": "春来江水绿如蓝。",
+        "x": 817,
+        "y": 280,
+        "w": 699,
+        "h": 89,
+        "pt": 42,
+        "c": "0F5646"
+      }
+    ]
+  ],
+  "reference": "reference/效果760_收束留景.pptx",
+  "preview": "动画效果库.html#760",
+  "animations": "animations.json",
+  "targets": [
+    "正文",
+    "人物"
+  ],
+  "source": [
+    "Microsoft",
+    "自定义路径",
+    "https://support.microsoft.com/en-gb/powerpoint/add-a-motion-path-animation-effect"
+  ],
+  "materials": {
+    "min": 0,
+    "max": 1,
+    "aspects": [],
+    "deficit": "none",
+    "requirement": "已配示例，可直接复用。换图时保持原有图层的长宽比。"
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "id": "效果745",
+  "name": "淡入另一个季节",
+  "slug": "745_淡入另一个季节",
+  "method_kind": "template-clone",
+  "summary": "以淡化连接两处景物，手动翻页，保留讲述时间。",
+  "category": "跨页切换",
+  "canvas": {
+    "emu": [
+      12192000,
+      6858000
+    ]
+  },
+  "pages": 2,
+  "layers": [
+    [
+      {
+        "role": "起景",
+        "asset": "grass_wither",
+        "x": 640,
+        "y": 306,
+        "w": 624,
+        "h": 339
+      }
+    ],
+    [
+      {
+        "role": "落景",
+        "asset": "grass_field",
+        "x": 640,
+        "y": 306,
+        "w": 624,
+        "h": 339
+      }
+    ]
+  ],
+  "reference": "reference/效果745_淡入另一个季节.pptx",
+  "preview": "动画效果库.html#745",
+  "animations": "animations.json",
+  "targets": [],
+  "source": [
+    "LinkedIn",
+    "前后状态对照",
+    "https://www.linkedin.com/posts/presentationsupport_chatgpt-powerpoint-morph-tutorial-create-activity-7444650950876692480-dFXE"
+  ],
+  "materials": {
+    "min": 0,
+    "max": 1,
+    "aspects": [],
+    "deficit": "none",
+    "requirement": "已配示例，可直接复用。换图时保持原有图层的长宽比。"
+  }
+}

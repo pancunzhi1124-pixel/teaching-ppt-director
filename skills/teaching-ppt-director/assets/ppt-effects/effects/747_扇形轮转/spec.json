@@ -1,0 +1,53 @@
+{
+  "id": "效果747",
+  "name": "扇形轮转",
+  "slug": "747_扇形轮转",
+  "method_kind": "template-clone",
+  "summary": "四个扇面同时扫出下一幅画。",
+  "category": "跨页切换",
+  "canvas": {
+    "emu": [
+      12192000,
+      6858000
+    ]
+  },
+  "pages": 2,
+  "layers": [
+    [
+      {
+        "role": "起景",
+        "asset": "grass_wither",
+        "x": 640,
+        "y": 306,
+        "w": 624,
+        "h": 339
+      }
+    ],
+    [
+      {
+        "role": "落景",
+        "asset": "grass_sprout",
+        "x": 640,
+        "y": 306,
+        "w": 624,
+        "h": 339
+      }
+    ]
+  ],
+  "reference": "reference/效果747_扇形轮转.pptx",
+  "preview": "动画效果库.html#747",
+  "animations": "animations.json",
+  "targets": [],
+  "source": [
+    "抖音",
+    "指针和转盘",
+    "https://www.douyin.com/shipin/7453618881131808794"
+  ],
+  "materials": {
+    "min": 0,
+    "max": 1,
+    "aspects": [],
+    "deficit": "none",
+    "requirement": "已配示例，可直接复用。换图时保持原有图层的长宽比。"
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "pages": [
+    {
+      "groups": [
+        {
+          "mode": "click",
+          "target": null,
+          "actions": [
+            {
+              "role": "提问人",
+              "op": "in",
+              "ms": 330,
+              "delay": 0,
+              "arg": null,
+              "bounce": false
+            },
+            {
+              "role": "提问人",
+              "op": "path",
+              "ms": 660,
+              "delay": 0,
+              "arg": [
+                [
+                  -63,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ]
+              ],
+              "bounce": false
+            },
+            {
+              "role": "提问",
+              "op": "in",
+              "ms": 350,
+              "delay": 120,
+              "arg": null,
+              "bounce": false
+            }
+          ]
+        },
+        {
+          "mode": "click",
+          "target": null,
+          "actions": [
+            {
+              "role": "回答人",
+              "op": "in",
+              "ms": 330,
+              "delay": 0,
+              "arg": null,
+              "bounce": false
+            },
+            {
+              "role": "回答人",
+              "op": "path",
+              "ms": 660,
+              "delay": 0,
+              "arg": [
+                [
+                  63,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ]
+              ],
+              "bounce": false
+            },
+            {
+              "role": "回答",
+              "op": "in",
+              "ms": 350,
+              "delay": 120,
+              "arg": null,
+              "bounce": false
+            }
+          ]
+        }
+      ],
+      "transition": null,
+      "ms": 820
+    }
+  ],
+  "pairs": []
+}

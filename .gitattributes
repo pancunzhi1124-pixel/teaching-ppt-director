@@ -1,1 +1,6 @@
 * text=auto eol=lf
+skills/teaching-ppt-director/assets/ppt-effects/** -text
+*.pptx binary
+*.mp4 binary
+*.jpg binary
+*.png binary

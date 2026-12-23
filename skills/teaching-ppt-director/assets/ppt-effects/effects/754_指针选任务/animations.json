@@ -1,0 +1,41 @@
+{
+  "pages": [
+    {
+      "groups": [
+        {
+          "mode": "click",
+          "target": null,
+          "actions": [
+            {
+              "role": "指针",
+              "op": "spin",
+              "ms": 2250,
+              "delay": 0,
+              "arg": 810,
+              "bounce": false
+            },
+            {
+              "role": "右",
+              "op": "color",
+              "ms": 260,
+              "delay": 2230,
+              "arg": "9C301F",
+              "bounce": false
+            },
+            {
+              "role": "结果",
+              "op": "in",
+              "ms": 350,
+              "delay": 2300,
+              "arg": null,
+              "bounce": false
+            }
+          ]
+        }
+      ],
+      "transition": null,
+      "ms": 820
+    }
+  ],
+  "pairs": []
+}

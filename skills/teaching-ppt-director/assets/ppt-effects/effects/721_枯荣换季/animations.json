@@ -1,0 +1,101 @@
+{
+  "pages": [
+    {
+      "groups": [
+        {
+          "mode": "click",
+          "target": null,
+          "actions": [
+            {
+              "role": "盛夏",
+              "op": "out",
+              "ms": 280,
+              "delay": 0,
+              "arg": null,
+              "bounce": false
+            },
+            {
+              "role": "枯秋",
+              "op": "in",
+              "ms": 640,
+              "delay": 150,
+              "arg": null,
+              "bounce": false
+            },
+            {
+              "role": "枯",
+              "op": "in",
+              "ms": 350,
+              "delay": 200,
+              "arg": null,
+              "bounce": false
+            }
+          ]
+        },
+        {
+          "mode": "click",
+          "target": null,
+          "actions": [
+            {
+              "role": "枯秋",
+              "op": "out",
+              "ms": 280,
+              "delay": 0,
+              "arg": null,
+              "bounce": false
+            },
+            {
+              "role": "枯",
+              "op": "out",
+              "ms": 280,
+              "delay": 0,
+              "arg": null,
+              "bounce": false
+            },
+            {
+              "role": "新芽",
+              "op": "wipe",
+              "ms": 870,
+              "delay": 240,
+              "arg": "up",
+              "bounce": false
+            }
+          ]
+        },
+        {
+          "mode": "click",
+          "target": null,
+          "actions": [
+            {
+              "role": "新芽",
+              "op": "out",
+              "ms": 280,
+              "delay": 0,
+              "arg": null,
+              "bounce": false
+            },
+            {
+              "role": "盛夏",
+              "op": "wipe",
+              "ms": 830,
+              "delay": 170,
+              "arg": "up",
+              "bounce": false
+            },
+            {
+              "role": "荣",
+              "op": "in",
+              "ms": 350,
+              "delay": 310,
+              "arg": null,
+              "bounce": false
+            }
+          ]
+        }
+      ],
+      "transition": null,
+      "ms": 820
+    }
+  ],
+  "pairs": []
+}

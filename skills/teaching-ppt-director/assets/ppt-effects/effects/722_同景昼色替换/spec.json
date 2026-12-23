@@ -1,0 +1,65 @@
+{
+  "id": "效果722",
+  "name": "同景昼色替换",
+  "slug": "722_同景昼色替换",
+  "method_kind": "template-clone",
+  "summary": "同一位置由旧景渐变到新景，下一击再浮现关键诗句。",
+  "category": "画面与叙事",
+  "canvas": {
+    "emu": [
+      12192000,
+      6858000
+    ]
+  },
+  "pages": 1,
+  "layers": [
+    [
+      {
+        "role": "旧景",
+        "asset": "river_water",
+        "x": 640,
+        "y": 280,
+        "w": 560,
+        "h": 303
+      },
+      {
+        "role": "新景",
+        "asset": "river_flowers",
+        "x": 640,
+        "y": 280,
+        "w": 560,
+        "h": 303
+      },
+      {
+        "role": "诗句",
+        "text": "日出江花红胜火。",
+        "x": 640,
+        "y": 476,
+        "w": 1080,
+        "h": 59,
+        "pt": 28,
+        "c": "9C301F"
+      }
+    ]
+  ],
+  "reference": "reference/效果722_同景昼色替换.pptx",
+  "preview": "动画效果库.html#722",
+  "animations": "animations.json",
+  "targets": [
+    "新景",
+    "旧景",
+    "诗句"
+  ],
+  "source": [
+    "LinkedIn",
+    "前后状态对照",
+    "https://www.linkedin.com/posts/presentationsupport_chatgpt-powerpoint-morph-tutorial-create-activity-7444650950876692480-dFXE"
+  ],
+  "materials": {
+    "min": 0,
+    "max": 2,
+    "aspects": [],
+    "deficit": "none",
+    "requirement": "已配示例，可直接复用。换图时保持原有图层的长宽比。"
+  }
+}

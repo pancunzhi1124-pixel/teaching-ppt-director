@@ -1,0 +1,87 @@
+{
+  "id": "效果712",
+  "name": "错图纠正",
+  "slug": "712_错图纠正",
+  "method_kind": "template-clone",
+  "summary": "第一击让错误说法与旧图退出，正确图文同步出现。第二击给出依据。",
+  "category": "提问与反馈",
+  "canvas": {
+    "emu": [
+      12192000,
+      6858000
+    ]
+  },
+  "pages": 1,
+  "layers": [
+    [
+      {
+        "role": "错图",
+        "asset": "grass_burn",
+        "x": 340,
+        "y": 306,
+        "w": 515,
+        "h": 290
+      },
+      {
+        "role": "错句",
+        "text": "再也不长草了。",
+        "x": 918,
+        "y": 270,
+        "w": 505,
+        "h": 66,
+        "pt": 31,
+        "c": "36221C"
+      },
+      {
+        "role": "正图",
+        "asset": "grass_sprout",
+        "x": 340,
+        "y": 306,
+        "w": 515,
+        "h": 290
+      },
+      {
+        "role": "正句",
+        "text": "春风一吹，草又长了。",
+        "x": 923,
+        "y": 270,
+        "w": 535,
+        "h": 64,
+        "pt": 30,
+        "c": "0F5646"
+      },
+      {
+        "role": "依据",
+        "text": "春风吹又生。",
+        "x": 914,
+        "y": 383,
+        "w": 513,
+        "h": 68,
+        "pt": 32,
+        "c": "9C301F"
+      }
+    ]
+  ],
+  "reference": "reference/效果712_错图纠正.pptx",
+  "preview": "动画效果库.html#712",
+  "animations": "animations.json",
+  "targets": [
+    "错句",
+    "错图",
+    "正图",
+    "正句",
+    "依据"
+  ],
+  "source": [
+    "LinkedIn",
+    "前后状态对照",
+    "https://www.linkedin.com/posts/presentationsupport_chatgpt-powerpoint-morph-tutorial-create-activity-7444650950876692480-dFXE"
+  ],
+  "materials": {
+    "min": 0,
+    "max": 2,
+    "aspects": [],
+    "deficit": "none",
+    "requirement": "已配示例，可直接复用。换图时保持原有图层的长宽比。"
+  }
+}

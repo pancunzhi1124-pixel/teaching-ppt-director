@@ -1,0 +1,111 @@
+{
+  "pages": [
+    {
+      "groups": [
+        {
+          "mode": "trigger",
+          "target": "颜料1",
+          "actions": [
+            {
+              "role": "颜料1",
+              "op": "scale",
+              "ms": 340,
+              "delay": 0,
+              "arg": [
+                1.19,
+                1.19
+              ],
+              "bounce": true
+            },
+            {
+              "role": "名1",
+              "op": "in",
+              "ms": 350,
+              "delay": 165,
+              "arg": null,
+              "bounce": false
+            }
+          ]
+        },
+        {
+          "mode": "trigger",
+          "target": "颜料2",
+          "actions": [
+            {
+              "role": "颜料2",
+              "op": "scale",
+              "ms": 340,
+              "delay": 0,
+              "arg": [
+                1.19,
+                1.19
+              ],
+              "bounce": true
+            },
+            {
+              "role": "名2",
+              "op": "in",
+              "ms": 350,
+              "delay": 165,
+              "arg": null,
+              "bounce": false
+            }
+          ]
+        },
+        {
+          "mode": "trigger",
+          "target": "颜料3",
+          "actions": [
+            {
+              "role": "颜料3",
+              "op": "scale",
+              "ms": 340,
+              "delay": 0,
+              "arg": [
+                1.19,
+                1.19
+              ],
+              "bounce": true
+            },
+            {
+              "role": "名3",
+              "op": "in",
+              "ms": 350,
+              "delay": 165,
+              "arg": null,
+              "bounce": false
+            }
+          ]
+        },
+        {
+          "mode": "trigger",
+          "target": "颜料4",
+          "actions": [
+            {
+              "role": "颜料4",
+              "op": "scale",
+              "ms": 340,
+              "delay": 0,
+              "arg": [
+                1.19,
+                1.19
+              ],
+              "bounce": true
+            },
+            {
+              "role": "名4",
+              "op": "in",
+              "ms": 350,
+              "delay": 165,
+              "arg": null,
+              "bounce": false
+            }
+          ]
+        }
+      ],
+      "transition": null,
+      "ms": 820
+    }
+  ],
+  "pairs": []
+}

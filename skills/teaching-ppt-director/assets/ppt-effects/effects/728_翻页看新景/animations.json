@@ -1,0 +1,33 @@
+{
+  "pages": [
+    {
+      "groups": [
+        {
+          "mode": "click",
+          "target": null,
+          "actions": [
+            {
+              "role": "山下",
+              "op": "erase",
+              "ms": 580,
+              "delay": 0,
+              "arg": "left",
+              "bounce": false
+            },
+            {
+              "role": "山上",
+              "op": "wipe",
+              "ms": 730,
+              "delay": 500,
+              "arg": "right",
+              "bounce": false
+            }
+          ]
+        }
+      ],
+      "transition": null,
+      "ms": 820
+    }
+  ],
+  "pairs": []
+}

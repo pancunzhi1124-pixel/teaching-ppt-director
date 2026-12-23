@@ -1,0 +1,69 @@
+{
+  "id": "效果711",
+  "name": "点题看答案",
+  "slug": "711_点题看答案",
+  "method_kind": "template-clone",
+  "summary": "只点题干才揭晓答案及诗句依据，点空白不揭晓。",
+  "category": "提问与反馈",
+  "canvas": {
+    "emu": [
+      12192000,
+      6858000
+    ]
+  },
+  "pages": 1,
+  "layers": [
+    [
+      {
+        "role": "问题",
+        "text": "哪一种花开在山寺里？",
+        "x": 640,
+        "y": 201,
+        "w": 1080,
+        "h": 85,
+        "pt": 40,
+        "c": "0F5646"
+      },
+      {
+        "role": "答案",
+        "text": "桃花",
+        "x": 640,
+        "y": 313,
+        "w": 1080,
+        "h": 126,
+        "pt": 59,
+        "c": "9C301F"
+      },
+      {
+        "role": "依据",
+        "text": "山寺桃花始盛开。",
+        "x": 640,
+        "y": 428,
+        "w": 1080,
+        "h": 68,
+        "pt": 32,
+        "c": "36221C"
+      }
+    ]
+  ],
+  "reference": "reference/效果711_点题看答案.pptx",
+  "preview": "动画效果库.html#711",
+  "animations": "animations.json",
+  "targets": [
+    "问题",
+    "答案",
+    "依据"
+  ],
+  "source": [
+    "抖音",
+    "点题显示答案",
+    "https://www.douyin.com/video/7148421276456013091"
+  ],
+  "materials": {
+    "min": 0,
+    "max": 0,
+    "aspects": [],
+    "deficit": "none",
+    "requirement": "已配示例，可直接复用。换图时保持原有图层的长宽比。"
+  }
+}

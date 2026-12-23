@@ -1,0 +1,53 @@
+{
+  "id": "效果733",
+  "name": "小船沿江行",
+  "slug": "733_小船沿江行",
+  "method_kind": "template-clone",
+  "summary": "小船沿缓弯路径前行，到岸前减速停住。",
+  "category": "人物与引导",
+  "canvas": {
+    "emu": [
+      12192000,
+      6858000
+    ]
+  },
+  "pages": 1,
+  "layers": [
+    [
+      {
+        "role": "小船",
+        "asset": "fg_boat",
+        "x": 295,
+        "y": 449,
+        "w": 330,
+        "h": 165
+      },
+      {
+        "role": "河岸",
+        "asset": "fg_bank",
+        "x": 965,
+        "y": 310,
+        "w": 480,
+        "h": 173
+      }
+    ]
+  ],
+  "reference": "reference/效果733_小船沿江行.pptx",
+  "preview": "动画效果库.html#733",
+  "animations": "animations.json",
+  "targets": [
+    "小船"
+  ],
+  "source": [
+    "Microsoft",
+    "自定义路径",
+    "https://support.microsoft.com/en-gb/powerpoint/add-a-motion-path-animation-effect"
+  ],
+  "materials": {
+    "min": 0,
+    "max": 2,
+    "aspects": [],
+    "deficit": "none",
+    "requirement": "已配示例，可直接复用。换图时保持原有图层的长宽比。"
+  }
+}

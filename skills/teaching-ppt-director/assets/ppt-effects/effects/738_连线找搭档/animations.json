@@ -1,0 +1,55 @@
+{
+  "pages": [
+    {
+      "groups": [
+        {
+          "mode": "click",
+          "target": null,
+          "actions": [
+            {
+              "role": "连甲",
+              "op": "wipe",
+              "ms": 500,
+              "delay": 0,
+              "arg": "right",
+              "bounce": false
+            },
+            {
+              "role": "物甲",
+              "op": "color",
+              "ms": 260,
+              "delay": 400,
+              "arg": "0F5646",
+              "bounce": false
+            }
+          ]
+        },
+        {
+          "mode": "click",
+          "target": null,
+          "actions": [
+            {
+              "role": "连乙",
+              "op": "wipe",
+              "ms": 500,
+              "delay": 0,
+              "arg": "right",
+              "bounce": false
+            },
+            {
+              "role": "物乙",
+              "op": "color",
+              "ms": 260,
+              "delay": 400,
+              "arg": "9C301F",
+              "bounce": false
+            }
+          ]
+        }
+      ],
+      "transition": null,
+      "ms": 820
+    }
+  ],
+  "pairs": []
+}

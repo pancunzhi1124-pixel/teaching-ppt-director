@@ -1,0 +1,99 @@
+{
+  "pages": [
+    {
+      "groups": [
+        {
+          "mode": "click",
+          "target": null,
+          "actions": [
+            {
+              "role": "起句0",
+              "op": "color",
+              "ms": 260,
+              "delay": 0,
+              "arg": "9C301F",
+              "bounce": false
+            },
+            {
+              "role": "收句0",
+              "op": "wipe",
+              "ms": 500,
+              "delay": 370,
+              "arg": "right",
+              "bounce": false
+            }
+          ]
+        },
+        {
+          "mode": "click",
+          "target": null,
+          "actions": [
+            {
+              "role": "起句1",
+              "op": "color",
+              "ms": 260,
+              "delay": 0,
+              "arg": "9C301F",
+              "bounce": false
+            },
+            {
+              "role": "收句1",
+              "op": "wipe",
+              "ms": 500,
+              "delay": 370,
+              "arg": "right",
+              "bounce": false
+            }
+          ]
+        },
+        {
+          "mode": "click",
+          "target": null,
+          "actions": [
+            {
+              "role": "起句2",
+              "op": "color",
+              "ms": 260,
+              "delay": 0,
+              "arg": "9C301F",
+              "bounce": false
+            },
+            {
+              "role": "收句2",
+              "op": "wipe",
+              "ms": 500,
+              "delay": 370,
+              "arg": "right",
+              "bounce": false
+            }
+          ]
+        },
+        {
+          "mode": "click",
+          "target": null,
+          "actions": [
+            {
+              "role": "起句3",
+              "op": "color",
+              "ms": 260,
+              "delay": 0,
+              "arg": "9C301F",
+              "bounce": false
+            },
+            {
+              "role": "收句3",
+              "op": "wipe",
+              "ms": 500,
+              "delay": 370,
+              "arg": "right",
+              "bounce": false
+            }
+          ]
+        }
+      ],
+      "transition": null,
+      "ms": 820
+    }
+  ],
+  "pairs": []
+}

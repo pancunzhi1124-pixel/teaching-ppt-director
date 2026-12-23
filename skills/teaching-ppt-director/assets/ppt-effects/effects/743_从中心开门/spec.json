@@ -1,0 +1,53 @@
+{
+  "id": "效果743",
+  "name": "从中心开门",
+  "slug": "743_从中心开门",
+  "method_kind": "template-clone",
+  "summary": "从中央拉开左右两扇，换入新的画面。",
+  "category": "跨页切换",
+  "canvas": {
+    "emu": [
+      12192000,
+      6858000
+    ]
+  },
+  "pages": 2,
+  "layers": [
+    [
+      {
+        "role": "起景",
+        "asset": "grass_field",
+        "x": 640,
+        "y": 306,
+        "w": 624,
+        "h": 339
+      }
+    ],
+    [
+      {
+        "role": "落景",
+        "asset": "video_river",
+        "x": 640,
+        "y": 306,
+        "w": 624,
+        "h": 339
+      }
+    ]
+  ],
+  "reference": "reference/效果743_从中心开门.pptx",
+  "preview": "动画效果库.html#743",
+  "animations": "animations.json",
+  "targets": [],
+  "source": [
+    "搜狐",
+    "剧场式开幕",
+    "https://www.sohu.com/a/284413000_120018519"
+  ],
+  "materials": {
+    "min": 0,
+    "max": 1,
+    "aspects": [],
+    "deficit": "none",
+    "requirement": "已配示例，可直接复用。换图时保持原有图层的长宽比。"
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "id": "效果748",
+  "name": "同物推近",
+  "slug": "748_同物推近",
+  "method_kind": "template-clone",
+  "summary": "同名花枝由全景移向近处。旧版回退到淡化。",
+  "category": "跨页切换",
+  "canvas": {
+    "emu": [
+      12192000,
+      6858000
+    ]
+  },
+  "pages": 2,
+  "layers": [
+    [
+      {
+        "role": "焦点",
+        "asset": "fg_branch",
+        "x": 384,
+        "y": 325,
+        "w": 312,
+        "h": 203
+      }
+    ],
+    [
+      {
+        "role": "焦点",
+        "asset": "fg_branch",
+        "x": 622,
+        "y": 312,
+        "w": 701,
+        "h": 410
+      }
+    ]
+  ],
+  "reference": "reference/效果748_同物推近.pptx",
+  "preview": "动画效果库.html#748",
+  "animations": "animations.json",
+  "targets": [
+    "焦点"
+  ],
+  "source": [
+    "Microsoft",
+    "同名对象配对与平滑切换",
+    "https://support.microsoft.com/en-us/powerpoint/morph-transition-tips-and-tricks"
+  ],
+  "materials": {
+    "min": 0,
+    "max": 1,
+    "aspects": [],
+    "deficit": "none",
+    "requirement": "已配示例，可直接复用。换图时保持原有图层的长宽比。"
+  }
+}

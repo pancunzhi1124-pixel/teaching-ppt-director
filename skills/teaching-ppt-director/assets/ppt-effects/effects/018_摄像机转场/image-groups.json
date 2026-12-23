@@ -1,0 +1,50 @@
+{
+ "groups": [
+  {
+   "id": "img-1",
+   "media": "media/image1.png",
+   "variants": [
+    "image1.png"
+   ],
+   "replaceable": "photo",
+   "slots": [
+    {
+     "page": 2,
+     "carrier": "pic",
+     "shape": "图片 1"
+    },
+    {
+     "page": 3,
+     "carrier": "pic",
+     "shape": "图片 3"
+    },
+    {
+     "page": 4,
+     "carrier": "pic",
+     "shape": "图片 3"
+    },
+    {
+     "page": 5,
+     "carrier": "pic",
+     "shape": "图片 3"
+    },
+    {
+     "page": 6,
+     "carrier": "pic",
+     "shape": "图片 3"
+    },
+    {
+     "page": 7,
+     "carrier": "pic",
+     "shape": "图片 3"
+    }
+   ]
+  }
+ ],
+ "mergedPairs": [],
+ "suspiciousPairs": [],
+ "warnings": [],
+ "effect": "018_摄像机转场",
+ "reference": "摄像机转场-参考件.pptx",
+ "status": "confirmed-2026-11-29"
+}

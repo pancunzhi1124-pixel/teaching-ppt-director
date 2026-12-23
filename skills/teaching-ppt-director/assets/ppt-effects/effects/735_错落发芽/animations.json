@@ -1,0 +1,71 @@
+{
+  "pages": [
+    {
+      "groups": [
+        {
+          "mode": "auto",
+          "target": null,
+          "actions": [
+            {
+              "role": "芽1",
+              "op": "wipe",
+              "ms": 750,
+              "delay": 0,
+              "arg": "up",
+              "bounce": false
+            },
+            {
+              "role": "芽2",
+              "op": "wipe",
+              "ms": 750,
+              "delay": 210,
+              "arg": "up",
+              "bounce": false
+            },
+            {
+              "role": "芽3",
+              "op": "wipe",
+              "ms": 750,
+              "delay": 420,
+              "arg": "up",
+              "bounce": false
+            }
+          ]
+        },
+        {
+          "mode": "click",
+          "target": null,
+          "actions": [
+            {
+              "role": "芽1",
+              "op": "spin",
+              "ms": 630,
+              "delay": 0,
+              "arg": 3,
+              "bounce": true
+            },
+            {
+              "role": "芽2",
+              "op": "spin",
+              "ms": 630,
+              "delay": 100,
+              "arg": -4,
+              "bounce": true
+            },
+            {
+              "role": "芽3",
+              "op": "spin",
+              "ms": 630,
+              "delay": 200,
+              "arg": 5,
+              "bounce": true
+            }
+          ]
+        }
+      ],
+      "transition": null,
+      "ms": 820
+    }
+  ],
+  "pairs": []
+}

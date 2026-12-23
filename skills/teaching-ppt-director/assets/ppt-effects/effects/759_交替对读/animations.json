@@ -1,0 +1,69 @@
+{
+  "pages": [
+    {
+      "groups": [
+        {
+          "mode": "click",
+          "target": null,
+          "actions": [
+            {
+              "role": "上句",
+              "op": "scale",
+              "ms": 340,
+              "delay": 0,
+              "arg": [
+                1.12,
+                1.12
+              ],
+              "bounce": true
+            },
+            {
+              "role": "上句",
+              "op": "color",
+              "ms": 260,
+              "delay": 0,
+              "arg": "9C301F",
+              "bounce": false
+            }
+          ]
+        },
+        {
+          "mode": "click",
+          "target": null,
+          "actions": [
+            {
+              "role": "上句",
+              "op": "color",
+              "ms": 260,
+              "delay": 0,
+              "arg": "36221C",
+              "bounce": false
+            },
+            {
+              "role": "下句",
+              "op": "scale",
+              "ms": 340,
+              "delay": 0,
+              "arg": [
+                1.12,
+                1.12
+              ],
+              "bounce": true
+            },
+            {
+              "role": "下句",
+              "op": "color",
+              "ms": 260,
+              "delay": 0,
+              "arg": "0F5646",
+              "bounce": false
+            }
+          ]
+        }
+      ],
+      "transition": null,
+      "ms": 820
+    }
+  ],
+  "pairs": []
+}

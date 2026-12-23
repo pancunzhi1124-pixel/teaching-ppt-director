@@ -1,0 +1,54 @@
+{
+  "id": "效果724",
+  "name": "局部放大再归位",
+  "slug": "724_局部放大再归位",
+  "method_kind": "template-clone",
+  "summary": "点细节看放大图，再点大图缩回原位。原图始终保留。",
+  "category": "画面与叙事",
+  "canvas": {
+    "emu": [
+      12192000,
+      6858000
+    ]
+  },
+  "pages": 1,
+  "layers": [
+    [
+      {
+        "role": "原图",
+        "asset": "grass_sprout",
+        "x": 640,
+        "y": 302,
+        "w": 434,
+        "h": 244
+      },
+      {
+        "role": "放大图",
+        "asset": "grass_sprout",
+        "x": 640,
+        "y": 306,
+        "w": 742,
+        "h": 417
+      }
+    ]
+  ],
+  "reference": "reference/效果724_局部放大再归位.pptx",
+  "preview": "动画效果库.html#724",
+  "animations": "animations.json",
+  "targets": [
+    "原图",
+    "放大图"
+  ],
+  "source": [
+    "哔哩哔哩",
+    "放大镜与局部聚焦",
+    "https://www.bilibili.com/video/BV1zi4y187nB/"
+  ],
+  "materials": {
+    "min": 0,
+    "max": 2,
+    "aspects": [],
+    "deficit": "none",
+    "requirement": "已配示例，可直接复用。换图时保持原有图层的长宽比。"
+  }
+}

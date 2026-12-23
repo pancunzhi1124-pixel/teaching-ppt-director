@@ -1,0 +1,86 @@
+{
+  "pages": [
+    {
+      "groups": [
+        {
+          "mode": "click",
+          "target": null,
+          "actions": [
+            {
+              "role": "名1",
+              "op": "in",
+              "ms": 350,
+              "delay": 0,
+              "arg": null,
+              "bounce": false
+            },
+            {
+              "role": "图1",
+              "op": "grow",
+              "ms": 420,
+              "delay": 0,
+              "arg": [
+                0.77,
+                0.77
+              ],
+              "bounce": false
+            }
+          ]
+        },
+        {
+          "mode": "click",
+          "target": null,
+          "actions": [
+            {
+              "role": "名2",
+              "op": "in",
+              "ms": 350,
+              "delay": 0,
+              "arg": null,
+              "bounce": false
+            },
+            {
+              "role": "图2",
+              "op": "grow",
+              "ms": 420,
+              "delay": 0,
+              "arg": [
+                0.77,
+                0.77
+              ],
+              "bounce": false
+            }
+          ]
+        },
+        {
+          "mode": "click",
+          "target": null,
+          "actions": [
+            {
+              "role": "名3",
+              "op": "in",
+              "ms": 350,
+              "delay": 0,
+              "arg": null,
+              "bounce": false
+            },
+            {
+              "role": "图3",
+              "op": "grow",
+              "ms": 420,
+              "delay": 0,
+              "arg": [
+                0.77,
+                0.77
+              ],
+              "bounce": false
+            }
+          ]
+        }
+      ],
+      "transition": null,
+      "ms": 820
+    }
+  ],
+  "pairs": []
+}

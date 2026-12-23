@@ -25,9 +25,9 @@
 
 时间以可读性为准。可从标题 450–750 毫秒、短词淡入 250–450 毫秒、同组对象错开 80–180 毫秒、人物走位 600–1200 毫秒、状态切换 400–750 毫秒开始试播。独立作答时间由教师控制，不用定时器猜测。多次强调能合成一次就合并，检查点击总量是否适合课时。
 
-## 使用已有动画效果库
+## 从随包动画库选择
 
-先看当前环境可用的模板索引、说明和实物，确认对象名称、触发方式、页序与平台支持。可选来源包括 [PPT Effects Workbench](https://github.com/HY-hue113/ppt-effects-workbench) 及其关联效果项目。该技能不捆绑第三方模板。编号以实际安装为准。下表只适用于已有 701–760 教学扩展的版本。
+先看[内置动画库与用法](effects.md)，根据教学任务选择动作。用 1–23 的整套模板时先取副本，检查各页对象和转场。701–760 可以按角色绑定到自己的页面。确认对象名称、触发方式、页序与平台支持。
 
 | 需求 | 先查看的本地配方 |
 |---|---|
@@ -37,13 +37,14 @@
 | 人物与导引 | 732 时间轴，736 词语追光，737 对话，739 调色盘 |
 | 跨页与节奏 | 741–750 翻页与对象配对，751–760 节奏、进度与留景 |
 
-若找到匹配版本的 tools/fx.py，可在该库根目录运行以下命令，先核对本地帮助及对象，再写新文件。
+从技能目录运行以下命令。先检查对象，再导出绑定示例，按实际对象修改后运行最后一行。
 
 ~~~sh
-python tools/fx.py list
-python tools/fx.py info --effect 712
-python tools/fx.py objects lesson.pptx --page 4
-python tools/fx.py run lesson.pptx --plan bindings.json --out lesson-animated.pptx
+python scripts/effects.py list
+python scripts/effects.py info --effect 712
+python scripts/effects.py objects lesson.pptx --page 4
+python scripts/effects.py plan --effect 712 --page 4 --out bindings.json
+python scripts/effects.py run lesson.pptx --plan bindings.json --out lesson-animated.pptx
 ~~~
 
 bindings.json 的例子只针对该扩展。按实际名称映射，不能与本技能的 steps 计划互换。
@@ -52,7 +53,7 @@ bindings.json 的例子只针对该扩展。按实际名称映射，不能与本
 [{"page":4,"effect":712,"map":{"错图":"未发芽","错句":"判断原句","正图":"长出根","正句":"正确说法","依据":"根尖特写"}}]
 ~~~
 
-跨页配方可能从上一页编号起算；直接写切换通常针对进入的页面。核对现有动画和绑定对象，尤其是含媒体播放命令的页。没有适配库时可用 PowerPoint 原生效果或[随附工具](tools.md)处理基本顺序点击，别声称已经调用未安装的配方。
+跨页配方可能从上一页编号起算；直接写切换通常针对进入的页面。核对现有动画和绑定对象，尤其是含媒体播放命令的页。运行环境受限时可用 PowerPoint 原生效果或[随附工具](tools.md)处理基本顺序点击，别声称已经调用未安装的配方。
 
 ## 贯穿三页的虚构示范
 

@@ -1,0 +1,75 @@
+{
+  "pages": [
+    {
+      "groups": [
+        {
+          "mode": "auto",
+          "target": null,
+          "actions": [
+            {
+              "role": "信封",
+              "op": "spin",
+              "ms": 410,
+              "delay": 0,
+              "arg": 4,
+              "bounce": true
+            }
+          ]
+        },
+        {
+          "mode": "trigger",
+          "target": "信封",
+          "actions": [
+            {
+              "role": "信封",
+              "op": "path",
+              "ms": 660,
+              "delay": 0,
+              "arg": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  -390,
+                  38
+                ]
+              ],
+              "bounce": false
+            },
+            {
+              "role": "信封",
+              "op": "scale",
+              "ms": 540,
+              "delay": 0,
+              "arg": [
+                0.72,
+                0.72
+              ],
+              "bounce": false
+            },
+            {
+              "role": "称呼",
+              "op": "in",
+              "ms": 350,
+              "delay": 500,
+              "arg": null,
+              "bounce": false
+            },
+            {
+              "role": "正文",
+              "op": "wipe",
+              "ms": 760,
+              "delay": 850,
+              "arg": "right",
+              "bounce": false
+            }
+          ]
+        }
+      ],
+      "transition": null,
+      "ms": 820
+    }
+  ],
+  "pairs": []
+}

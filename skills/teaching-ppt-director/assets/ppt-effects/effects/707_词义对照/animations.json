@@ -1,0 +1,55 @@
+{
+  "pages": [
+    {
+      "groups": [
+        {
+          "mode": "click",
+          "target": null,
+          "actions": [
+            {
+              "role": "枯",
+              "op": "in",
+              "ms": 350,
+              "delay": 0,
+              "arg": null,
+              "bounce": false
+            },
+            {
+              "role": "枯草",
+              "op": "wipe",
+              "ms": 600,
+              "delay": 0,
+              "arg": "up",
+              "bounce": false
+            }
+          ]
+        },
+        {
+          "mode": "click",
+          "target": null,
+          "actions": [
+            {
+              "role": "荣",
+              "op": "in",
+              "ms": 350,
+              "delay": 0,
+              "arg": null,
+              "bounce": false
+            },
+            {
+              "role": "青草",
+              "op": "wipe",
+              "ms": 650,
+              "delay": 0,
+              "arg": "up",
+              "bounce": false
+            }
+          ]
+        }
+      ],
+      "transition": null,
+      "ms": 820
+    }
+  ],
+  "pairs": []
+}

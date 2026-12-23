@@ -1,0 +1,76 @@
+{
+  "id": "效果707",
+  "name": "词义对照",
+  "slug": "707_词义对照",
+  "method_kind": "template-clone",
+  "summary": "先看“枯”，再看“荣”，点击后文字和相应草木同时出场。",
+  "category": "识字与朗读",
+  "canvas": {
+    "emu": [
+      12192000,
+      6858000
+    ]
+  },
+  "pages": 1,
+  "layers": [
+    [
+      {
+        "role": "枯",
+        "text": "枯",
+        "x": 360,
+        "y": 170,
+        "w": 200,
+        "h": 89,
+        "pt": 42,
+        "c": "9C301F"
+      },
+      {
+        "role": "枯草",
+        "asset": "fg_dry",
+        "x": 360,
+        "y": 350,
+        "w": 290,
+        "h": 255
+      },
+      {
+        "role": "荣",
+        "text": "荣",
+        "x": 910,
+        "y": 170,
+        "w": 200,
+        "h": 89,
+        "pt": 42,
+        "c": "0F5646"
+      },
+      {
+        "role": "青草",
+        "asset": "fg_grass",
+        "x": 910,
+        "y": 350,
+        "w": 315,
+        "h": 240
+      }
+    ]
+  ],
+  "reference": "reference/效果707_词义对照.pptx",
+  "preview": "动画效果库.html#707",
+  "animations": "animations.json",
+  "targets": [
+    "枯",
+    "枯草",
+    "荣",
+    "青草"
+  ],
+  "source": [
+    "本地教学设计",
+    "结合你之前提出的课堂需求，采用原生时序组合",
+    ""
+  ],
+  "materials": {
+    "min": 0,
+    "max": 2,
+    "aspects": [],
+    "deficit": "none",
+    "requirement": "已配示例，可直接复用。换图时保持原有图层的长宽比。"
+  }
+}

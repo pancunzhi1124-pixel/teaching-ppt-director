@@ -1,0 +1,64 @@
+{
+  "pages": [
+    {
+      "groups": [
+        {
+          "mode": "trigger",
+          "target": "花枝",
+          "actions": [
+            {
+              "role": "花枝",
+              "op": "spin",
+              "ms": 300,
+              "delay": 0,
+              "arg": -4,
+              "bounce": true
+            },
+            {
+              "role": "花名",
+              "op": "in",
+              "ms": 350,
+              "delay": 140,
+              "arg": null,
+              "bounce": false
+            }
+          ]
+        },
+        {
+          "mode": "trigger",
+          "target": "小舟",
+          "actions": [
+            {
+              "role": "小舟",
+              "op": "path",
+              "ms": 660,
+              "delay": 0,
+              "arg": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  28,
+                  0
+                ]
+              ],
+              "bounce": false
+            },
+            {
+              "role": "船名",
+              "op": "in",
+              "ms": 350,
+              "delay": 140,
+              "arg": null,
+              "bounce": false
+            }
+          ]
+        }
+      ],
+      "transition": null,
+      "ms": 820
+    }
+  ],
+  "pairs": []
+}

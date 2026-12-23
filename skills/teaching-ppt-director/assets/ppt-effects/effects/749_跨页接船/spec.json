@@ -1,0 +1,55 @@
+{
+  "id": "效果749",
+  "name": "跨页接船",
+  "slug": "749_跨页接船",
+  "method_kind": "template-clone",
+  "summary": "前页的小舟在下一页继续向前，大小保持一致。",
+  "category": "跨页切换",
+  "canvas": {
+    "emu": [
+      12192000,
+      6858000
+    ]
+  },
+  "pages": 2,
+  "layers": [
+    [
+      {
+        "role": "船",
+        "asset": "fg_boat",
+        "x": 290,
+        "y": 441,
+        "w": 346,
+        "h": 173
+      }
+    ],
+    [
+      {
+        "role": "船",
+        "asset": "fg_boat",
+        "x": 953,
+        "y": 400,
+        "w": 346,
+        "h": 173
+      }
+    ]
+  ],
+  "reference": "reference/效果749_跨页接船.pptx",
+  "preview": "动画效果库.html#749",
+  "animations": "animations.json",
+  "targets": [
+    "船"
+  ],
+  "source": [
+    "Microsoft",
+    "同名对象配对与平滑切换",
+    "https://support.microsoft.com/en-us/powerpoint/morph-transition-tips-and-tricks"
+  ],
+  "materials": {
+    "min": 0,
+    "max": 1,
+    "aspects": [],
+    "deficit": "none",
+    "requirement": "已配示例，可直接复用。换图时保持原有图层的长宽比。"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "pages": [
+    {
+      "groups": [],
+      "transition": null,
+      "ms": 820
+    },
+    {
+      "groups": [],
+      "transition": "morph",
+      "ms": 1380
+    }
+  ],
+  "pairs": [
+    "船"
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "id": "效果705",
+  "name": "部件合字",
+  "slug": "705_部件合字",
+  "method_kind": "template-clone",
+  "summary": "两个部件从两侧合拢，随后换成完整的汉字。",
+  "category": "识字与朗读",
+  "canvas": {
+    "emu": [
+      12192000,
+      6858000
+    ]
+  },
+  "pages": 1,
+  "layers": [
+    [
+      {
+        "role": "左部",
+        "text": "木",
+        "x": 400,
+        "y": 290,
+        "w": 190,
+        "h": 156,
+        "pt": 73,
+        "c": "36221C"
+      },
+      {
+        "role": "右部",
+        "text": "木",
+        "x": 880,
+        "y": 290,
+        "w": 190,
+        "h": 156,
+        "pt": 73,
+        "c": "36221C"
+      },
+      {
+        "role": "整字",
+        "text": "林",
+        "x": 640,
+        "y": 290,
+        "w": 230,
+        "h": 196,
+        "pt": 92,
+        "c": "0F5646"
+      },
+      {
+        "role": "词语",
+        "text": "树林　　森林",
+        "x": 640,
+        "y": 430,
+        "w": 1080,
+        "h": 64,
+        "pt": 30,
+        "c": "36221C"
+      }
+    ]
+  ],
+  "reference": "reference/效果705_部件合字.pptx",
+  "preview": "动画效果库.html#705",
+  "animations": "animations.json",
+  "targets": [
+    "左部",
+    "右部",
+    "整字",
+    "词语"
+  ],
+  "source": [
+    "哔哩哔哩",
+    "笔画与笔顺教学",
+    "https://www.bilibili.com/video/BV1s7411m7Dz/"
+  ],
+  "materials": {
+    "min": 0,
+    "max": 0,
+    "aspects": [],
+    "deficit": "none",
+    "requirement": "已配示例，可直接复用。换图时保持原有图层的长宽比。"
+  }
+}

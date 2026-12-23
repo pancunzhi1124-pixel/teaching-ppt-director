@@ -1,0 +1,65 @@
+{
+  "pages": [
+    {
+      "groups": [
+        {
+          "mode": "click",
+          "target": null,
+          "actions": [
+            {
+              "role": "点5",
+              "op": "out",
+              "ms": 250,
+              "delay": 750,
+              "arg": null,
+              "bounce": false
+            },
+            {
+              "role": "点4",
+              "op": "out",
+              "ms": 250,
+              "delay": 1750,
+              "arg": null,
+              "bounce": false
+            },
+            {
+              "role": "点3",
+              "op": "out",
+              "ms": 250,
+              "delay": 2750,
+              "arg": null,
+              "bounce": false
+            },
+            {
+              "role": "点2",
+              "op": "out",
+              "ms": 250,
+              "delay": 3750,
+              "arg": null,
+              "bounce": false
+            },
+            {
+              "role": "点1",
+              "op": "out",
+              "ms": 250,
+              "delay": 4750,
+              "arg": null,
+              "bounce": false
+            },
+            {
+              "role": "提示",
+              "op": "in",
+              "ms": 350,
+              "delay": 5000,
+              "arg": null,
+              "bounce": false
+            }
+          ]
+        }
+      ],
+      "transition": null,
+      "ms": 820
+    }
+  ],
+  "pairs": []
+}

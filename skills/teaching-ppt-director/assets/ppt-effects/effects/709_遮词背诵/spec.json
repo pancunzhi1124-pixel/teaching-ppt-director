@@ -1,0 +1,68 @@
+{
+  "id": "效果709",
+  "name": "遮词背诵",
+  "slug": "709_遮词背诵",
+  "method_kind": "template-clone",
+  "summary": "逐次藏起两组词，最后一击恢复全句，便于学生核对。",
+  "category": "识字与朗读",
+  "canvas": {
+    "emu": [
+      12192000,
+      6858000
+    ]
+  },
+  "pages": 1,
+  "layers": [
+    [
+      {
+        "role": "词1",
+        "text": "离离",
+        "x": 417.0,
+        "y": 270,
+        "w": 220,
+        "h": 130,
+        "pt": 61,
+        "c": "36221C"
+      },
+      {
+        "role": "词2",
+        "text": "原上",
+        "x": 640.0,
+        "y": 270,
+        "w": 220,
+        "h": 130,
+        "pt": 61,
+        "c": "36221C"
+      },
+      {
+        "role": "词3",
+        "text": "草",
+        "x": 863.0,
+        "y": 270,
+        "w": 220,
+        "h": 130,
+        "pt": 61,
+        "c": "36221C"
+      }
+    ]
+  ],
+  "reference": "reference/效果709_遮词背诵.pptx",
+  "preview": "动画效果库.html#709",
+  "animations": "animations.json",
+  "targets": [
+    "词1",
+    "词3"
+  ],
+  "source": [
+    "Reddit",
+    "点选消去对象",
+    "https://www.reddit.com/r/powerpoint/comments/xjoh6i/"
+  ],
+  "materials": {
+    "min": 0,
+    "max": 0,
+    "aspects": [],
+    "deficit": "none",
+    "requirement": "已配示例，可直接复用。换图时保持原有图层的长宽比。"
+  }
+}

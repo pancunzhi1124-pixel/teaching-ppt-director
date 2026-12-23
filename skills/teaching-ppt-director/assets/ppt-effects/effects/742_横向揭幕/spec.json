@@ -1,0 +1,53 @@
+{
+  "id": "效果742",
+  "name": "横向揭幕",
+  "slug": "742_横向揭幕",
+  "method_kind": "template-clone",
+  "summary": "新景从左向右盖过上一页，适合对照两个地点。",
+  "category": "跨页切换",
+  "canvas": {
+    "emu": [
+      12192000,
+      6858000
+    ]
+  },
+  "pages": 2,
+  "layers": [
+    [
+      {
+        "role": "起景",
+        "asset": "peach_fallen",
+        "x": 640,
+        "y": 306,
+        "w": 624,
+        "h": 339
+      }
+    ],
+    [
+      {
+        "role": "落景",
+        "asset": "peach_blossom",
+        "x": 640,
+        "y": 306,
+        "w": 624,
+        "h": 339
+      }
+    ]
+  ],
+  "reference": "reference/效果742_横向揭幕.pptx",
+  "preview": "动画效果库.html#742",
+  "animations": "animations.json",
+  "targets": [],
+  "source": [
+    "哔哩哔哩",
+    "翻页动效",
+    "https://www.bilibili.com/opus/733485048879120485"
+  ],
+  "materials": {
+    "min": 0,
+    "max": 1,
+    "aspects": [],
+    "deficit": "none",
+    "requirement": "已配示例，可直接复用。换图时保持原有图层的长宽比。"
+  }
+}

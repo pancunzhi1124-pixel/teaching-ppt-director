@@ -1,0 +1,53 @@
+{
+  "pages": [
+    {
+      "groups": [
+        {
+          "mode": "trigger",
+          "target": "原图",
+          "actions": [
+            {
+              "role": "放大图",
+              "op": "grow",
+              "ms": 520,
+              "delay": 0,
+              "arg": [
+                0.585,
+                0.585
+              ],
+              "bounce": false
+            }
+          ]
+        },
+        {
+          "mode": "trigger",
+          "target": "放大图",
+          "actions": [
+            {
+              "role": "放大图",
+              "op": "scale",
+              "ms": 440,
+              "delay": 0,
+              "arg": [
+                0.585,
+                0.585
+              ],
+              "bounce": false
+            },
+            {
+              "role": "放大图",
+              "op": "out",
+              "ms": 105,
+              "delay": 370,
+              "arg": null,
+              "bounce": false
+            }
+          ]
+        }
+      ],
+      "transition": null,
+      "ms": 820
+    }
+  ],
+  "pairs": []
+}

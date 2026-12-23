@@ -1,0 +1,107 @@
+{
+  "id": "效果732",
+  "name": "成长时间轴",
+  "slug": "732_成长时间轴",
+  "method_kind": "template-clone",
+  "summary": "每次单击，标记向下一站移动，人物和阶段文字同步出现。",
+  "category": "人物与引导",
+  "canvas": {
+    "emu": [
+      12192000,
+      6858000
+    ]
+  },
+  "pages": 1,
+  "layers": [
+    [
+      {
+        "role": "人物1",
+        "asset": "fg_boy",
+        "x": 302,
+        "y": 275,
+        "w": 197,
+        "h": 272
+      },
+      {
+        "role": "阶段1",
+        "text": "少年读书",
+        "x": 302,
+        "y": 457,
+        "w": 299,
+        "h": 57,
+        "pt": 27,
+        "c": "36221C"
+      },
+      {
+        "role": "人物2",
+        "asset": "fg_mid",
+        "x": 640,
+        "y": 275,
+        "w": 197,
+        "h": 272
+      },
+      {
+        "role": "阶段2",
+        "text": "中年游山",
+        "x": 640,
+        "y": 457,
+        "w": 299,
+        "h": 57,
+        "pt": 27,
+        "c": "36221C"
+      },
+      {
+        "role": "人物3",
+        "asset": "fg_old",
+        "x": 978,
+        "y": 275,
+        "w": 197,
+        "h": 272
+      },
+      {
+        "role": "阶段3",
+        "text": "晚年追忆",
+        "x": 978,
+        "y": 457,
+        "w": 299,
+        "h": 57,
+        "pt": 27,
+        "c": "36221C"
+      },
+      {
+        "role": "指引",
+        "text": "●",
+        "x": 302,
+        "y": 522,
+        "w": 72,
+        "h": 49,
+        "pt": 23,
+        "c": "9C301F"
+      }
+    ]
+  ],
+  "reference": "reference/效果732_成长时间轴.pptx",
+  "preview": "动画效果库.html#732",
+  "animations": "animations.json",
+  "targets": [
+    "人物1",
+    "阶段1",
+    "指引",
+    "阶段2",
+    "人物2",
+    "阶段3",
+    "人物3"
+  ],
+  "source": [
+    "Microsoft",
+    "自定义路径",
+    "https://support.microsoft.com/en-gb/powerpoint/add-a-motion-path-animation-effect"
+  ],
+  "materials": {
+    "min": 0,
+    "max": 3,
+    "aspects": [],
+    "deficit": "none",
+    "requirement": "已配示例，可直接复用。换图时保持原有图层的长宽比。"
+  }
+}

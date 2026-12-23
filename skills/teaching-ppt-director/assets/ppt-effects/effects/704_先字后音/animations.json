@@ -1,0 +1,53 @@
+{
+  "pages": [
+    {
+      "groups": [
+        {
+          "mode": "click",
+          "target": null,
+          "actions": [
+            {
+              "role": "拼音",
+              "op": "grow",
+              "ms": 420,
+              "delay": 0,
+              "arg": [
+                0.77,
+                0.77
+              ],
+              "bounce": false
+            },
+            {
+              "role": "汉字",
+              "op": "scale",
+              "ms": 340,
+              "delay": 0,
+              "arg": [
+                1.09,
+                1.09
+              ],
+              "bounce": true
+            }
+          ]
+        },
+        {
+          "mode": "click",
+          "target": null,
+          "actions": [
+            {
+              "role": "词义",
+              "op": "wipe",
+              "ms": 500,
+              "delay": 0,
+              "arg": "right",
+              "bounce": false
+            }
+          ]
+        }
+      ],
+      "transition": null,
+      "ms": 820
+    }
+  ],
+  "pairs": []
+}

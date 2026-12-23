@@ -1,0 +1,110 @@
+{
+  "pages": [
+    {
+      "groups": [
+        {
+          "mode": "click",
+          "target": null,
+          "actions": [
+            {
+              "role": "篇1",
+              "op": "color",
+              "ms": 260,
+              "delay": 0,
+              "arg": "0F5646",
+              "bounce": false
+            },
+            {
+              "role": "点1",
+              "op": "color",
+              "ms": 260,
+              "delay": 0,
+              "arg": "9C301F",
+              "bounce": false
+            },
+            {
+              "role": "点1",
+              "op": "scale",
+              "ms": 340,
+              "delay": 0,
+              "arg": [
+                1.33,
+                1.33
+              ],
+              "bounce": true
+            }
+          ]
+        },
+        {
+          "mode": "click",
+          "target": null,
+          "actions": [
+            {
+              "role": "篇2",
+              "op": "color",
+              "ms": 260,
+              "delay": 0,
+              "arg": "0F5646",
+              "bounce": false
+            },
+            {
+              "role": "点2",
+              "op": "color",
+              "ms": 260,
+              "delay": 0,
+              "arg": "9C301F",
+              "bounce": false
+            },
+            {
+              "role": "点2",
+              "op": "scale",
+              "ms": 340,
+              "delay": 0,
+              "arg": [
+                1.33,
+                1.33
+              ],
+              "bounce": true
+            }
+          ]
+        },
+        {
+          "mode": "click",
+          "target": null,
+          "actions": [
+            {
+              "role": "篇3",
+              "op": "color",
+              "ms": 260,
+              "delay": 0,
+              "arg": "0F5646",
+              "bounce": false
+            },
+            {
+              "role": "点3",
+              "op": "color",
+              "ms": 260,
+              "delay": 0,
+              "arg": "9C301F",
+              "bounce": false
+            },
+            {
+              "role": "点3",
+              "op": "scale",
+              "ms": 340,
+              "delay": 0,
+              "arg": [
+                1.33,
+                1.33
+              ],
+              "bounce": true
+            }
+          ]
+        }
+      ],
+      "transition": null,
+      "ms": 820
+    }
+  ],
+  "pairs": []
+}

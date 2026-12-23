@@ -2,7 +2,15 @@
 
 这是一个用于中文教学课件的 Codex Skill，名为 `teaching-ppt-director`。从教师给出的目标和教材出发，设计学生如何观察、作答、核对和表达，再决定画面怎样变化。绘本、古诗词和一般课型分别组织。
 
+**已附带动画资源。** 完整目录内有 23 组上游模板、60 组教学扩展，共 88 个 PPTX 参考件、23 段原模板视频预览和 59 种切换设置。第 22 组以静态排版为主。第 2、11、17、19 组可选多个版本。
+
+- [按编号取样和绑定动画](skills/teaching-ppt-director/references/effects.md) · [按用途查效果](skills/teaching-ppt-director/assets/ppt-effects/docs/动效扩展/使用说明.md) · [来源与使用范围](skills/teaching-ppt-director/assets/ppt-effects/NOTICE.md)
+- [下载完整仓库 ZIP](https://github.com/pancunzhi1124-pixel/teaching-ppt-director/archive/refs/heads/main.zip)。解压后双击 skills/teaching-ppt-director/assets/ppt-effects/动画效果库.html，可离线搜索、逐步预览、下载参考件或复制调用语。GitHub 网页直接查看 HTML 文件时显示源码。
+- **部分上游资源限非商业用途。** 工作台的 16–23 组及 1–23 组预览等适用 [PolyForm Noncommercial 1.0.0](skills/teaching-ppt-director/assets/ppt-effects/docs/upstream-1.1.2/LICENSE)。原 1–15 组参考件适用 [MIT](skills/teaching-ppt-director/assets/ppt-effects/docs/upstream-mit/LICENSE)。教学扩展使用公开示意图标，保留原动画时序，正式制作时换用本课素材。
+
 ## 试一试
+
+> 用 $teaching-ppt-director 调用内置的 712 错图纠正、720 答案底签同步、732 时间轴。先各给我一份能放映的演示副本，说明每次点击发生什么。
 
 附上课文、原书或已有课件，然后选择一句开始。
 
@@ -31,6 +39,18 @@
 
 也可直接把 [teaching-ppt-director 目录](skills/teaching-ppt-director)完整复制到 `$CODEX_HOME/skills/` 下。未设置 CODEX_HOME 时通常放到 `~/.codex/skills/`。新开会话后输入 `$teaching-ppt-director`。若尚未发现，重启 Codex 后再试。
 
+## 换电脑后如何验证
+
+整个技能目录约 188 MiB，包含 assets、scripts、references、agents 和 SKILL.md 等文件。无须安装原工作台。其他客户端需要具备读取文件和运行 Python 的能力才能自动改写 PPTX。仅阅读说明与离线预览不需要 Python。写入教学动画用 Python 3.10+ 与 lxml。可选的 Office 接口需要 Windows 桌面版 PowerPoint。
+
+在技能目录运行以下命令。新环境缺少 lxml 时先用 python -m pip install -r requirements.txt 安装。
+
+~~~sh
+python scripts/effects.py doctor
+python scripts/effects.py list 时间轴
+python scripts/effects.py sample --effect 712 --out 纠错演示.pptx
+~~~
+
 ## 本地验证
 
 在仓库根目录运行。检查示例只需要 Python 3.10 或更高版本。
@@ -39,11 +59,11 @@
 python skills/teaching-ppt-director/scripts/lesson.py check skills/teaching-ppt-director/references/demo.json
 ~~~
 
-可选的 PPTX 动画工具依赖 lxml。运行自动化测试还需要 python-pptx。测试会在临时目录生成只含文字的虚构文件。
+可选的 PPTX 动画工具依赖 lxml。运行自动化测试还需要 python-pptx。测试在临时目录处理示例副本，并比对 60 组教学配方重新绑定后的时序、对象和切换。
 
 ~~~sh
 python -m pip install lxml python-pptx
 python -m unittest discover -s tests -v
 ~~~
 
-技能包含可直接阅读的课堂方法和小型原生动画写入工具。制图、生成视频、渲染及真实放映取决于本机可用工具。没有捆绑第三方动画库、学生信息、实际教材、课件、教师反馈或个人设置。脚本不联网。公开仓库更新与个人规则保存需要单独授权。
+制图、生成视频、渲染及真实放昷取决于本机可用工具。随包动画示例不含个人课堂文件、学生信息、教师反馈或个人设置。核心脚本离线工作。新课件和反馈不会上传。

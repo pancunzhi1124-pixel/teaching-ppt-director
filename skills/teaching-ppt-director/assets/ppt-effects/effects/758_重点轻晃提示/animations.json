@@ -1,0 +1,55 @@
+{
+  "pages": [
+    {
+      "groups": [
+        {
+          "mode": "click",
+          "target": null,
+          "actions": [
+            {
+              "role": "字5",
+              "op": "spin",
+              "ms": 230,
+              "delay": 0,
+              "arg": 7,
+              "bounce": true
+            },
+            {
+              "role": "字5",
+              "op": "color",
+              "ms": 260,
+              "delay": 210,
+              "arg": "9C301F",
+              "bounce": false
+            }
+          ]
+        },
+        {
+          "mode": "click",
+          "target": null,
+          "actions": [
+            {
+              "role": "读音",
+              "op": "in",
+              "ms": 350,
+              "delay": 0,
+              "arg": null,
+              "bounce": false
+            },
+            {
+              "role": "含义",
+              "op": "in",
+              "ms": 350,
+              "delay": 120,
+              "arg": null,
+              "bounce": false
+            }
+          ]
+        }
+      ],
+      "transition": null,
+      "ms": 820
+    }
+  ],
+  "pairs": []
+}

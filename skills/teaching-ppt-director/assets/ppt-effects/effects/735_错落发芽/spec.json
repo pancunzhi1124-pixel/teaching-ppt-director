@@ -1,0 +1,63 @@
+{
+  "id": "效果735",
+  "name": "错落发芽",
+  "slug": "735_错落发芽",
+  "method_kind": "template-clone",
+  "summary": "三株草从不同位置先后长出，最后同时轻轻摆动。",
+  "category": "人物与引导",
+  "canvas": {
+    "emu": [
+      12192000,
+      6858000
+    ]
+  },
+  "pages": 1,
+  "layers": [
+    [
+      {
+        "role": "芽1",
+        "asset": "fg_sprout",
+        "x": 326,
+        "y": 353,
+        "w": 200,
+        "h": 244
+      },
+      {
+        "role": "芽2",
+        "asset": "fg_sprout",
+        "x": 629,
+        "y": 353,
+        "w": 240,
+        "h": 274
+      },
+      {
+        "role": "芽3",
+        "asset": "fg_sprout",
+        "x": 932,
+        "y": 353,
+        "w": 280,
+        "h": 304
+      }
+    ]
+  ],
+  "reference": "reference/效果735_错落发芽.pptx",
+  "preview": "动画效果库.html#735",
+  "animations": "animations.json",
+  "targets": [
+    "芽1",
+    "芽2",
+    "芽3"
+  ],
+  "source": [
+    "Microsoft",
+    "自定义路径",
+    "https://support.microsoft.com/en-gb/powerpoint/add-a-motion-path-animation-effect"
+  ],
+  "materials": {
+    "min": 0,
+    "max": 3,
+    "aspects": [],
+    "deficit": "none",
+    "requirement": "已配示例，可直接复用。换图时保持原有图层的长宽比。"
+  }
+}

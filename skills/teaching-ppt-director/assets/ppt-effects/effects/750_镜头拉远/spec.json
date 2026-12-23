@@ -1,0 +1,55 @@
+{
+  "id": "效果750",
+  "name": "镜头拉远",
+  "slug": "750_镜头拉远",
+  "method_kind": "template-clone",
+  "summary": "先看人物近景，再缩小人物并带出周围风景。",
+  "category": "跨页切换",
+  "canvas": {
+    "emu": [
+      12192000,
+      6858000
+    ]
+  },
+  "pages": 2,
+  "layers": [
+    [
+      {
+        "role": "诗人",
+        "asset": "fg_mid",
+        "x": 640,
+        "y": 335,
+        "w": 306,
+        "h": 447
+      }
+    ],
+    [
+      {
+        "role": "诗人",
+        "asset": "fg_mid",
+        "x": 930,
+        "y": 414,
+        "w": 166,
+        "h": 250
+      }
+    ]
+  ],
+  "reference": "reference/效果750_镜头拉远.pptx",
+  "preview": "动画效果库.html#750",
+  "animations": "animations.json",
+  "targets": [
+    "诗人"
+  ],
+  "source": [
+    "Microsoft",
+    "同名对象配对与平滑切换",
+    "https://support.microsoft.com/en-us/powerpoint/morph-transition-tips-and-tricks"
+  ],
+  "materials": {
+    "min": 0,
+    "max": 1,
+    "aspects": [],
+    "deficit": "none",
+    "requirement": "已配示例，可直接复用。换图时保持原有图层的长宽比。"
+  }
+}

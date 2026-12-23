@@ -1,0 +1,86 @@
+{
+  "pages": [
+    {
+      "groups": [
+        {
+          "mode": "click",
+          "target": null,
+          "actions": [
+            {
+              "role": "左部",
+              "op": "path",
+              "ms": 660,
+              "delay": 0,
+              "arg": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  194,
+                  0
+                ]
+              ],
+              "bounce": false
+            },
+            {
+              "role": "右部",
+              "op": "path",
+              "ms": 660,
+              "delay": 0,
+              "arg": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  -194,
+                  0
+                ]
+              ],
+              "bounce": false
+            },
+            {
+              "role": "左部",
+              "op": "out",
+              "ms": 280,
+              "delay": 475,
+              "arg": null,
+              "bounce": false
+            },
+            {
+              "role": "右部",
+              "op": "out",
+              "ms": 280,
+              "delay": 475,
+              "arg": null,
+              "bounce": false
+            },
+            {
+              "role": "整字",
+              "op": "grow",
+              "ms": 420,
+              "delay": 575,
+              "arg": [
+                0.77,
+                0.77
+              ],
+              "bounce": false
+            },
+            {
+              "role": "词语",
+              "op": "in",
+              "ms": 350,
+              "delay": 930,
+              "arg": null,
+              "bounce": false
+            }
+          ]
+        }
+      ],
+      "transition": null,
+      "ms": 820
+    }
+  ],
+  "pairs": []
+}

@@ -1,0 +1,76 @@
+{
+  "id": "效果729",
+  "name": "同屏双景比较",
+  "slug": "729_同屏双景比较",
+  "method_kind": "template-clone",
+  "summary": "先呈现左图，后呈现右图，再同时点亮两边的结论。",
+  "category": "画面与叙事",
+  "canvas": {
+    "emu": [
+      12192000,
+      6858000
+    ]
+  },
+  "pages": 1,
+  "layers": [
+    [
+      {
+        "role": "左图",
+        "asset": "peach_fallen",
+        "x": 346,
+        "y": 268,
+        "w": 482,
+        "h": 267
+      },
+      {
+        "role": "右图",
+        "asset": "peach_blossom",
+        "x": 933,
+        "y": 268,
+        "w": 482,
+        "h": 267
+      },
+      {
+        "role": "左注",
+        "text": "芳菲尽",
+        "x": 346,
+        "y": 454,
+        "w": 425,
+        "h": 70,
+        "pt": 33,
+        "c": "36221C"
+      },
+      {
+        "role": "右注",
+        "text": "始盛开",
+        "x": 933,
+        "y": 454,
+        "w": 425,
+        "h": 70,
+        "pt": 33,
+        "c": "36221C"
+      }
+    ]
+  ],
+  "reference": "reference/效果729_同屏双景比较.pptx",
+  "preview": "动画效果库.html#729",
+  "animations": "animations.json",
+  "targets": [
+    "左图",
+    "左注",
+    "右图",
+    "右注"
+  ],
+  "source": [
+    "LinkedIn",
+    "前后状态对照",
+    "https://www.linkedin.com/posts/presentationsupport_chatgpt-powerpoint-morph-tutorial-create-activity-7444650950876692480-dFXE"
+  ],
+  "materials": {
+    "min": 0,
+    "max": 2,
+    "aspects": [],
+    "deficit": "none",
+    "requirement": "已配示例，可直接复用。换图时保持原有图层的长宽比。"
+  }
+}

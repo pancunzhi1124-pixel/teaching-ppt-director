@@ -1,0 +1,63 @@
+{
+  "id": "效果723",
+  "name": "前后景视差",
+  "slug": "723_前后景视差",
+  "method_kind": "template-clone",
+  "summary": "远岸平移很短，近舟移动更远，前景花枝反向掠过。",
+  "category": "画面与叙事",
+  "canvas": {
+    "emu": [
+      12192000,
+      6858000
+    ]
+  },
+  "pages": 1,
+  "layers": [
+    [
+      {
+        "role": "远岸",
+        "asset": "fg_bank",
+        "x": 795,
+        "y": 283,
+        "w": 715,
+        "h": 236
+      },
+      {
+        "role": "近舟",
+        "asset": "fg_boat",
+        "x": 464,
+        "y": 392,
+        "w": 346,
+        "h": 173
+      },
+      {
+        "role": "前景",
+        "asset": "fg_flowers",
+        "x": 277,
+        "y": 487,
+        "w": 352,
+        "h": 167
+      }
+    ]
+  ],
+  "reference": "reference/效果723_前后景视差.pptx",
+  "preview": "动画效果库.html#723",
+  "animations": "animations.json",
+  "targets": [
+    "远岸",
+    "近舟",
+    "前景"
+  ],
+  "source": [
+    "YouTube",
+    "分层视差",
+    "https://www.youtube.com/watch?v=S1O_DJ9O25c"
+  ],
+  "materials": {
+    "min": 0,
+    "max": 3,
+    "aspects": [],
+    "deficit": "none",
+    "requirement": "已配示例，可直接复用。换图时保持原有图层的长宽比。"
+  }
+}

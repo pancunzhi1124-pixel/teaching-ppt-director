@@ -1,0 +1,69 @@
+{
+  "id": "效果717",
+  "name": "线索递进",
+  "slug": "717_线索递进",
+  "method_kind": "template-clone",
+  "summary": "每一击多给一条线索，学生猜出后再揭晓答案。",
+  "category": "提问与反馈",
+  "canvas": {
+    "emu": [
+      12192000,
+      6858000
+    ]
+  },
+  "pages": 1,
+  "layers": [
+    [
+      {
+        "role": "提示一",
+        "text": "我一年一度枯黄。",
+        "x": 640,
+        "y": 180,
+        "w": 1080,
+        "h": 68,
+        "pt": 32,
+        "c": "36221C"
+      },
+      {
+        "role": "提示二",
+        "text": "春风一吹，我又发芽了。",
+        "x": 640,
+        "y": 282,
+        "w": 1080,
+        "h": 68,
+        "pt": 32,
+        "c": "36221C"
+      },
+      {
+        "role": "揭晓",
+        "text": "《赋得古原草送别》",
+        "x": 640,
+        "y": 414,
+        "w": 1080,
+        "h": 85,
+        "pt": 40,
+        "c": "0F5646"
+      }
+    ]
+  ],
+  "reference": "reference/效果717_线索递进.pptx",
+  "preview": "动画效果库.html#717",
+  "animations": "animations.json",
+  "targets": [
+    "提示一",
+    "提示二",
+    "揭晓"
+  ],
+  "source": [
+    "抖音",
+    "点题显示答案",
+    "https://www.douyin.com/video/7148421276456013091"
+  ],
+  "materials": {
+    "min": 0,
+    "max": 0,
+    "aspects": [],
+    "deficit": "none",
+    "requirement": "已配示例，可直接复用。换图时保持原有图层的长宽比。"
+  }
+}

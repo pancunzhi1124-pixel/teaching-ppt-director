@@ -1,0 +1,80 @@
+{
+  "id": "效果716",
+  "name": "点击消去干扰项",
+  "slug": "716_点击消去干扰项",
+  "method_kind": "template-clone",
+  "summary": "只移除被点击的干扰项，保留其他选择。点正确项可核对。",
+  "category": "提问与反馈",
+  "canvas": {
+    "emu": [
+      12192000,
+      6858000
+    ]
+  },
+  "pages": 1,
+  "layers": [
+    [
+      {
+        "role": "选项1",
+        "text": "北风",
+        "x": 337.0,
+        "y": 249,
+        "w": 300,
+        "h": 115,
+        "pt": 54,
+        "c": "36221C"
+      },
+      {
+        "role": "选项2",
+        "text": "春风",
+        "x": 640.0,
+        "y": 249,
+        "w": 300,
+        "h": 115,
+        "pt": 54,
+        "c": "36221C"
+      },
+      {
+        "role": "选项3",
+        "text": "秋风",
+        "x": 943.0,
+        "y": 249,
+        "w": 300,
+        "h": 115,
+        "pt": 54,
+        "c": "36221C"
+      },
+      {
+        "role": "答案",
+        "text": "春风吹又生。",
+        "x": 640,
+        "y": 413,
+        "w": 1080,
+        "h": 68,
+        "pt": 32,
+        "c": "0F5646"
+      }
+    ]
+  ],
+  "reference": "reference/效果716_点击消去干扰项.pptx",
+  "preview": "动画效果库.html#716",
+  "animations": "animations.json",
+  "targets": [
+    "选项1",
+    "选项3",
+    "选项2",
+    "答案"
+  ],
+  "source": [
+    "Reddit",
+    "点选消去对象",
+    "https://www.reddit.com/r/powerpoint/comments/xjoh6i/"
+  ],
+  "materials": {
+    "min": 0,
+    "max": 0,
+    "aspects": [],
+    "deficit": "none",
+    "requirement": "已配示例，可直接复用。换图时保持原有图层的长宽比。"
+  }
+}
