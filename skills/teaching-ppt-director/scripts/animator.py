@@ -47,6 +47,8 @@ def timing(steps, lookup):
     def action(container, item, click):
         op, sid, ms = item["fx"], lookup[item["name"]], item["ms"]
         style = {"fade": ("entr", 10, 0), "wipe": ("entr", 22, 8), "out": ("exit", 10, 0),
+                 "rise": ("entr", 42, 0), "side": ("entr", 42, 0),
+                 "zoom": ("entr", 53, 0), "pulse": ("emph", 6, 0),
                  "move": ("path", 0, 0), "color": ("emph", 3, 0)}
         cat, preset, subtype = style[op]
         if op == "wipe":
@@ -63,11 +65,28 @@ def timing(steps, lookup):
             behavior(element, sid, ms)
             if op == "out":
                 visibility(group, sid, False, ms)
+        if op in ("zoom", "pulse"):
+            effect = put(group, "animScale", zoomContents=1)
+            timer = behavior(effect, sid, ms, additive="base")
+            timer.set("decel", "50000")
+            if op == "pulse":
+                timer.set("autoRev", "1")
+                put(effect, "by", x=104000, y=104000)
+            else:
+                put(effect, "from", x=94000, y=94000)
+                put(effect, "to", x=100000, y=100000)
+        elif op in ("rise", "side"):
+            axis, offset = ("ppt_y", "+0.015") if op == "rise" else ("ppt_x", "-0.014")
+            effect = put(group, "anim", calcmode="lin", valueType="num")
+            behavior(effect, sid, ms, [axis], additive="base").set("decel", "68000")
+            frames = put(effect, "tavLst")
+            for tm, suffix in [(0, offset), (100000, "")]:
+                put(put(put(frames, "tav", tm=tm), "val"), "strVal", val="#"+axis+suffix)
         elif op == "color":
             element = put(group, "animClr", clrSpc="rgb", dir="cw")
             behavior(element, sid, ms, ["style.color"], override="childStyle")
             E.SubElement(put(element, "to"), A+"srgbClr", val=item["color"].upper())
-        else:
+        elif op == "move":
             path = f"M 0 0 L {item.get('dx', 0):.8f} {item.get('dy', 0):.8f} E"
             element = put(group, "animMotion", origin="layout", path=path, pathEditMode="relative")
             behavior(element, sid, ms, ["ppt_x", "ppt_y"])

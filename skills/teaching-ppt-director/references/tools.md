@@ -19,7 +19,7 @@ python scripts/lesson.py apply plan.json lesson.pptx lesson-animated.pptx
 
 - goals 是本次计划负责的目标列表。slides 按实际页序从 1 起算，隐藏页也计入，可跳过已有动画、媒体和不需修改的页。
 - 每页填 page、title、source、task、handoff、questions、steps。title 是自动出现的标题对象名。source 写依据，task 写学生要做的事，handoff 写下一页承接或结尾保留。evidence 是目标名到可观察成果的映射。每个目标至少在一页留下证据。
-- questions 可放多题。每题 ask、reveal 分别对应提问和答案对象名。question、answer 是对象上实际出现的文字，why 写判断依据。frame 填答案纸签对象名，需与答案同组、同延时出现，一起退出。跨页揭晓设 answer_page 为后页实际页号，后页也要在计划中。没有提问写空数组。标题有问题也要登记。
+- questions 可放多题。每题 ask、reveal 分别对应提问和答案对象名。question、answer 是对象上实际出现的文字，why 写判断依据。frame 填答案纸签对象名，需与答案同组、同延时出现，一起退出。跨页揭晓设 answer_page 为后页实际页号，后页也要在计划中。没有提问写空数组。标题有问题也要登记。选择题加 choices，键是各选项的对象名，值为对应完整选项文字，至少两项。若题干或选项无需入场动画，放入页面的 initial 对象名数组。比如 `"initial":["标题","问题","甲","乙"]` 配合 `"choices":{"甲":"甲 小花","乙":"乙 小根"}`。保持题目与选项到揭晓后。要求替换错句时让错误示例独立于题干。
 - steps 是一组一组的动作。第一组入页自动执行，后面每组各一次点击。字符串简写表示该对象淡入。多个对象同组执行，delay 从本组开始计算，ms 表示时长，均为毫秒。不在计划中也没有动画的对象从入页开始就可见。严防把答案预先印在背景上。
 - 可选 transition 为 fade 或 wipe，表示进入当前页的切换。若已有切换，省略这个字段以保留原效果。swaps 为替换关系列表，其中 old 的对象同时退出，new 的对象同时进入。错误情景至少包括错图和错句，正确情景包括正图和正句。
 - 复杂的触发器、分支、多段路径、逐字书写、平滑配对和媒体控制交给支持它们的演示软件或效果库。工具写入副本，已有时序或带媒体的目标页会停下，其他页原样保留。不改动原课件，不覆盖输出。
@@ -28,6 +28,10 @@ python scripts/lesson.py apply plan.json lesson.pptx lesson-animated.pptx
 |---|---|---|
 | fade | {"name":"叶片底签","fx":"fade","ms":350} | 整体淡入 |
 | wipe | {"name":"根尖特写","fx":"wipe","direction":"down","ms":740} | 根据图中走向设置擦入，direction 支持 up、right、down、left。省略时沿用原有 left 参数 |
+| rise | {"name":"解释","fx":"rise"} | 短距离从下方轻移到位 |
+| side | {"name":"台词","fx":"side"} | 从左侧短距离跟进 |
+| zoom | {"name":"词义","fx":"zoom"} | 轻微放大到原尺寸 |
+| pulse | {"name":"题字","fx":"pulse","ms":320} | 对已经可见的对象强调后复原，往返各用一次时长 |
 | out | {"name":"旧画面","fx":"out"} | 淡出后隐藏 |
 | color | {"name":"重点词","fx":"color","color":"A83120"} | 独立文本框的文字变色 |
 | move | {"name":"小花","fx":"move","dx":0.12,"dy":-0.04,"ms":650} | 向右移动页宽的 12%，向上移动页高的 4% |

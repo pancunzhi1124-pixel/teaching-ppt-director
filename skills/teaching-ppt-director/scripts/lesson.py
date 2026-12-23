@@ -9,8 +9,8 @@ from pathlib import Path
 from urllib.parse import unquote
 from zipfile import BadZipFile, ZipFile
 
-OPS = {"fade", "wipe", "out", "move", "color"}
-ENTER = {"fade", "wipe"}
+ENTER = {"fade", "wipe", "rise", "side", "zoom"}
+OPS = ENTER | {"out", "move", "color", "pulse"}
 WIPE_SUBTYPES = {"up": 1, "right": 2, "down": 4, "left": 8}
 
 
@@ -75,7 +75,10 @@ def validate(data):
         require(s.get("transition") in (None, "fade", "wipe"), f"{tag} 切换不支持")
         require(isinstance(s["steps"], list) and s["steps"], f"{tag} 没有出场计划")
         require(isinstance(s["questions"], list), f"{tag} 须列出问答，无题写 []")
-        opened, closed, path, other = {}, {}, set(), []
+        initial = s.get("initial", [])
+        require(initial == [] or (names(initial) and len(set(initial)) == len(initial)),
+                f"{tag} initial 应为不重复的对象名数组")
+        opened, closed, path, other = dict.fromkeys(initial, (0, 0)), {}, set(), []
         for k, group in enumerate(s["steps"]):
             require(isinstance(group, list) and group, f"{tag} 空点击 {k}")
             for raw in group:
@@ -116,6 +119,16 @@ def validate(data):
         require(ask in states[page][0] and reveal in opened and
                 (page < at or states[page][0][ask][0] < opened[reveal][0]),
                 f"{tag} 先给题目，另一次点击再揭晓 {reveal}")
+        choices = q.get("choices", {})
+        require(isinstance(choices, dict) and ("choices" not in q or len(choices) >= 2) and
+                all(nonblank(k) and nonblank(v) for k, v in choices.items()),
+                f"{tag} 选择题须登记所有选项和实际文字")
+        waiting, exits = states[page]
+        limit = opened[reveal][0] if at == page else math.inf
+        for key in (ask, *choices):
+            require(key in waiting and waiting[key][0] < limit and
+                    (key not in exits or exits[key][0] > limit),
+                    f"{tag} 题目与选项须留到揭晓 {key}")
         if "frame" in q:
             require(q["frame"] != reveal and opened.get(q["frame"]) == opened[reveal],
                     f"{tag} 答案和底签应同步入场 {reveal}")
@@ -159,6 +172,9 @@ def objects(slide):
 def bind(s, slide, data=None):
     index = objects(slide)
     resolved = {}
+    for key in s.get("initial", []):
+        require(len(index.get(key, [])) == 1, f"第 {s['page']} 页缺少唯一的入页对象 {key}")
+        resolved[key] = index[key][0][0]
     for group in s["steps"]:
         for a in group:
             key = normalize(a)["name"]
@@ -166,10 +182,17 @@ def bind(s, slide, data=None):
             resolved[key] = index[key][0][0]
     for other in (data["slides"] if data else [s]):
         for q in other["questions"]:
+            if other["page"] == s["page"]:
+                for key, expected in q.get("choices", {}).items():
+                    require(len(index.get(key, [])) == 1, f"选项对象缺失或重名 {key}")
+                    actual = index[key][0][1]
+                    require("".join(expected.split()) in "".join(actual.split()),
+                            f"第 {s['page']} 页选项文字不匹配 {key}")
             for key, msg in (("ask", "question"), ("reveal", "answer")):
                 at = other["page"] if key == "ask" else q.get("answer_page", other["page"])
                 if at != s["page"]:
                     continue
+                require(len(index.get(q[key], [])) == 1, f"问答对象缺失或重名 {q[key]}")
                 text = index[q[key]][0][1]
                 if not text.strip():
                     print(f"第 {s['page']} 页 {q[key]} 无可提取文字，请目视核对")

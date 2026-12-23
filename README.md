@@ -73,3 +73,9 @@ python -m unittest discover -s tests -v
 ~~~
 
 制图、生成视频、渲染及真实放昷取决于本机可用工具。随包动画示例不含个人课堂文件、学生信息、教师反馈或个人设置。核心脚本离线工作。新课件和反馈不会上传。
+
+## 让改稿反馈持续改善课件
+
+每轮制作先读[已验证的经验](skills/teaching-ppt-director/references/experience.json)。改完本次成品后，助手将用户反馈提炼为适用条件、做法和检查方法，按原键修订，去掉重复项和当次专用信息。默认离线。明确授权并在本机配置后，可通过[持续改进流程](skills/teaching-ppt-director/references/evolution.md)向指定仓库同步匿名规则。此流程在处理任务时运行，不监控其他聊天。
+
+投影上默认保留问题、选项和作答依据，等学生回答后再显示结论。计划工具支持初始可见对象、独立选项校验及轻移、缩放、强调等文字动作。参见[工具和示例](skills/teaching-ppt-director/references/tools.md)。
