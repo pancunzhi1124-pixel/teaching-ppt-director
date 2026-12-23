@@ -14,6 +14,18 @@
 
 [课堂节奏与动画编排](skills/teaching-ppt-director/references/motion.md)说明如何从内容决定动作和图层。准备一堂新课只需提供这堂课的材料与目标。
 
+## 让子智能体并行生图
+
+正式制作时把这段和本课要求一起发给助手。只想先看封面时，先单独提出封面要求。
+
+> 用 $teaching-ppt-director 制作这份课件。我明确要求使用子智能体并行分工。样张和画风已定后，按场景把独立素材分给多个能生图的子智能体。先启动可并行的首批任务，再等结果。每组实际生图并交回文件。主线程同步完成独立任务，按回执报告启动组数、分工和已验收图片数，最后统一合并并连放检查。若无法并行生图，请说清限制和实际做法。
+
+查看[批量生图的分工与验收](skills/teaching-ppt-director/references/parallel.md)。分成多组后，生图服务仍可能排队。更换模型不会自动开放并发，实际能力取决于当前客户端、授权和可用的生图工具。可参阅 [OpenAI 子智能体说明](https://learn.chatgpt.com/docs/agent-configuration/subagents)。
+
+可先做[不实际出图的分发演练](tests/parallel.md)，检查子任务是否真的启动。已安装旧版的电脑可先发送下面这句，更新后在新会话中使用上面的制作指令。
+
+> 请从 https://github.com/pancunzhi1124-pixel/teaching-ppt-director 的 main 分支安装或更新 skills/teaching-ppt-director 到本机当前客户端使用的技能目录。先检查现有版本，保留本机自定义内容和设置。核实 SKILL.md 已包含批量生图的子智能体分工步骤，references/parallel.md 可读，默认调用语明确要求并行分工。只更新本机这个技能，不改全局配置，不启用仓库同步，不上传文件。完成后告诉我是否需要新开会话。
+
 ## 试一试
 
 > 用 $teaching-ppt-director 调用内置的 712 错图纠正、720 答案底签同步、732 时间轴。先各给我一份能放映的演示副本，说明每次点击发生什么。

@@ -1,4 +1,4 @@
 interface:
   display_name: "教学设计与动画课件"
-  short_description: "按整课节奏和情节设计教学、问答与动画，配有 83 组模板和动效"
-  default_prompt: "用 $teaching-ppt-director 读完材料，按年级和教学目标理清整节课的节奏和情节，再设计课堂活动、答案与逐页动画，先给我教学设计。"
+  short_description: "按课堂节奏设计教学与动画，支持子智能体并行生图，内含 83 组模板和动效"
+  default_prompt: "用 $teaching-ppt-director 读完材料，按年级和目标先给我教学设计。正式制作时请使用子智能体并行分工生图，由主线程统一验收并合并课件。"
